@@ -1,0 +1,105 @@
+# region|name|url
+Global|Al Jazeera|https://www.aljazeera.com/xml/rss/all.xml
+Global|BBC World|https://feeds.bbci.co.uk/news/world/rss.xml
+Global|BBC Technology|https://feeds.bbci.co.uk/news/technology/rss.xml
+Global|BBC Health|https://feeds.bbci.co.uk/news/health/rss.xml
+Global|The Guardian World|https://www.theguardian.com/world/rss
+Global|NPR News|https://feeds.npr.org/1001/rss.xml
+Global|UN News|https://news.un.org/feed/subscribe/en/news/all/rss.xml
+Global|France 24|https://www.france24.com/en/rss
+Global|DW|https://rss.dw.com/rdf/rss-en-all
+Global|Euronews|https://www.euronews.com/rss
+Global|CNN World|http://rss.cnn.com/rss/edition_world.rss
+Global|NYT World|https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+Global|WHO News|https://www.who.int/rss-feeds/news-english.xml
+Cyber|BleepingComputer|https://www.bleepingcomputer.com/feed/
+Cyber|The Hacker News|https://feeds.feedburner.com/TheHackersNews
+Cyber|Krebs on Security|https://krebsonsecurity.com/feed/
+Cyber|The Record|https://therecord.media/feed
+Cyber|SecurityWeek|https://www.securityweek.com/feed/
+Cyber|Dark Reading|https://www.darkreading.com/rss.xml
+Tech|Ars Technica|https://feeds.arstechnica.com/arstechnica/index
+Tech|The Verge|https://www.theverge.com/rss/index.xml
+Tech|TechCrunch|https://techcrunch.com/feed/
+Tech|Wired|https://www.wired.com/feed/rss
+Religion|Religion News Service|https://religionnews.com/feed/
+Religion|Vatican News|https://www.vaticannews.va/en.rss.xml
+Africa|AllAfrica Latest|https://allafrica.com/tools/headlines/rdf/latest/headlines.rdf
+Africa|Africanews|https://www.africanews.com/feed/rss
+Africa|Premium Times Nigeria|https://www.premiumtimesng.com/feed
+Africa|News24 South Africa|https://feeds.news24.com/articles/news24/TopStories/rss
+Africa|Daily Maverick|https://www.dailymaverick.co.za/dmrss/
+Africa|The East African|https://www.theeastafrican.co.ke/rss.xml
+Africa|Mail and Guardian|https://mg.co.za/feed/
+Africa|Egypt Independent|https://www.egyptindependent.com/feed/
+Africa|GhanaWeb|https://www.ghanaweb.com/GhanaHomePage/NewsArchive/rss.xml
+Africa|Punch Nigeria|https://punchng.com/feed/
+Africa|RFI Afrique|https://www.rfi.fr/fr/afrique/rss
+LatAm|MercoPress|https://en.mercopress.com/rss/
+LatAm|Buenos Aires Times|https://www.batimes.com.ar/feed
+LatAm|El Pais America|https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada
+LatAm|Infobae America|https://www.infobae.com/arc/outboundfeeds/rss/?outputType=xml
+LatAm|Folha de S.Paulo|https://feeds.folha.uol.com.br/emcimadahora/rss091.xml
+LatAm|G1 Globo|https://g1.globo.com/rss/g1/
+LatAm|El Universal Mexico|https://www.eluniversal.com.mx/rss.xml
+LatAm|La Nacion Argentina|https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml
+LatAm|Mexico News Daily|https://mexiconewsdaily.com/feed/
+LatAm|InSight Crime|https://insightcrime.org/feed/
+LatAm|Rio Times|https://www.riotimesonline.com/feed/
+MiddleEast|Times of Israel|https://www.timesofisrael.com/feed/
+MiddleEast|Arab News|https://www.arabnews.com/rss.xml
+MiddleEast|Middle East Eye|https://www.middleeasteye.net/rss
+MiddleEast|Al-Monitor|https://www.al-monitor.com/rss
+MiddleEast|Asharq Al-Awsat|https://english.aawsat.com/feed
+MiddleEast|Daily Sabah|https://www.dailysabah.com/rssFeed/10
+MiddleEast|Tehran Times|https://www.tehrantimes.com/rss
+MiddleEast|The National UAE|https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml
+MiddleEast|Jerusalem Post|https://www.jpost.com/rss/rssfeedsheadlines.aspx
+SouthAsia|Dawn|https://www.dawn.com/feeds/home
+SouthAsia|The Hindu|https://www.thehindu.com/news/feeder/default.rss
+SouthAsia|Times of India|https://timesofindia.indiatimes.com/rssfeedstopstories.cms
+SouthAsia|NDTV|https://feeds.feedburner.com/ndtvnews-top-stories
+SouthAsia|The Daily Star Bangladesh|https://www.thedailystar.net/frontpage/rss.xml
+SouthAsia|Kathmandu Post|https://kathmandupost.com/rss
+SouthAsia|Express Tribune|https://tribune.com.pk/feed/home
+SouthAsia|Tolo News|https://tolonews.com/rss.xml
+EastAsia|South China Morning Post|https://www.scmp.com/rss/91/feed
+EastAsia|Japan Times|https://www.japantimes.co.jp/feed/
+EastAsia|NHK World|https://www3.nhk.or.jp/nhkworld/en/news/feeds/
+EastAsia|Korea Herald|https://www.koreaherald.com/common/rss_xml.php?ct=102
+EastAsia|Yonhap|https://en.yna.co.kr/RSS/news.xml
+EastAsia|Taipei Times|https://www.taipeitimes.com/xml/index.rss
+EastAsia|Global Times|https://www.globaltimes.cn/rss/outbrain.xml
+EastAsia|Hong Kong Free Press|https://hongkongfp.com/feed/
+SEAsia|CNA|https://www.channelnewsasia.com/rssfeeds/8395986
+SEAsia|Straits Times|https://www.straitstimes.com/news/world/rss.xml
+SEAsia|Rappler|https://www.rappler.com/feed/
+SEAsia|Bangkok Post|https://www.bangkokpost.com/rss/data/most-recent.xml
+SEAsia|VnExpress International|https://e.vnexpress.net/rss/news.rss
+SEAsia|Jakarta Globe|https://jakartaglobe.id/feed
+SEAsia|Malay Mail|https://www.malaymail.com/feed/rss/
+Europe|Kyiv Independent|https://kyivindependent.com/news-archive/rss/
+Europe|Meduza|https://meduza.io/rss/en/all
+Europe|Politico Europe|https://www.politico.eu/feed/
+Europe|Le Monde|https://www.lemonde.fr/rss/une.xml
+Europe|Der Spiegel International|https://www.spiegel.de/international/index.rss
+Europe|Tagesschau|https://www.tagesschau.de/xml/rss2/
+Europe|ANSA|https://www.ansa.it/sito/ansait_rss.xml
+Europe|Notes from Poland|https://notesfrompoland.com/feed/
+Europe|Balkan Insight|https://balkaninsight.com/feed/
+Europe|Irish Times|https://www.irishtimes.com/arc/outboundfeeds/feed-irish-news/?outputType=xml
+Europe|RTE|https://www.rte.ie/feeds/rss/?index=/news/
+Europe|Novaya Gazeta Europe|https://novayagazeta.eu/feed/rss
+Europe|EUobserver|https://euobserver.com/rss.xml
+Oceania|ABC Australia|https://www.abc.net.au/news/feed/51120/rss.xml
+Oceania|RNZ|https://www.rnz.co.nz/rss/national.xml
+Oceania|RNZ Pacific|https://www.rnz.co.nz/rss/pacific.xml
+Oceania|The Guardian Australia|https://www.theguardian.com/australia-news/rss
+Oceania|SBS News|https://www.sbs.com.au/news/feed
+Oceania|Pacific Islands News|https://www.pina.com.fj/feed/
+NorthAmerica|CBC|https://www.cbc.ca/webfeed/rss/rss-topstories
+NorthAmerica|PBS NewsHour|https://www.pbs.org/newshour/feeds/rss/headlines
+NorthAmerica|Politico|https://rss.politico.com/politics-news.xml
+NorthAmerica|AP Top News (via apnews)|https://apnews.com/index.rss
+NorthAmerica|Fox News World|https://moxie.foxnews.com/google-publisher/world.xml
+NorthAmerica|The Hill|https://thehill.com/feed/

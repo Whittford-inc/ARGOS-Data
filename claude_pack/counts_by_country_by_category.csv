@@ -1,0 +1,3712 @@
+iso_code,country,region,category,articles
+US,US,North America,other,1074277
+US,US,North America,economy,690623
+US,US,North America,health,594121
+US,US,North America,crime,577293
+CN,China,East Asia,economy,465313
+US,US,North America,war_conflict,425512
+US,US,North America,geopolitics,408712
+IT,Italy,Europe,other,362542
+GB,UK,Europe,other,360300
+RU,Russia,Europe,other,331641
+US,US,North America,tech,322291
+US,US,North America,disaster,313569
+US,US,North America,elections,306102
+RU,Russia,Europe,geopolitics,293157
+DE,Germany,Europe,other,286733
+CN,China,East Asia,other,276889
+IN,India,South Asia,economy,270366
+RU,Russia,Europe,war_conflict,257755
+ES,Spain,Europe,other,249774
+IN,India,South Asia,other,246705
+UA,Ukraine,Europe,geopolitics,240452
+UA,Ukraine,Europe,war_conflict,233133
+CN,China,East Asia,health,230278
+TR,Türkiye,Middle East,other,219963
+CN,China,East Asia,tech,218419
+GB,UK,Europe,crime,216072
+FR,France,Europe,other,215065
+GB,UK,Europe,economy,194485
+GB,UK,Europe,health,193755
+IN,India,South Asia,crime,192963
+CN,China,East Asia,geopolitics,185112
+US,US,North America,local_politics,176756
+RU,Russia,Europe,economy,173014
+US,US,North America,environment,172209
+DE,Germany,Europe,economy,154769
+BR,Brazil,Latin America and Caribbean,other,154193
+IR,Iran,Middle East,geopolitics,153763
+IL,Israel,Middle East,war_conflict,152811
+IR,Iran,Middle East,war_conflict,150186
+CN,China,East Asia,environment,149305
+UA,Ukraine,Europe,other,144374
+IN,India,South Asia,health,143973
+GR,Greece,Europe,other,142786
+IL,Israel,Middle East,geopolitics,141885
+IT,Italy,Europe,health,138778
+MX,Mexico,Latin America and Caribbean,other,134511
+CA,Canada,North America,other,133600
+US,US,North America,migration,133498
+IT,Italy,Europe,crime,131392
+GB,UK,Europe,war_conflict,131377
+CN,China,East Asia,crime,128787
+CN,China,East Asia,war_conflict,127243
+IT,Italy,Europe,economy,125019
+US,US,North America,protest,124392
+AR,Argentina,Latin America and Caribbean,other,123571
+JP,Japan,East Asia,other,122614
+GB,UK,Europe,geopolitics,120593
+IN,India,South Asia,war_conflict,120408
+RU,Russia,Europe,crime,120267
+RU,Russia,Europe,health,119842
+US,US,North America,religion,112694
+TR,Türkiye,Middle East,crime,112458
+ES,Spain,Europe,economy,110596
+GB,UK,Europe,disaster,105394
+SE,Sweden,Europe,other,105110
+FR,France,Europe,crime,104562
+FR,France,Europe,economy,104285
+DE,Germany,Europe,crime,103545
+CA,Canada,North America,economy,103241
+VN,Vietnam,Southeast Asia,economy,102951
+TR,Türkiye,Middle East,health,102405
+BR,Brazil,Latin America and Caribbean,crime,99091
+IN,India,South Asia,tech,98799
+DE,Germany,Europe,health,98085
+TR,Türkiye,Middle East,economy,97284
+AU,Australia,Oceania,other,96175
+BR,Brazil,Latin America and Caribbean,economy,95994
+ES,Spain,Europe,health,94901
+CN,China,East Asia,disaster,94442
+IL,Israel,Middle East,terrorism,91457
+FR,France,Europe,war_conflict,91286
+UA,Ukraine,Europe,economy,91129
+GR,Greece,Europe,economy,90519
+AU,Australia,Oceania,economy,87833
+AU,Australia,Oceania,health,87435
+MX,Mexico,Latin America and Caribbean,crime,86249
+IT,Italy,Europe,war_conflict,85091
+GB,UK,Europe,tech,84430
+BR,Brazil,Latin America and Caribbean,health,84391
+IN,India,South Asia,environment,81992
+IN,India,South Asia,elections,81436
+ES,Spain,Europe,crime,80627
+IL,Israel,Middle East,crime,78559
+ES,Spain,Europe,geopolitics,78493
+RU,Russia,Europe,disaster,78061
+IR,Iran,Middle East,economy,77806
+AU,Australia,Oceania,crime,77787
+ID,Indonesia,Southeast Asia,other,75534
+TW,Taiwan,East Asia,economy,75390
+FR,France,Europe,health,75241
+RO,Romania,Europe,other,74391
+IN,India,South Asia,geopolitics,73940
+UA,Ukraine,Europe,crime,73106
+BR,Brazil,Latin America and Caribbean,elections,72909
+VN,Vietnam,Southeast Asia,other,72293
+MX,Mexico,Latin America and Caribbean,health,71564
+FR,France,Europe,geopolitics,71197
+DE,Germany,Europe,geopolitics,70266
+AR,Argentina,Latin America and Caribbean,economy,69759
+IL,Israel,Middle East,religion,69320
+IN,India,South Asia,disaster,68925
+TR,Türkiye,Middle East,war_conflict,68824
+ES,Spain,Europe,disaster,68464
+CA,Canada,North America,health,67903
+GR,Greece,Europe,health,67555
+TR,Türkiye,Middle East,environment,67103
+ES,Spain,Europe,elections,66993
+GR,Greece,Europe,crime,66442
+TW,Taiwan,East Asia,health,66338
+ID,Indonesia,Southeast Asia,economy,65438
+JP,Japan,East Asia,economy,63303
+UA,Ukraine,Europe,health,63183
+UA,Ukraine,Europe,disaster,63099
+DE,Germany,Europe,war_conflict,61972
+US,US,North America,cyber,61857
+KR,South Korea,East Asia,other,61856
+VN,Vietnam,Southeast Asia,health,61215
+PT,Portugal,Europe,other,60406
+GB,UK,Europe,environment,60185
+IT,Italy,Europe,geopolitics,59961
+MX,Mexico,Latin America and Caribbean,economy,59906
+IL,Israel,Middle East,elections,58695
+IT,Italy,Europe,disaster,58417
+AT,Austria,Europe,other,58388
+TW,Taiwan,East Asia,other,58146
+CA,Canada,North America,geopolitics,57804
+SA,Saudi Arabia,Middle East,war_conflict,57228
+PL,Poland,Europe,other,57158
+RS,Serbia,Europe,other,56899
+IN,India,South Asia,local_politics,56765
+FR,France,Europe,protest,56340
+KR,South Korea,East Asia,economy,56304
+SA,Saudi Arabia,Middle East,geopolitics,55436
+IN,India,South Asia,protest,55358
+ES,Spain,Europe,war_conflict,55008
+IT,Italy,Europe,environment,54709
+RO,Romania,Europe,economy,54673
+GB,UK,Europe,protest,54665
+TR,Türkiye,Middle East,disaster,53883
+MX,Mexico,Latin America and Caribbean,war_conflict,52674
+SE,Sweden,Europe,crime,52566
+DE,Germany,Europe,environment,52086
+BR,Brazil,Latin America and Caribbean,war_conflict,51774
+MX,Mexico,Latin America and Caribbean,geopolitics,51672
+IL,Israel,Middle East,health,51636
+TR,Türkiye,Middle East,geopolitics,51311
+BQ,Caribbean Netherlands,Latin America and Caribbean,other,51033
+IL,Israel,Middle East,other,50392
+US,US,North America,terrorism,50299
+EG,Egypt,Africa,other,49551
+AR,Argentina,Latin America and Caribbean,health,49373
+BR,Brazil,Latin America and Caribbean,geopolitics,49057
+AU,Australia,Oceania,war_conflict,48618
+ID,Indonesia,Southeast Asia,crime,48354
+FI,Finland,Europe,other,48105
+VN,Vietnam,Southeast Asia,tech,46756
+CO,Colombia,Latin America and Caribbean,other,46603
+FR,France,Europe,disaster,46598
+CO,Colombia,Latin America and Caribbean,crime,46251
+SE,Sweden,Europe,health,46176
+SE,Sweden,Europe,economy,46070
+IT,Italy,Europe,religion,45978
+TW,Taiwan,East Asia,environment,45586
+CA,Canada,North America,crime,45402
+RU,Russia,Europe,elections,45098
+RU,Russia,Europe,environment,44983
+IN,India,South Asia,religion,44075
+DE,Germany,Europe,disaster,43743
+RU,Russia,Europe,tech,43187
+MX,Mexico,Latin America and Caribbean,disaster,43061
+AR,Argentina,Latin America and Caribbean,crime,42688
+IE,Ireland,Europe,other,42486
+CH,Switzerland,Europe,other,42009
+BR,Brazil,Latin America and Caribbean,disaster,41983
+DE,Germany,Europe,elections,41399
+AU,Australia,Oceania,tech,41271
+GR,Greece,Europe,geopolitics,40499
+BR,Brazil,Latin America and Caribbean,environment,40442
+CA,Canada,North America,war_conflict,40425
+JP,Japan,East Asia,health,39953
+PL,Poland,Europe,crime,39841
+IL,Israel,Middle East,protest,39694
+GR,Greece,Europe,war_conflict,39219
+GR,Greece,Europe,disaster,38658
+AR,Argentina,Latin America and Caribbean,geopolitics,37861
+TW,Taiwan,East Asia,elections,37643
+TR,Türkiye,Middle East,tech,37395
+RS,Serbia,Europe,crime,36804
+AU,Australia,Oceania,geopolitics,36764
+DE,Germany,Europe,tech,36685
+RU,Russia,Europe,protest,36575
+PL,Poland,Europe,geopolitics,35710
+IT,Italy,Europe,tech,35410
+VN,Vietnam,Southeast Asia,crime,35251
+CN,China,East Asia,elections,35112
+PL,Poland,Europe,economy,34909
+IT,Italy,Europe,local_politics,34721
+IT,Italy,Europe,protest,34416
+NG,Nigeria,Africa,economy,34249
+ID,Indonesia,Southeast Asia,environment,34138
+ES,Spain,Europe,environment,33705
+CO,Colombia,Latin America and Caribbean,economy,33622
+FR,France,Europe,elections,33283
+PL,Poland,Europe,war_conflict,33267
+IR,Iran,Middle East,disaster,33251
+VN,Vietnam,Southeast Asia,environment,33236
+ID,Indonesia,Southeast Asia,health,33152
+TW,Taiwan,East Asia,geopolitics,33032
+TW,Taiwan,East Asia,crime,32833
+EG,Egypt,Africa,economy,32764
+ES,Spain,Europe,protest,32591
+TW,Taiwan,East Asia,tech,32471
+IL,Israel,Middle East,disaster,32387
+CO,Colombia,Latin America and Caribbean,war_conflict,32339
+RO,Romania,Europe,health,32258
+AU,Australia,Oceania,disaster,32239
+BE,Belgium,Europe,other,32075
+KR,South Korea,East Asia,geopolitics,31820
+CN,China,East Asia,cyber,31785
+VN,Vietnam,Southeast Asia,war_conflict,31749
+GB,UK,Europe,religion,31570
+IL,Israel,Middle East,economy,31413
+DE,Germany,Europe,protest,31383
+PL,Poland,Europe,health,31383
+RS,Serbia,Europe,geopolitics,31039
+CA,Canada,North America,tech,30790
+IR,Iran,Middle East,elections,30687
+BG,Bulgaria,Europe,other,30396
+IR,Iran,Middle East,other,30374
+RO,Romania,Europe,crime,30329
+SA,Saudi Arabia,Middle East,other,30012
+AU,Australia,Oceania,environment,29994
+HR,Croatia,Europe,economy,29595
+CO,Colombia,Latin America and Caribbean,health,29524
+JP,Japan,East Asia,geopolitics,29490
+DK,Denmark,Europe,other,29429
+TW,Taiwan,East Asia,disaster,29382
+VE,Venezuela,Latin America and Caribbean,other,29341
+EG,Egypt,Africa,health,29160
+NG,Nigeria,Africa,local_politics,29110
+RS,Serbia,Europe,elections,28949
+CA,Canada,North America,disaster,28754
+CA,Canada,North America,environment,28514
+DE,Germany,Europe,religion,27896
+DE,Germany,Europe,terrorism,27834
+KR,South Korea,East Asia,crime,27760
+SE,Sweden,Europe,geopolitics,27467
+ES,Spain,Europe,migration,27286
+TR,Türkiye,Middle East,local_politics,27140
+MD,Moldova,Europe,other,27066
+ID,Indonesia,Southeast Asia,disaster,26536
+FR,France,Europe,religion,26448
+NG,Nigeria,Africa,crime,26393
+SE,Sweden,Europe,disaster,26209
+KR,South Korea,East Asia,health,26171
+FR,France,Europe,environment,26152
+VE,Venezuela,Latin America and Caribbean,geopolitics,26075
+KR,South Korea,East Asia,war_conflict,26001
+IR,Iran,Middle East,crime,25710
+CO,Colombia,Latin America and Caribbean,geopolitics,25643
+NO,Norway,Europe,other,25600
+SA,Saudi Arabia,Middle East,economy,25482
+ID,Indonesia,Southeast Asia,local_politics,25229
+AL,Albania,Europe,crime,25139
+CN,China,East Asia,protest,25139
+AR,Argentina,Latin America and Caribbean,war_conflict,25061
+GB,UK,Europe,migration,24665
+MX,Mexico,Latin America and Caribbean,local_politics,24620
+SE,Sweden,Europe,war_conflict,24322
+GR,Greece,Europe,environment,24322
+CH,Switzerland,Europe,economy,24244
+HR,Croatia,Europe,other,23979
+PK,Pakistan,South Asia,war_conflict,23928
+ES,Spain,Europe,tech,23703
+UA,Ukraine,Europe,tech,23665
+GB,UK,Europe,elections,23562
+CN,China,East Asia,migration,23515
+BR,Brazil,Latin America and Caribbean,local_politics,23458
+UA,Ukraine,Europe,protest,23306
+RS,Serbia,Europe,war_conflict,23253
+TH,Thailand,Southeast Asia,economy,23214
+PK,Pakistan,South Asia,crime,23187
+CZ,Czechia,Europe,other,23126
+RO,Romania,Europe,geopolitics,22899
+CA,Canada,North America,elections,22875
+YE,Yemen,Middle East,war_conflict,22829
+ID,Indonesia,Southeast Asia,war_conflict,22811
+UA,Ukraine,Europe,environment,22783
+IR,Iran,Middle East,protest,22710
+RU,Russia,Europe,cyber,22543
+CL,Chile,Latin America and Caribbean,other,22518
+CO,Colombia,Latin America and Caribbean,disaster,22451
+AR,Argentina,Latin America and Caribbean,disaster,22233
+NG,Nigeria,Africa,elections,22162
+TW,Taiwan,East Asia,war_conflict,21964
+FR,France,Europe,tech,21782
+JP,Japan,East Asia,war_conflict,21761
+NG,Nigeria,Africa,war_conflict,21673
+IR,Iran,Middle East,religion,21529
+GB,UK,Europe,terrorism,21438
+NG,Nigeria,Africa,health,21360
+GB,UK,Europe,cyber,21254
+VN,Vietnam,Southeast Asia,geopolitics,21211
+JP,Japan,East Asia,disaster,21190
+IR,Iran,Middle East,health,21038
+JP,Japan,East Asia,crime,20949
+IL,Israel,Middle East,tech,20845
+BR,Brazil,Latin America and Caribbean,tech,20674
+GB,UK,Europe,local_politics,20540
+HK,Hong Kong,East Asia,economy,20529
+VN,Vietnam,Southeast Asia,disaster,20518
+IT,Italy,Europe,elections,20426
+AR,Argentina,Latin America and Caribbean,religion,20363
+FR,France,Europe,terrorism,20309
+CY,Cyprus,Middle East,other,20145
+RO,Romania,Europe,war_conflict,20110
+MX,Mexico,Latin America and Caribbean,environment,20097
+MK,North Macedonia,Europe,other,19878
+SE,Sweden,Europe,elections,19871
+RS,Serbia,Europe,economy,19809
+AT,Austria,Europe,economy,19793
+JP,Japan,East Asia,tech,19753
+PT,Portugal,Europe,economy,19723
+RU,Russia,Europe,local_politics,19672
+PK,Pakistan,South Asia,other,19567
+"",Unmapped,Other/Unmapped,other,19530
+AL,Albania,Europe,other,19447
+IN,India,South Asia,terrorism,19261
+CL,Chile,Latin America and Caribbean,economy,19211
+AZ,Azerbaijan,Central Asia and Caucasus,other,19028
+VE,Venezuela,Latin America and Caribbean,crime,18992
+TH,Thailand,Southeast Asia,other,18871
+PK,Pakistan,South Asia,geopolitics,18852
+AU,Australia,Oceania,elections,18843
+RO,Romania,Europe,disaster,18821
+PE,Peru,Latin America and Caribbean,other,18704
+RU,Russia,Europe,terrorism,18618
+BG,Bulgaria,Europe,economy,18617
+UA,Ukraine,Europe,elections,18560
+ES,Spain,Europe,religion,18520
+JP,Japan,East Asia,environment,18427
+GR,Greece,Europe,tech,18380
+HU,Hungary,Europe,other,18299
+NG,Nigeria,Africa,other,18269
+TR,Türkiye,Middle East,religion,18266
+MX,Mexico,Latin America and Caribbean,elections,18200
+RU,Russia,Europe,religion,18065
+IE,Ireland,Europe,health,17848
+NP,Nepal,South Asia,other,17802
+IN,India,South Asia,cyber,17751
+AR,Argentina,Latin America and Caribbean,environment,17613
+MA,Morocco,Africa,other,17453
+EG,Egypt,Africa,crime,17436
+BE,Belgium,Europe,economy,17433
+CZ,Czechia,Europe,geopolitics,17382
+MX,Mexico,Latin America and Caribbean,tech,17355
+ES,Spain,Europe,terrorism,17344
+BD,Bangladesh,South Asia,crime,17323
+ZA,South Africa,Africa,crime,17124
+ZA,South Africa,Africa,other,17093
+VE,Venezuela,Latin America and Caribbean,economy,16908
+CH,Switzerland,Europe,health,16879
+IE,Ireland,Europe,economy,16774
+KR,South Korea,East Asia,tech,16740
+RS,Serbia,Europe,health,16668
+RO,Romania,Europe,environment,16642
+SA,Saudi Arabia,Middle East,terrorism,16638
+CN,China,East Asia,religion,16554
+PK,Pakistan,South Asia,economy,16394
+AM,Armenia,Central Asia and Caucasus,other,16241
+EG,Egypt,Africa,war_conflict,16230
+RU,Russia,Europe,migration,16178
+AU,Australia,Oceania,protest,16130
+HR,Croatia,Europe,crime,16076
+EG,Egypt,Africa,geopolitics,16043
+ZA,South Africa,Africa,economy,16024
+NG,Nigeria,Africa,geopolitics,15997
+PH,Philippines,Southeast Asia,economy,15982
+AT,Austria,Europe,health,15902
+IE,Ireland,Europe,geopolitics,15782
+HR,Croatia,Europe,health,15681
+SA,Saudi Arabia,Middle East,disaster,15577
+TH,Thailand,Southeast Asia,health,15487
+PT,Portugal,Europe,health,15447
+BG,Bulgaria,Europe,crime,15346
+ES,Spain,Europe,local_politics,15152
+CZ,Czechia,Europe,economy,15135
+NP,Nepal,South Asia,disaster,15128
+BG,Bulgaria,Europe,geopolitics,15127
+LT,Lithuania,Europe,other,15090
+PL,Poland,Europe,disaster,15036
+YE,Yemen,Middle East,geopolitics,14787
+BQ,Caribbean Netherlands,Latin America and Caribbean,economy,14738
+AR,Argentina,Latin America and Caribbean,local_politics,14735
+FI,Finland,Europe,economy,14518
+NZ,New Zealand,Oceania,other,14515
+AL,Albania,Europe,war_conflict,14424
+SA,Saudi Arabia,Middle East,health,14412
+IR,Iran,Middle East,tech,14393
+TR,Türkiye,Middle East,protest,14298
+TR,Türkiye,Middle East,elections,14248
+SE,Sweden,Europe,environment,14235
+ID,Indonesia,Southeast Asia,tech,14131
+PE,Peru,Latin America and Caribbean,health,14071
+PH,Philippines,Southeast Asia,other,14065
+AT,Austria,Europe,crime,13994
+PE,Peru,Latin America and Caribbean,crime,13899
+BR,Brazil,Latin America and Caribbean,religion,13839
+UA,Ukraine,Europe,migration,13806
+EG,Egypt,Africa,religion,13802
+BG,Bulgaria,Europe,health,13780
+PH,Philippines,Southeast Asia,crime,13703
+IL,Israel,Middle East,migration,13648
+GR,Greece,Europe,elections,13637
+AZ,Azerbaijan,Central Asia and Caucasus,geopolitics,13530
+CH,Switzerland,Europe,crime,13519
+IR,Iran,Middle East,terrorism,13501
+CO,Colombia,Latin America and Caribbean,environment,13465
+RO,Romania,Europe,elections,13327
+SG,Singapore,Southeast Asia,economy,13308
+PK,Pakistan,South Asia,health,13082
+AR,Argentina,Latin America and Caribbean,elections,13078
+AL,Albania,Europe,protest,13048
+AM,Armenia,Central Asia and Caucasus,geopolitics,13043
+ID,Indonesia,Southeast Asia,geopolitics,13038
+BR,Brazil,Latin America and Caribbean,protest,13001
+IT,Italy,Europe,migration,12970
+NG,Nigeria,Africa,tech,12966
+SG,Singapore,Southeast Asia,other,12962
+PL,Poland,Europe,environment,12918
+BD,Bangladesh,South Asia,war_conflict,12802
+DE,Germany,Europe,migration,12799
+IE,Ireland,Europe,war_conflict,12793
+MX,Mexico,Latin America and Caribbean,protest,12789
+NO,Norway,Europe,economy,12756
+CL,Chile,Latin America and Caribbean,health,12731
+IE,Ireland,Europe,crime,12726
+VE,Venezuela,Latin America and Caribbean,health,12582
+BE,Belgium,Europe,geopolitics,12546
+FR,France,Europe,migration,12517
+FI,Finland,Europe,crime,12452
+BQ,Caribbean Netherlands,Latin America and Caribbean,health,12442
+CA,Canada,North America,protest,12314
+AE,United Arab Emirates,Middle East,other,12267
+VE,Venezuela,Latin America and Caribbean,war_conflict,12216
+TH,Thailand,Southeast Asia,crime,12191
+NP,Nepal,South Asia,economy,12151
+SN,Senegal,Africa,other,12092
+EG,Egypt,Africa,disaster,12063
+BG,Bulgaria,Europe,disaster,11987
+SI,Slovenia,Europe,other,11943
+AU,Australia,Oceania,cyber,11917
+CA,Canada,North America,migration,11850
+NZ,New Zealand,Oceania,economy,11832
+PY,Paraguay,Latin America and Caribbean,economy,11781
+"",Unmapped,Other/Unmapped,crime,11772
+TH,Thailand,Southeast Asia,disaster,11733
+IQ,Iraq,Middle East,geopolitics,11728
+IT,Italy,Europe,terrorism,11715
+PE,Peru,Latin America and Caribbean,disaster,11708
+LB,Lebanon,Middle East,war_conflict,11688
+PH,Philippines,Southeast Asia,geopolitics,11647
+KR,South Korea,East Asia,environment,11619
+MK,North Macedonia,Europe,crime,11595
+DE,Germany,Europe,local_politics,11577
+SY,Syria,Middle East,war_conflict,11576
+BQ,Caribbean Netherlands,Latin America and Caribbean,crime,11572
+PT,Portugal,Europe,crime,11500
+AZ,Azerbaijan,Central Asia and Caucasus,economy,11453
+CU,Cuba,Latin America and Caribbean,geopolitics,11445
+NG,Nigeria,Africa,disaster,11402
+FR,France,Europe,cyber,11297
+GR,Greece,Europe,religion,11293
+JO,Jordan,Middle East,other,11239
+MX,Mexico,Latin America and Caribbean,migration,11236
+IQ,Iraq,Middle East,war_conflict,11223
+KR,South Korea,East Asia,elections,11192
+LB,Lebanon,Middle East,geopolitics,11128
+IN,India,South Asia,migration,11119
+PH,Philippines,Southeast Asia,health,11085
+SE,Sweden,Europe,tech,11076
+PL,Poland,Europe,protest,11049
+AU,Australia,Oceania,religion,11044
+ZA,South Africa,Africa,war_conflict,10908
+MA,Morocco,Africa,economy,10884
+UA,Ukraine,Europe,religion,10870
+AE,United Arab Emirates,Middle East,economy,10848
+PK,Pakistan,South Asia,terrorism,10795
+MY,Malaysia,Southeast Asia,economy,10750
+ID,Indonesia,Southeast Asia,elections,10688
+SY,Syria,Middle East,geopolitics,10626
+NO,Norway,Europe,health,10585
+UA,Ukraine,Europe,terrorism,10521
+ZA,South Africa,Africa,health,10504
+MY,Malaysia,Southeast Asia,other,10481
+AL,Albania,Europe,geopolitics,10464
+SA,Saudi Arabia,Middle East,crime,10460
+AU,Australia,Oceania,local_politics,10442
+PE,Peru,Latin America and Caribbean,religion,10442
+ID,Indonesia,Southeast Asia,religion,10424
+MA,Morocco,Africa,geopolitics,10392
+CZ,Czechia,Europe,health,10373
+PE,Peru,Latin America and Caribbean,economy,10355
+BG,Bulgaria,Europe,war_conflict,10354
+FR,France,Europe,local_politics,10232
+DK,Denmark,Europe,crime,10199
+BD,Bangladesh,South Asia,economy,10155
+CY,Cyprus,Middle East,economy,10149
+HK,Hong Kong,East Asia,other,10147
+SA,Saudi Arabia,Middle East,religion,10133
+MD,Moldova,Europe,geopolitics,10102
+SE,Sweden,Europe,protest,10067
+HU,Hungary,Europe,geopolitics,10061
+HR,Croatia,Europe,war_conflict,9976
+NP,Nepal,South Asia,environment,9965
+FI,Finland,Europe,health,9965
+HU,Hungary,Europe,economy,9951
+VE,Venezuela,Latin America and Caribbean,disaster,9941
+AL,Albania,Europe,economy,9913
+SK,Slovakia,Europe,other,9912
+IR,Iran,Middle East,environment,9873
+BE,Belgium,Europe,crime,9865
+HR,Croatia,Europe,geopolitics,9861
+QA,Qatar,Middle East,other,9824
+DE,Germany,Europe,cyber,9731
+BD,Bangladesh,South Asia,health,9730
+VE,Venezuela,Latin America and Caribbean,elections,9720
+SY,Syria,Middle East,other,9701
+GR,Greece,Europe,protest,9692
+TH,Thailand,Southeast Asia,geopolitics,9641
+NG,Nigeria,Africa,environment,9624
+CH,Switzerland,Europe,geopolitics,9605
+PH,Philippines,Southeast Asia,war_conflict,9523
+KR,South Korea,East Asia,disaster,9520
+NP,Nepal,South Asia,health,9509
+IT,Italy,Europe,cyber,9490
+CN,China,East Asia,local_politics,9484
+NP,Nepal,South Asia,crime,9456
+KZ,Kazakhstan,Central Asia and Caucasus,other,9448
+UY,Uruguay,Latin America and Caribbean,other,9433
+NO,Norway,Europe,crime,9425
+EC,Ecuador,Latin America and Caribbean,other,9393
+DK,Denmark,Europe,economy,9381
+CL,Chile,Latin America and Caribbean,crime,9343
+FI,Finland,Europe,geopolitics,9320
+GR,Greece,Europe,local_politics,9310
+BD,Bangladesh,South Asia,other,9296
+EG,Egypt,Africa,tech,9279
+HK,Hong Kong,East Asia,health,9262
+CZ,Czechia,Europe,crime,9231
+ZA,South Africa,Africa,geopolitics,9224
+PE,Peru,Latin America and Caribbean,geopolitics,9206
+IL,Israel,Middle East,environment,9203
+BY,Belarus,Europe,other,9186
+AT,Austria,Europe,environment,9170
+MA,Morocco,Africa,crime,9138
+MY,Malaysia,Southeast Asia,crime,9044
+RS,Serbia,Europe,protest,9041
+CL,Chile,Latin America and Caribbean,disaster,9000
+TW,Taiwan,East Asia,local_politics,8949
+BE,Belgium,Europe,health,8943
+AM,Armenia,Central Asia and Caucasus,economy,8923
+CU,Cuba,Latin America and Caribbean,economy,8919
+CY,Cyprus,Middle East,crime,8907
+PY,Paraguay,Latin America and Caribbean,crime,8867
+AU,Australia,Oceania,migration,8855
+CN,China,East Asia,terrorism,8833
+CA,Canada,North America,religion,8796
+TR,Türkiye,Middle East,terrorism,8776
+PL,Poland,Europe,tech,8766
+SA,Saudi Arabia,Middle East,protest,8714
+MK,North Macedonia,Europe,economy,8701
+AM,Armenia,Central Asia and Caucasus,crime,8685
+BG,Bulgaria,Europe,environment,8670
+BD,Bangladesh,South Asia,geopolitics,8658
+CH,Switzerland,Europe,disaster,8645
+SD,Sudan,Africa,war_conflict,8601
+DK,Denmark,Europe,health,8591
+CH,Switzerland,Europe,war_conflict,8552
+RS,Serbia,Europe,disaster,8545
+CH,Switzerland,Europe,environment,8526
+CA,Canada,North America,local_politics,8444
+CO,Colombia,Latin America and Caribbean,local_politics,8429
+KE,Kenya,Africa,health,8401
+LV,Latvia,Europe,other,8395
+CA,Canada,North America,cyber,8384
+GR,Greece,Europe,migration,8346
+NO,Norway,Europe,geopolitics,8337
+EG,Egypt,Africa,environment,8314
+TH,Thailand,Southeast Asia,environment,8305
+LT,Lithuania,Europe,geopolitics,8251
+BR,Brazil,Latin America and Caribbean,terrorism,8222
+GH,Ghana,Africa,economy,8215
+KP,North Korea,East Asia,geopolitics,8186
+HU,Hungary,Europe,crime,8179
+HK,Hong Kong,East Asia,tech,8174
+AR,Argentina,Latin America and Caribbean,tech,8140
+PY,Paraguay,Latin America and Caribbean,geopolitics,8132
+PT,Portugal,Europe,war_conflict,8130
+BD,Bangladesh,South Asia,religion,8124
+TH,Thailand,Southeast Asia,tech,8118
+PT,Portugal,Europe,geopolitics,8110
+NZ,New Zealand,Oceania,health,8104
+PT,Portugal,Europe,disaster,8103
+TH,Thailand,Southeast Asia,war_conflict,8077
+DZ,Algeria,Africa,other,8030
+IE,Ireland,Europe,tech,7976
+CL,Chile,Latin America and Caribbean,tech,7957
+AL,Albania,Europe,health,7945
+PE,Peru,Latin America and Caribbean,war_conflict,7938
+JO,Jordan,Middle East,war_conflict,7897
+GH,Ghana,Africa,other,7853
+AU,Australia,Oceania,terrorism,7852
+CY,Cyprus,Middle East,health,7844
+CO,Colombia,Latin America and Caribbean,terrorism,7835
+CU,Cuba,Latin America and Caribbean,war_conflict,7790
+SA,Saudi Arabia,Middle East,environment,7780
+RE,Réunion,Africa,other,7721
+LT,Lithuania,Europe,economy,7713
+PL,Poland,Europe,religion,7698
+CO,Colombia,Latin America and Caribbean,tech,7684
+EC,Ecuador,Latin America and Caribbean,crime,7663
+LT,Lithuania,Europe,war_conflict,7636
+SA,Saudi Arabia,Middle East,tech,7636
+DK,Denmark,Europe,geopolitics,7614
+CL,Chile,Latin America and Caribbean,environment,7562
+MK,North Macedonia,Europe,health,7552
+EE,Estonia,Europe,other,7519
+KP,North Korea,East Asia,war_conflict,7500
+PL,Poland,Europe,terrorism,7488
+PA,Panama,Latin America and Caribbean,disaster,7465
+HR,Croatia,Europe,disaster,7437
+MY,Malaysia,Southeast Asia,health,7418
+FI,Finland,Europe,war_conflict,7384
+UA,Ukraine,Europe,cyber,7359
+BO,Bolivia,Latin America and Caribbean,crime,7343
+CZ,Czechia,Europe,war_conflict,7341
+PH,Philippines,Southeast Asia,disaster,7331
+PL,Poland,Europe,elections,7317
+LT,Lithuania,Europe,crime,7296
+BE,Belgium,Europe,war_conflict,7256
+MA,Morocco,Africa,war_conflict,7254
+MX,Mexico,Latin America and Caribbean,religion,7253
+SY,Syria,Middle East,crime,7250
+JP,Japan,East Asia,cyber,7221
+RO,Romania,Europe,tech,7210
+NG,Nigeria,Africa,religion,7164
+MU,Mauritius,Africa,other,7146
+IE,Ireland,Europe,disaster,7138
+KE,Kenya,Africa,other,7124
+MA,Morocco,Africa,health,7106
+BY,Belarus,Europe,geopolitics,7104
+AZ,Azerbaijan,Central Asia and Caucasus,war_conflict,7102
+SE,Sweden,Europe,religion,7013
+TN,Tunisia,Africa,other,7009
+PT,Portugal,Europe,environment,7002
+CH,Switzerland,Europe,tech,6998
+NP,Nepal,South Asia,geopolitics,6961
+JP,Japan,East Asia,protest,6954
+BA,Bosnia,Europe,other,6948
+KR,South Korea,East Asia,cyber,6911
+PY,Paraguay,Latin America and Caribbean,other,6896
+AT,Austria,Europe,war_conflict,6838
+KE,Kenya,Africa,economy,6823
+AT,Austria,Europe,disaster,6792
+CG,Congo - Brazzaville,Africa,health,6728
+PK,Pakistan,South Asia,protest,6713
+MD,Moldova,Europe,economy,6674
+KE,Kenya,Africa,crime,6656
+PA,Panama,Latin America and Caribbean,other,6653
+AR,Argentina,Latin America and Caribbean,protest,6627
+ZA,South Africa,Africa,tech,6603
+YE,Yemen,Middle East,terrorism,6588
+AT,Austria,Europe,geopolitics,6588
+VN,Vietnam,Southeast Asia,migration,6586
+PK,Pakistan,South Asia,tech,6581
+FI,Finland,Europe,environment,6577
+HK,Hong Kong,East Asia,crime,6553
+BG,Bulgaria,Europe,elections,6531
+LK,Sri Lanka,South Asia,other,6520
+TR,Türkiye,Middle East,cyber,6499
+CY,Cyprus,Middle East,geopolitics,6493
+LY,Libya,Africa,other,6464
+"",Unmapped,Other/Unmapped,environment,6459
+MY,Malaysia,Southeast Asia,geopolitics,6453
+PE,Peru,Latin America and Caribbean,environment,6448
+NO,Norway,Europe,war_conflict,6432
+HR,Croatia,Europe,environment,6395
+PK,Pakistan,South Asia,disaster,6381
+AM,Armenia,Central Asia and Caucasus,war_conflict,6366
+IE,Ireland,Europe,protest,6358
+MA,Morocco,Africa,migration,6354
+"",Unmapped,Other/Unmapped,economy,6353
+HT,Haiti,Latin America and Caribbean,war_conflict,6334
+PH,Philippines,Southeast Asia,tech,6331
+DK,Denmark,Europe,war_conflict,6330
+SD,Sudan,Africa,geopolitics,6327
+NG,Nigeria,Africa,protest,6321
+RS,Serbia,Europe,environment,6298
+LB,Lebanon,Middle East,terrorism,6289
+SY,Syria,Middle East,economy,6285
+PT,Portugal,Europe,protest,6277
+HK,Hong Kong,East Asia,geopolitics,6232
+CU,Cuba,Latin America and Caribbean,health,6231
+LK,Sri Lanka,South Asia,economy,6219
+BQ,Caribbean Netherlands,Latin America and Caribbean,war_conflict,6187
+AF,Afghanistan,South Asia,war_conflict,6186
+GT,Guatemala,Latin America and Caribbean,other,6179
+LT,Lithuania,Europe,health,6178
+IQ,Iraq,Middle East,other,6168
+YE,Yemen,Middle East,health,6117
+JO,Jordan,Middle East,religion,6115
+RO,Romania,Europe,religion,6108
+LY,Libya,Africa,geopolitics,6108
+"",Unmapped,Other/Unmapped,health,6080
+KZ,Kazakhstan,Central Asia and Caucasus,economy,6073
+IS,Iceland,Europe,other,6044
+IQ,Iraq,Middle East,economy,6005
+SG,Singapore,Southeast Asia,health,6004
+"",Unmapped,Other/Unmapped,geopolitics,5969
+MD,Moldova,Europe,crime,5952
+HU,Hungary,Europe,health,5937
+LV,Latvia,Europe,economy,5934
+EC,Ecuador,Latin America and Caribbean,health,5913
+CU,Cuba,Latin America and Caribbean,crime,5908
+EC,Ecuador,Latin America and Caribbean,disaster,5880
+JO,Jordan,Middle East,geopolitics,5878
+CU,Cuba,Latin America and Caribbean,other,5844
+CZ,Czechia,Europe,elections,5817
+TN,Tunisia,Africa,economy,5812
+SY,Syria,Middle East,health,5806
+BQ,Caribbean Netherlands,Latin America and Caribbean,geopolitics,5805
+JO,Jordan,Middle East,crime,5805
+IQ,Iraq,Middle East,crime,5748
+BO,Bolivia,Latin America and Caribbean,economy,5744
+BQ,Caribbean Netherlands,Latin America and Caribbean,disaster,5741
+HK,Hong Kong,East Asia,environment,5736
+SI,Slovenia,Europe,economy,5716
+SK,Slovakia,Europe,geopolitics,5716
+CL,Chile,Latin America and Caribbean,war_conflict,5702
+PK,Pakistan,South Asia,religion,5683
+"",Unmapped,Other/Unmapped,disaster,5662
+CL,Chile,Latin America and Caribbean,geopolitics,5639
+FI,Finland,Europe,disaster,5614
+PE,Peru,Latin America and Caribbean,elections,5588
+"",Unmapped,Other/Unmapped,war_conflict,5574
+SE,Sweden,Europe,migration,5571
+CO,Colombia,Latin America and Caribbean,protest,5563
+KR,South Korea,East Asia,local_politics,5554
+RS,Serbia,Europe,tech,5554
+JP,Japan,East Asia,elections,5549
+ZA,South Africa,Africa,disaster,5489
+JO,Jordan,Middle East,economy,5489
+NZ,New Zealand,Oceania,elections,5482
+NZ,New Zealand,Oceania,crime,5472
+LK,Sri Lanka,South Asia,crime,5438
+SK,Slovakia,Europe,crime,5432
+HT,Haiti,Latin America and Caribbean,geopolitics,5426
+IQ,Iraq,Middle East,terrorism,5404
+EC,Ecuador,Latin America and Caribbean,war_conflict,5389
+AF,Afghanistan,South Asia,geopolitics,5361
+AZ,Azerbaijan,Central Asia and Caucasus,crime,5341
+SN,Senegal,Africa,economy,5330
+BA,Bosnia,Europe,crime,5320
+MK,North Macedonia,Europe,geopolitics,5299
+PL,Poland,Europe,migration,5298
+AE,United Arab Emirates,Middle East,tech,5268
+LY,Libya,Africa,economy,5248
+PH,Philippines,Southeast Asia,environment,5226
+AF,Afghanistan,South Asia,terrorism,5213
+CG,Congo - Brazzaville,Africa,disaster,5198
+HT,Haiti,Latin America and Caribbean,crime,5187
+SK,Slovakia,Europe,health,5186
+GL,Greenland,North America,geopolitics,5186
+CZ,Czechia,Europe,disaster,5181
+NO,Norway,Europe,environment,5176
+TW,Taiwan,East Asia,protest,5160
+ID,Indonesia,Southeast Asia,migration,5149
+BO,Bolivia,Latin America and Caribbean,other,5145
+SG,Singapore,Southeast Asia,tech,5129
+CZ,Czechia,Europe,environment,5128
+ZA,South Africa,Africa,environment,5110
+PS,Palestine,Middle East,war_conflict,5081
+VN,Vietnam,Southeast Asia,local_politics,5061
+JO,Jordan,Middle East,health,5058
+EG,Egypt,Africa,local_politics,5054
+SK,Slovakia,Europe,economy,5048
+CY,Cyprus,Middle East,war_conflict,5046
+NO,Norway,Europe,disaster,5045
+LB,Lebanon,Middle East,crime,5030
+RO,Romania,Europe,local_politics,5029
+KP,North Korea,East Asia,cyber,5026
+KG,Kyrgyzstan,Central Asia and Caucasus,other,5017
+PL,Poland,Europe,local_politics,4988
+MY,Malaysia,Southeast Asia,tech,4977
+AT,Austria,Europe,tech,4960
+BD,Bangladesh,South Asia,disaster,4929
+CZ,Czechia,Europe,tech,4906
+IE,Ireland,Europe,environment,4904
+IE,Ireland,Europe,religion,4884
+BY,Belarus,Europe,economy,4864
+QA,Qatar,Middle East,geopolitics,4856
+LB,Lebanon,Middle East,other,4849
+FI,Finland,Europe,tech,4833
+TW,Taiwan,East Asia,religion,4824
+LY,Libya,Africa,war_conflict,4823
+IR,Iran,Middle East,migration,4815
+IQ,Iraq,Middle East,religion,4801
+BO,Bolivia,Latin America and Caribbean,health,4795
+JE,Jersey,Europe,other,4783
+SI,Slovenia,Europe,crime,4775
+ZA,South Africa,Africa,elections,4771
+BO,Bolivia,Latin America and Caribbean,geopolitics,4759
+UY,Uruguay,Latin America and Caribbean,health,4756
+YE,Yemen,Middle East,crime,4714
+SG,Singapore,Southeast Asia,crime,4707
+HU,Hungary,Europe,war_conflict,4702
+NO,Norway,Europe,tech,4681
+KE,Kenya,Africa,war_conflict,4680
+LV,Latvia,Europe,geopolitics,4651
+VE,Venezuela,Latin America and Caribbean,protest,4647
+NP,Nepal,South Asia,war_conflict,4647
+EC,Ecuador,Latin America and Caribbean,geopolitics,4626
+ZA,South Africa,Africa,local_politics,4622
+KR,South Korea,East Asia,protest,4621
+LU,Luxembourg,Europe,other,4609
+BQ,Caribbean Netherlands,Latin America and Caribbean,environment,4599
+DK,Denmark,Europe,tech,4597
+KZ,Kazakhstan,Central Asia and Caucasus,crime,4594
+KE,Kenya,Africa,disaster,4582
+YE,Yemen,Middle East,disaster,4580
+BY,Belarus,Europe,war_conflict,4543
+BE,Belgium,Europe,environment,4537
+IR,Iran,Middle East,cyber,4535
+QA,Qatar,Middle East,economy,4521
+MK,North Macedonia,Europe,war_conflict,4502
+BR,Brazil,Latin America and Caribbean,migration,4499
+LT,Lithuania,Europe,environment,4498
+BE,Belgium,Europe,disaster,4496
+KE,Kenya,Africa,geopolitics,4486
+AE,United Arab Emirates,Middle East,health,4481
+MY,Malaysia,Southeast Asia,environment,4480
+ET,Ethiopia,Africa,geopolitics,4480
+ET,Ethiopia,Africa,war_conflict,4468
+AF,Afghanistan,South Asia,crime,4463
+BQ,Caribbean Netherlands,Latin America and Caribbean,protest,4459
+CG,Congo - Brazzaville,Africa,geopolitics,4458
+PK,Pakistan,South Asia,environment,4453
+SI,Slovenia,Europe,health,4446
+JO,Jordan,Middle East,terrorism,4407
+NZ,New Zealand,Oceania,geopolitics,4368
+CO,Colombia,Latin America and Caribbean,elections,4363
+MA,Morocco,Africa,disaster,4359
+EC,Ecuador,Latin America and Caribbean,economy,4358
+SG,Singapore,Southeast Asia,environment,4356
+UG,Uganda,Africa,health,4344
+SE,Sweden,Europe,terrorism,4309
+SN,Senegal,Africa,health,4306
+GT,Guatemala,Latin America and Caribbean,crime,4297
+ID,Indonesia,Southeast Asia,protest,4295
+KR,South Korea,East Asia,migration,4268
+GH,Ghana,Africa,health,4263
+GR,Greece,Europe,terrorism,4262
+SE,Sweden,Europe,cyber,4246
+BQ,Caribbean Netherlands,Latin America and Caribbean,tech,4243
+AZ,Azerbaijan,Central Asia and Caucasus,environment,4230
+KP,North Korea,East Asia,economy,4216
+TN,Tunisia,Africa,health,4196
+ES,Spain,Europe,cyber,4186
+KZ,Kazakhstan,Central Asia and Caucasus,geopolitics,4180
+BH,Bahrain,Middle East,other,4161
+HU,Hungary,Europe,environment,4145
+AT,Austria,Europe,religion,4124
+SG,Singapore,Southeast Asia,geopolitics,4113
+NZ,New Zealand,Oceania,environment,4093
+ZA,South Africa,Africa,protest,4076
+BO,Bolivia,Latin America and Caribbean,war_conflict,4069
+MY,Malaysia,Southeast Asia,war_conflict,4066
+CZ,Czechia,Europe,local_politics,4065
+MC,Monaco,Europe,other,4063
+MD,Moldova,Europe,war_conflict,4060
+BD,Bangladesh,South Asia,protest,4034
+NZ,New Zealand,Oceania,disaster,4034
+PY,Paraguay,Latin America and Caribbean,health,4034
+AM,Armenia,Central Asia and Caucasus,health,4028
+AL,Albania,Europe,elections,4017
+GH,Ghana,Africa,crime,4012
+AF,Afghanistan,South Asia,health,4011
+AE,United Arab Emirates,Middle East,geopolitics,4011
+MY,Malaysia,Southeast Asia,disaster,4004
+MX,Mexico,Latin America and Caribbean,terrorism,4001
+UY,Uruguay,Latin America and Caribbean,religion,3979
+RO,Romania,Europe,cyber,3964
+LK,Sri Lanka,South Asia,war_conflict,3947
+SD,Sudan,Africa,health,3941
+DK,Denmark,Europe,environment,3920
+BE,Belgium,Europe,tech,3917
+SY,Syria,Middle East,religion,3884
+MA,Morocco,Africa,elections,3883
+VN,Vietnam,Southeast Asia,elections,3873
+BD,Bangladesh,South Asia,terrorism,3867
+RS,Serbia,Europe,religion,3867
+TR,Türkiye,Middle East,migration,3851
+UG,Uganda,Africa,other,3835
+AR,Argentina,Latin America and Caribbean,migration,3821
+EG,Egypt,Africa,terrorism,3820
+KE,Kenya,Africa,environment,3813
+SY,Syria,Middle East,terrorism,3798
+NZ,New Zealand,Oceania,war_conflict,3769
+IQ,Iraq,Middle East,health,3760
+RO,Romania,Europe,protest,3756
+BG,Bulgaria,Europe,local_politics,3755
+UZ,Uzbekistan,Central Asia and Caucasus,other,3751
+SN,Senegal,Africa,crime,3747
+NG,Nigeria,Africa,terrorism,3741
+IL,Israel,Middle East,cyber,3724
+BY,Belarus,Europe,crime,3718
+PK,Pakistan,South Asia,local_politics,3704
+PA,Panama,Latin America and Caribbean,health,3704
+BE,Belgium,Europe,protest,3698
+PA,Panama,Latin America and Caribbean,economy,3687
+AT,Austria,Europe,protest,3660
+MU,Mauritius,Africa,economy,3655
+AM,Armenia,Central Asia and Caucasus,environment,3654
+LB,Lebanon,Middle East,health,3639
+HR,Croatia,Europe,elections,3637
+YE,Yemen,Middle East,economy,3636
+AE,United Arab Emirates,Middle East,war_conflict,3627
+CH,Switzerland,Europe,protest,3611
+LK,Sri Lanka,South Asia,health,3576
+VN,Vietnam,Southeast Asia,religion,3560
+UY,Uruguay,Latin America and Caribbean,economy,3558
+TW,Taiwan,East Asia,cyber,3552
+AE,United Arab Emirates,Middle East,crime,3548
+TN,Tunisia,Africa,crime,3540
+PH,Philippines,Southeast Asia,local_politics,3531
+HR,Croatia,Europe,local_politics,3524
+KW,Kuwait,Middle East,other,3515
+LY,Libya,Africa,crime,3511
+AZ,Azerbaijan,Central Asia and Caucasus,health,3501
+SG,Singapore,Southeast Asia,disaster,3479
+OM,Oman,Middle East,other,3478
+VE,Venezuela,Latin America and Caribbean,tech,3466
+MK,North Macedonia,Europe,environment,3462
+LV,Latvia,Europe,health,3460
+HK,Hong Kong,East Asia,cyber,3457
+AD,Andorra,Europe,other,3456
+MU,Mauritius,Africa,crime,3445
+PS,Palestine,Middle East,crime,3431
+CH,Switzerland,Europe,elections,3425
+SN,Senegal,Africa,disaster,3424
+LB,Lebanon,Middle East,economy,3420
+DK,Denmark,Europe,disaster,3415
+LT,Lithuania,Europe,disaster,3413
+RO,Romania,Europe,migration,3410
+BD,Bangladesh,South Asia,environment,3394
+AM,Armenia,Central Asia and Caucasus,elections,3387
+MU,Mauritius,Africa,health,3377
+CU,Cuba,Latin America and Caribbean,disaster,3375
+GT,Guatemala,Latin America and Caribbean,health,3361
+CY,Cyprus,Middle East,environment,3356
+CY,Cyprus,Middle East,disaster,3349
+MD,Moldova,Europe,health,3344
+BD,Bangladesh,South Asia,tech,3344
+PT,Portugal,Europe,religion,3336
+CY,Cyprus,Middle East,elections,3322
+EE,Estonia,Europe,geopolitics,3321
+KP,North Korea,East Asia,other,3317
+YE,Yemen,Middle East,other,3280
+PL,Poland,Europe,cyber,3269
+AM,Armenia,Central Asia and Caucasus,religion,3258
+SD,Sudan,Africa,crime,3257
+SY,Syria,Middle East,disaster,3243
+KP,North Korea,East Asia,crime,3242
+VN,Vietnam,Southeast Asia,cyber,3208
+AE,United Arab Emirates,Middle East,environment,3207
+AF,Afghanistan,South Asia,other,3206
+SD,Sudan,Africa,disaster,3204
+UY,Uruguay,Latin America and Caribbean,geopolitics,3201
+PA,Panama,Latin America and Caribbean,geopolitics,3194
+LV,Latvia,Europe,crime,3182
+GH,Ghana,Africa,geopolitics,3173
+UA,Ukraine,Europe,local_politics,3154
+NZ,New Zealand,Oceania,tech,3147
+VE,Venezuela,Latin America and Caribbean,environment,3143
+KH,Cambodia,Southeast Asia,geopolitics,3129
+HK,Hong Kong,East Asia,disaster,3129
+PT,Portugal,Europe,tech,3125
+LU,Luxembourg,Europe,economy,3108
+BA,Bosnia,Europe,war_conflict,3105
+OM,Oman,Middle East,economy,3101
+MA,Morocco,Africa,environment,3097
+PH,Philippines,Southeast Asia,protest,3097
+GT,Guatemala,Latin America and Caribbean,war_conflict,3095
+CG,Congo - Brazzaville,Africa,war_conflict,3085
+PS,Palestine,Middle East,geopolitics,3082
+BA,Bosnia,Europe,geopolitics,3076
+TW,Taiwan,East Asia,migration,3066
+BA,Bosnia,Europe,economy,3058
+YE,Yemen,Middle East,environment,3053
+HR,Croatia,Europe,religion,3051
+CA,Canada,North America,terrorism,3047
+SI,Slovenia,Europe,elections,3047
+RS,Serbia,Europe,terrorism,3044
+PT,Portugal,Europe,local_politics,3031
+BG,Bulgaria,Europe,protest,3030
+KG,Kyrgyzstan,Central Asia and Caucasus,economy,3023
+AZ,Azerbaijan,Central Asia and Caucasus,religion,3023
+GT,Guatemala,Latin America and Caribbean,economy,3010
+PA,Panama,Latin America and Caribbean,crime,3001
+CU,Cuba,Latin America and Caribbean,protest,3000
+KZ,Kazakhstan,Central Asia and Caucasus,health,2991
+JM,Jamaica,Latin America and Caribbean,other,2988
+SD,Sudan,Africa,economy,2986
+GH,Ghana,Africa,tech,2984
+PS,Palestine,Middle East,other,2976
+KR,South Korea,East Asia,religion,2969
+BR,Brazil,Latin America and Caribbean,cyber,2964
+"",Unmapped,Other/Unmapped,elections,2963
+DZ,Algeria,Africa,economy,2957
+LY,Libya,Africa,health,2950
+LV,Latvia,Europe,war_conflict,2949
+EC,Ecuador,Latin America and Caribbean,elections,2948
+ML,Mali,Africa,other,2943
+DZ,Algeria,Africa,crime,2940
+QA,Qatar,Middle East,war_conflict,2937
+LB,Lebanon,Middle East,religion,2932
+UZ,Uzbekistan,Central Asia and Caucasus,economy,2921
+HU,Hungary,Europe,tech,2914
+SI,Slovenia,Europe,environment,2905
+NP,Nepal,South Asia,elections,2892
+AL,Albania,Europe,environment,2892
+PS,Palestine,Middle East,health,2890
+JP,Japan,East Asia,religion,2888
+KH,Cambodia,Southeast Asia,economy,2885
+EG,Egypt,Africa,protest,2883
+MD,Moldova,Europe,elections,2882
+RW,Rwanda,Africa,geopolitics,2874
+CZ,Czechia,Europe,protest,2870
+PY,Paraguay,Latin America and Caribbean,war_conflict,2857
+MY,Malaysia,Southeast Asia,elections,2848
+AZ,Azerbaijan,Central Asia and Caucasus,tech,2842
+SK,Slovakia,Europe,elections,2841
+ZW,Zimbabwe,Africa,other,2839
+SI,Slovenia,Europe,geopolitics,2834
+LK,Sri Lanka,South Asia,geopolitics,2818
+SO,Somalia,Africa,war_conflict,2814
+VE,Venezuela,Latin America and Caribbean,religion,2804
+DZ,Algeria,Africa,geopolitics,2804
+ME,Montenegro,Europe,other,2796
+HU,Hungary,Europe,disaster,2796
+CO,Colombia,Latin America and Caribbean,religion,2795
+JP,Japan,East Asia,migration,2794
+CU,Cuba,Latin America and Caribbean,tech,2786
+BY,Belarus,Europe,health,2775
+BO,Bolivia,Latin America and Caribbean,environment,2744
+BE,Belgium,Europe,cyber,2727
+CM,Cameroon,Africa,other,2727
+MA,Morocco,Africa,tech,2716
+BA,Bosnia,Europe,health,2715
+VE,Venezuela,Latin America and Caribbean,migration,2702
+KE,Kenya,Africa,tech,2688
+AR,Argentina,Latin America and Caribbean,terrorism,2687
+DZ,Algeria,Africa,war_conflict,2684
+OM,Oman,Middle East,geopolitics,2682
+LB,Lebanon,Middle East,protest,2674
+UG,Uganda,Africa,economy,2668
+HR,Croatia,Europe,tech,2664
+CY,Cyprus,Middle East,tech,2663
+HU,Hungary,Europe,elections,2658
+KE,Kenya,Africa,elections,2656
+LK,Sri Lanka,South Asia,disaster,2651
+ZA,South Africa,Africa,terrorism,2620
+BQ,Caribbean Netherlands,Latin America and Caribbean,religion,2608
+AF,Afghanistan,South Asia,economy,2598
+PK,Pakistan,South Asia,elections,2595
+RE,Réunion,Africa,health,2591
+CH,Switzerland,Europe,cyber,2589
+BG,Bulgaria,Europe,tech,2583
+RS,Serbia,Europe,migration,2569
+BG,Bulgaria,Europe,religion,2564
+VE,Venezuela,Latin America and Caribbean,local_politics,2558
+EG,Egypt,Africa,migration,2535
+LY,Libya,Africa,disaster,2525
+GP,Guadeloupe,Latin America and Caribbean,other,2520
+LR,Liberia,Africa,economy,2515
+UY,Uruguay,Latin America and Caribbean,crime,2508
+YE,Yemen,Middle East,migration,2497
+AL,Albania,Europe,religion,2492
+JO,Jordan,Middle East,disaster,2491
+MA,Morocco,Africa,protest,2488
+KP,North Korea,East Asia,health,2473
+LV,Latvia,Europe,elections,2463
+NG,Nigeria,Africa,migration,2462
+GN,Guinea,Africa,other,2451
+KZ,Kazakhstan,Central Asia and Caucasus,war_conflict,2447
+KE,Kenya,Africa,religion,2436
+TH,Thailand,Southeast Asia,religion,2434
+SG,Singapore,Southeast Asia,war_conflict,2427
+AT,Austria,Europe,local_politics,2425
+HK,Hong Kong,East Asia,war_conflict,2425
+AL,Albania,Europe,migration,2425
+MX,Mexico,Latin America and Caribbean,cyber,2423
+VA,Vatican City,Europe,religion,2406
+PY,Paraguay,Latin America and Caribbean,disaster,2398
+UZ,Uzbekistan,Central Asia and Caucasus,geopolitics,2395
+SN,Senegal,Africa,geopolitics,2391
+FI,Finland,Europe,migration,2385
+ZA,South Africa,Africa,migration,2381
+YE,Yemen,Middle East,protest,2378
+BD,Bangladesh,South Asia,migration,2370
+SY,Syria,Middle East,migration,2369
+SK,Slovakia,Europe,war_conflict,2362
+VN,Vietnam,Southeast Asia,protest,2360
+AR,Argentina,Latin America and Caribbean,cyber,2355
+SO,Somalia,Africa,geopolitics,2346
+CO,Colombia,Latin America and Caribbean,migration,2332
+MK,North Macedonia,Europe,disaster,2331
+KG,Kyrgyzstan,Central Asia and Caucasus,geopolitics,2326
+GH,Ghana,Africa,war_conflict,2321
+UG,Uganda,Africa,geopolitics,2320
+BA,Bosnia,Europe,elections,2319
+KZ,Kazakhstan,Central Asia and Caucasus,environment,2305
+MW,Malawi,Africa,economy,2286
+OM,Oman,Middle East,disaster,2279
+OM,Oman,Middle East,war_conflict,2274
+AL,Albania,Europe,tech,2272
+DZ,Algeria,Africa,health,2271
+EC,Ecuador,Latin America and Caribbean,environment,2262
+GR,Greece,Europe,cyber,2257
+SA,Saudi Arabia,Middle East,migration,2256
+CH,Switzerland,Europe,religion,2250
+GT,Guatemala,Latin America and Caribbean,disaster,2246
+NO,Norway,Europe,protest,2244
+IS,Iceland,Europe,economy,2238
+JP,Japan,East Asia,local_politics,2233
+NG,Nigeria,Africa,cyber,2231
+LK,Sri Lanka,South Asia,environment,2218
+BE,Belgium,Europe,elections,2217
+NP,Nepal,South Asia,religion,2216
+EE,Estonia,Europe,economy,2211
+JO,Jordan,Middle East,tech,2209
+HR,Croatia,Europe,protest,2199
+GT,Guatemala,Latin America and Caribbean,geopolitics,2182
+TH,Thailand,Southeast Asia,migration,2178
+CR,Costa Rica,Latin America and Caribbean,other,2175
+DK,Denmark,Europe,protest,2166
+AL,Albania,Europe,disaster,2161
+ET,Ethiopia,Africa,economy,2160
+TZ,Tanzania,Africa,other,2154
+CM,Cameroon,Africa,economy,2152
+MU,Mauritius,Africa,geopolitics,2152
+MK,North Macedonia,Europe,religion,2151
+MN,Mongolia,East Asia,other,2148
+MA,Morocco,Africa,religion,2140
+MY,Malaysia,Southeast Asia,religion,2137
+LT,Lithuania,Europe,religion,2132
+MR,Mauritania,Africa,other,2132
+RO,Romania,Europe,terrorism,2120
+SN,Senegal,Africa,war_conflict,2119
+HT,Haiti,Latin America and Caribbean,other,2117
+AE,United Arab Emirates,Middle East,disaster,2115
+DO,Dominican Republic,Latin America and Caribbean,other,2115
+ML,Mali,Africa,war_conflict,2114
+IE,Ireland,Europe,migration,2109
+GP,Guadeloupe,Latin America and Caribbean,crime,2104
+MD,Moldova,Europe,disaster,2098
+SV,El Salvador,Latin America and Caribbean,crime,2098
+KH,Cambodia,Southeast Asia,war_conflict,2085
+NA,Namibia,Africa,other,2085
+ME,Montenegro,Europe,crime,2085
+PK,Pakistan,South Asia,migration,2084
+NP,Nepal,South Asia,tech,2082
+UG,Uganda,Africa,crime,2078
+PE,Peru,Latin America and Caribbean,tech,2065
+MW,Malawi,Africa,other,2064
+PS,Palestine,Middle East,religion,2059
+HN,Honduras,Latin America and Caribbean,other,2058
+UG,Uganda,Africa,war_conflict,2058
+PH,Philippines,Southeast Asia,religion,2044
+AT,Austria,Europe,migration,2041
+TH,Thailand,Southeast Asia,protest,2037
+SK,Slovakia,Europe,environment,2030
+KG,Kyrgyzstan,Central Asia and Caucasus,health,2025
+GH,Ghana,Africa,environment,2024
+CH,Switzerland,Europe,migration,2021
+SI,Slovenia,Europe,disaster,2020
+LV,Latvia,Europe,environment,2016
+SY,Syria,Middle East,protest,2015
+GL,Greenland,North America,environment,2014
+AQ,Antarctica,Other,disaster,2014
+KH,Cambodia,Southeast Asia,other,2011
+GY,Guyana,Latin America and Caribbean,geopolitics,2011
+LT,Lithuania,Europe,tech,1995
+KE,Kenya,Africa,local_politics,1993
+BO,Bolivia,Latin America and Caribbean,disaster,1990
+ZW,Zimbabwe,Africa,economy,1985
+"",Unmapped,Other/Unmapped,protest,1984
+IQ,Iraq,Middle East,protest,1982
+KG,Kyrgyzstan,Central Asia and Caucasus,crime,1982
+EE,Estonia,Europe,migration,1980
+JO,Jordan,Middle East,environment,1970
+PA,Panama,Latin America and Caribbean,war_conflict,1970
+GP,Guadeloupe,Latin America and Caribbean,geopolitics,1969
+KW,Kuwait,Middle East,economy,1959
+BD,Bangladesh,South Asia,elections,1952
+EE,Estonia,Europe,war_conflict,1950
+GL,Greenland,North America,war_conflict,1949
+SK,Slovakia,Europe,local_politics,1948
+ME,Montenegro,Europe,geopolitics,1942
+BQ,Caribbean Netherlands,Latin America and Caribbean,migration,1933
+MY,Malaysia,Southeast Asia,migration,1930
+CZ,Czechia,Europe,religion,1927
+AM,Armenia,Central Asia and Caucasus,migration,1908
+TZ,Tanzania,Africa,economy,1897
+NO,Norway,Europe,religion,1894
+EC,Ecuador,Latin America and Caribbean,tech,1893
+QA,Qatar,Middle East,health,1892
+BS,Bahamas,Latin America and Caribbean,other,1889
+VA,Vatican City,Europe,health,1883
+TN,Tunisia,Africa,war_conflict,1882
+FI,Finland,Europe,elections,1879
+BQ,Caribbean Netherlands,Latin America and Caribbean,cyber,1877
+TN,Tunisia,Africa,environment,1875
+OM,Oman,Middle East,health,1870
+SI,Slovenia,Europe,war_conflict,1868
+CG,Congo - Brazzaville,Africa,economy,1865
+UG,Uganda,Africa,disaster,1865
+SD,Sudan,Africa,migration,1854
+FJ,Fiji,Oceania,other,1842
+DO,Dominican Republic,Latin America and Caribbean,geopolitics,1840
+GE,Georgia,Central Asia and Caucasus,other,1839
+JM,Jamaica,Latin America and Caribbean,economy,1829
+EG,Egypt,Africa,elections,1827
+AF,Afghanistan,South Asia,religion,1825
+IQ,Iraq,Middle East,disaster,1824
+ML,Mali,Africa,economy,1819
+SV,El Salvador,Latin America and Caribbean,geopolitics,1818
+YE,Yemen,Middle East,religion,1816
+AQ,Antarctica,Other,environment,1807
+FJ,Fiji,Oceania,health,1806
+PE,Peru,Latin America and Caribbean,local_politics,1805
+AZ,Azerbaijan,Central Asia and Caucasus,disaster,1797
+DJ,Djibouti,Africa,war_conflict,1795
+JM,Jamaica,Latin America and Caribbean,crime,1792
+CL,Chile,Latin America and Caribbean,religion,1792
+MT,Malta,Europe,other,1791
+ET,Ethiopia,Africa,terrorism,1791
+PS,Palestine,Middle East,terrorism,1790
+HT,Haiti,Latin America and Caribbean,health,1787
+LT,Lithuania,Europe,local_politics,1779
+EE,Estonia,Europe,crime,1777
+BA,Bosnia,Europe,disaster,1773
+CL,Chile,Latin America and Caribbean,protest,1772
+LR,Liberia,Africa,geopolitics,1772
+PH,Philippines,Southeast Asia,cyber,1771
+RW,Rwanda,Africa,war_conflict,1764
+ID,Indonesia,Southeast Asia,terrorism,1761
+PH,Philippines,Southeast Asia,elections,1760
+LB,Lebanon,Middle East,disaster,1754
+SV,El Salvador,Latin America and Caribbean,war_conflict,1753
+ET,Ethiopia,Africa,health,1753
+PK,Pakistan,South Asia,cyber,1746
+JM,Jamaica,Latin America and Caribbean,health,1734
+MM,Myanmar,Southeast Asia,war_conflict,1734
+DO,Dominican Republic,Latin America and Caribbean,crime,1730
+YE,Yemen,Middle East,tech,1728
+CG,Congo - Brazzaville,Africa,other,1723
+ZW,Zimbabwe,Africa,crime,1721
+GN,Guinea,Africa,economy,1713
+FI,Finland,Europe,protest,1707
+JP,Japan,East Asia,terrorism,1702
+LT,Lithuania,Europe,protest,1699
+IQ,Iraq,Middle East,migration,1687
+UY,Uruguay,Latin America and Caribbean,war_conflict,1686
+HR,Croatia,Europe,migration,1685
+BS,Bahamas,Latin America and Caribbean,geopolitics,1685
+LT,Lithuania,Europe,migration,1683
+MK,North Macedonia,Europe,local_politics,1681
+SA,Saudi Arabia,Middle East,elections,1678
+MW,Malawi,Africa,crime,1677
+BO,Bolivia,Latin America and Caribbean,tech,1666
+CI,Côte d’Ivoire,Africa,other,1663
+MW,Malawi,Africa,health,1662
+MD,Moldova,Europe,environment,1659
+SD,Sudan,Africa,other,1653
+TN,Tunisia,Africa,disaster,1652
+KH,Cambodia,Southeast Asia,crime,1652
+SK,Slovakia,Europe,disaster,1650
+AZ,Azerbaijan,Central Asia and Caucasus,protest,1650
+MU,Mauritius,Africa,war_conflict,1650
+BH,Bahrain,Middle East,economy,1644
+GL,Greenland,North America,other,1634
+ML,Mali,Africa,geopolitics,1632
+LK,Sri Lanka,South Asia,tech,1630
+KW,Kuwait,Middle East,geopolitics,1628
+TJ,Tajikistan,Central Asia and Caucasus,geopolitics,1627
+EE,Estonia,Europe,health,1627
+DK,Denmark,Europe,religion,1624
+AM,Armenia,Central Asia and Caucasus,disaster,1622
+BD,Bangladesh,South Asia,local_politics,1620
+FJ,Fiji,Oceania,crime,1614
+ML,Mali,Africa,health,1613
+LK,Sri Lanka,South Asia,religion,1612
+RW,Rwanda,Africa,migration,1612
+BE,Belgium,Europe,migration,1604
+UY,Uruguay,Latin America and Caribbean,disaster,1600
+KH,Cambodia,Southeast Asia,health,1593
+LR,Liberia,Africa,crime,1592
+HN,Honduras,Latin America and Caribbean,crime,1591
+LV,Latvia,Europe,disaster,1589
+PG,Papua New Guinea,Oceania,other,1587
+GN,Guinea,Africa,health,1585
+CD,Congo - Kinshasa,Africa,health,1585
+CG,Congo - Brazzaville,Africa,crime,1584
+SV,El Salvador,Latin America and Caribbean,other,1581
+FI,Finland,Europe,religion,1581
+LU,Luxembourg,Europe,health,1580
+HT,Haiti,Latin America and Caribbean,economy,1577
+IE,Ireland,Europe,elections,1573
+AF,Afghanistan,South Asia,disaster,1571
+SY,Syria,Middle East,tech,1571
+AT,Austria,Europe,elections,1565
+DO,Dominican Republic,Latin America and Caribbean,health,1564
+SG,Singapore,Southeast Asia,cyber,1564
+JM,Jamaica,Latin America and Caribbean,disaster,1558
+CR,Costa Rica,Latin America and Caribbean,economy,1555
+SY,Syria,Middle East,environment,1554
+BF,Burkina Faso,Africa,other,1553
+PE,Peru,Latin America and Caribbean,protest,1551
+IS,Iceland,Europe,disaster,1539
+AF,Afghanistan,South Asia,migration,1536
+SO,Somalia,Africa,crime,1533
+KZ,Kazakhstan,Central Asia and Caucasus,disaster,1532
+NI,Nicaragua,Latin America and Caribbean,other,1528
+EC,Ecuador,Latin America and Caribbean,religion,1527
+SI,Slovenia,Europe,religion,1524
+GH,Ghana,Africa,disaster,1524
+ME,Montenegro,Europe,economy,1521
+IS,Iceland,Europe,health,1519
+DO,Dominican Republic,Latin America and Caribbean,economy,1517
+LR,Liberia,Africa,health,1516
+MK,North Macedonia,Europe,tech,1515
+MG,Madagascar,Africa,other,1512
+BY,Belarus,Europe,environment,1512
+OM,Oman,Middle East,environment,1509
+UG,Uganda,Africa,tech,1505
+TD,Chad,Africa,other,1503
+IL,Israel,Middle East,local_politics,1502
+LV,Latvia,Europe,tech,1502
+BE,Belgium,Europe,religion,1502
+DK,Denmark,Europe,cyber,1491
+HU,Hungary,Europe,protest,1489
+KW,Kuwait,Middle East,health,1486
+FI,Finland,Europe,local_politics,1484
+TN,Tunisia,Africa,geopolitics,1482
+QA,Qatar,Middle East,tech,1480
+HU,Hungary,Europe,religion,1479
+GY,Guyana,Latin America and Caribbean,other,1477
+CR,Costa Rica,Latin America and Caribbean,health,1471
+LU,Luxembourg,Europe,crime,1469
+SN,Senegal,Africa,migration,1467
+BM,Bermuda,North America,other,1463
+PY,Paraguay,Latin America and Caribbean,protest,1460
+ZM,Zambia,Africa,other,1459
+ET,Ethiopia,Africa,other,1457
+PA,Panama,Latin America and Caribbean,environment,1454
+MK,North Macedonia,Europe,elections,1451
+KH,Cambodia,Southeast Asia,disaster,1445
+MN,Mongolia,East Asia,economy,1441
+SI,Slovenia,Europe,local_politics,1440
+GL,Greenland,North America,disaster,1439
+HT,Haiti,Latin America and Caribbean,migration,1437
+MD,Moldova,Europe,migration,1436
+VE,Venezuela,Latin America and Caribbean,terrorism,1436
+GN,Guinea,Africa,crime,1429
+CU,Cuba,Latin America and Caribbean,religion,1427
+IE,Ireland,Europe,local_politics,1414
+AM,Armenia,Central Asia and Caucasus,protest,1412
+NA,Namibia,Africa,economy,1411
+AO,Angola,Africa,other,1411
+KW,Kuwait,Middle East,war_conflict,1410
+LA,Laos,Southeast Asia,other,1409
+PY,Paraguay,Latin America and Caribbean,environment,1400
+ML,Mali,Africa,crime,1397
+DM,Dominica,Latin America and Caribbean,other,1395
+MO,Macao,East Asia,other,1393
+ZM,Zambia,Africa,economy,1391
+BG,Bulgaria,Europe,migration,1391
+AF,Afghanistan,South Asia,tech,1390
+TH,Thailand,Southeast Asia,cyber,1388
+CI,Côte d’Ivoire,Africa,economy,1383
+TM,Turkmenistan,Central Asia and Caucasus,geopolitics,1382
+CZ,Czechia,Europe,cyber,1382
+DJ,Djibouti,Africa,environment,1377
+BQ,Caribbean Netherlands,Latin America and Caribbean,elections,1377
+CR,Costa Rica,Latin America and Caribbean,crime,1372
+JO,Jordan,Middle East,protest,1362
+GP,Guadeloupe,Latin America and Caribbean,elections,1362
+DJ,Djibouti,Africa,economy,1362
+RE,Réunion,Africa,economy,1361
+MK,North Macedonia,Europe,migration,1360
+LV,Latvia,Europe,migration,1356
+IE,Ireland,Europe,terrorism,1354
+KP,North Korea,East Asia,disaster,1353
+GY,Guyana,Latin America and Caribbean,economy,1351
+KE,Kenya,Africa,protest,1349
+LT,Lithuania,Europe,elections,1349
+TW,Taiwan,East Asia,terrorism,1346
+MR,Mauritania,Africa,economy,1345
+LY,Libya,Africa,elections,1345
+RW,Rwanda,Africa,other,1344
+MU,Mauritius,Africa,environment,1339
+ET,Ethiopia,Africa,crime,1336
+TZ,Tanzania,Africa,health,1335
+SN,Senegal,Africa,environment,1327
+KP,North Korea,East Asia,tech,1327
+PT,Portugal,Europe,migration,1325
+RW,Rwanda,Africa,economy,1323
+TH,Thailand,Southeast Asia,elections,1322
+MK,North Macedonia,Europe,protest,1321
+AF,Afghanistan,South Asia,protest,1318
+IE,Ireland,Europe,cyber,1316
+RW,Rwanda,Africa,crime,1315
+CY,Cyprus,Middle East,migration,1313
+CL,Chile,Latin America and Caribbean,local_politics,1310
+CU,Cuba,Latin America and Caribbean,environment,1306
+ZW,Zimbabwe,Africa,health,1305
+CM,Cameroon,Africa,health,1304
+JM,Jamaica,Latin America and Caribbean,war_conflict,1302
+BS,Bahamas,Latin America and Caribbean,economy,1301
+TT,Trinidad & Tobago,Latin America and Caribbean,other,1301
+ET,Ethiopia,Africa,environment,1298
+ET,Ethiopia,Africa,disaster,1295
+LR,Liberia,Africa,war_conflict,1293
+GE,Georgia,Central Asia and Caucasus,crime,1292
+TJ,Tajikistan,Central Asia and Caucasus,economy,1291
+HT,Haiti,Latin America and Caribbean,elections,1290
+HU,Hungary,Europe,local_politics,1287
+GA,Gabon,Africa,other,1285
+OM,Oman,Middle East,tech,1283
+MM,Myanmar,Southeast Asia,crime,1279
+HT,Haiti,Latin America and Caribbean,disaster,1278
+NO,Norway,Europe,elections,1277
+DJ,Djibouti,Africa,disaster,1275
+CL,Chile,Latin America and Caribbean,migration,1274
+SO,Somalia,Africa,disaster,1274
+BH,Bahrain,Middle East,geopolitics,1272
+SA,Saudi Arabia,Middle East,cyber,1269
+DK,Denmark,Europe,elections,1266
+GL,Greenland,North America,economy,1265
+GP,Guadeloupe,Latin America and Caribbean,health,1255
+JM,Jamaica,Latin America and Caribbean,geopolitics,1254
+BF,Burkina Faso,Africa,economy,1249
+LB,Lebanon,Middle East,migration,1249
+KG,Kyrgyzstan,Central Asia and Caucasus,war_conflict,1246
+GM,Gambia,Africa,crime,1245
+BN,Brunei,Southeast Asia,other,1244
+HK,Hong Kong,East Asia,protest,1244
+JE,Jersey,Europe,health,1243
+ZA,South Africa,Africa,cyber,1243
+AM,Armenia,Central Asia and Caucasus,tech,1240
+BE,Belgium,Europe,local_politics,1238
+IQ,Iraq,Middle East,environment,1236
+NP,Nepal,South Asia,migration,1233
+NZ,New Zealand,Oceania,protest,1233
+CO,Colombia,Latin America and Caribbean,cyber,1232
+PY,Paraguay,Latin America and Caribbean,tech,1228
+ZA,South Africa,Africa,religion,1228
+CD,Congo - Kinshasa,Africa,disaster,1224
+AT,Austria,Europe,terrorism,1224
+BA,Bosnia,Europe,religion,1222
+MN,Mongolia,East Asia,environment,1217
+PH,Philippines,Southeast Asia,migration,1216
+CU,Cuba,Latin America and Caribbean,elections,1212
+MD,Moldova,Europe,cyber,1210
+IQ,Iraq,Middle East,tech,1210
+MU,Mauritius,Africa,disaster,1208
+CU,Cuba,Latin America and Caribbean,migration,1207
+AT,Austria,Europe,cyber,1206
+PY,Paraguay,Latin America and Caribbean,elections,1202
+UZ,Uzbekistan,Central Asia and Caucasus,environment,1201
+TJ,Tajikistan,Central Asia and Caucasus,other,1199
+BY,Belarus,Europe,disaster,1199
+NZ,New Zealand,Oceania,local_politics,1198
+LK,Sri Lanka,South Asia,protest,1198
+SD,Sudan,Africa,environment,1197
+ID,Indonesia,Southeast Asia,cyber,1190
+TM,Turkmenistan,Central Asia and Caucasus,other,1189
+GN,Guinea,Africa,geopolitics,1189
+GY,Guyana,Latin America and Caribbean,war_conflict,1188
+FJ,Fiji,Oceania,environment,1184
+"",Unmapped,Other/Unmapped,tech,1180
+AO,Angola,Africa,economy,1179
+CL,Chile,Latin America and Caribbean,elections,1177
+AZ,Azerbaijan,Central Asia and Caucasus,migration,1175
+ZM,Zambia,Africa,health,1175
+PS,Palestine,Middle East,disaster,1172
+IS,Iceland,Europe,environment,1171
+RE,Réunion,Africa,crime,1169
+SO,Somalia,Africa,terrorism,1166
+LY,Libya,Africa,migration,1166
+TM,Turkmenistan,Central Asia and Caucasus,economy,1163
+MY,Malaysia,Southeast Asia,protest,1161
+TN,Tunisia,Africa,tech,1160
+AG,Antigua & Barbuda,Latin America and Caribbean,geopolitics,1159
+NE,Niger,Africa,war_conflict,1157
+PH,Philippines,Southeast Asia,terrorism,1156
+FJ,Fiji,Oceania,disaster,1155
+SS,South Sudan,Africa,war_conflict,1151
+BY,Belarus,Europe,migration,1147
+NO,Norway,Europe,migration,1147
+SO,Somalia,Africa,health,1143
+ZW,Zimbabwe,Africa,geopolitics,1142
+SR,Suriname,Latin America and Caribbean,other,1140
+GT,Guatemala,Latin America and Caribbean,environment,1140
+DJ,Djibouti,Africa,geopolitics,1139
+CM,Cameroon,Africa,crime,1130
+VN,Vietnam,Southeast Asia,terrorism,1129
+"",Unmapped,Other/Unmapped,religion,1129
+RS,Serbia,Europe,cyber,1128
+KG,Kyrgyzstan,Central Asia and Caucasus,environment,1128
+GH,Ghana,Africa,religion,1127
+NE,Niger,Africa,geopolitics,1126
+MD,Moldova,Europe,local_politics,1123
+KZ,Kazakhstan,Central Asia and Caucasus,tech,1123
+MA,Morocco,Africa,terrorism,1122
+NI,Nicaragua,Latin America and Caribbean,geopolitics,1119
+BY,Belarus,Europe,protest,1118
+CR,Costa Rica,Latin America and Caribbean,geopolitics,1112
+QA,Qatar,Middle East,environment,1104
+SV,El Salvador,Latin America and Caribbean,economy,1104
+LU,Luxembourg,Europe,geopolitics,1104
+PT,Portugal,Europe,elections,1104
+CD,Congo - Kinshasa,Africa,geopolitics,1100
+BQ,Caribbean Netherlands,Latin America and Caribbean,terrorism,1100
+KW,Kuwait,Middle East,crime,1099
+BZ,Belize,Latin America and Caribbean,other,1099
+PS,Palestine,Middle East,economy,1098
+DO,Dominican Republic,Latin America and Caribbean,war_conflict,1097
+ME,Montenegro,Europe,war_conflict,1096
+FJ,Fiji,Oceania,geopolitics,1095
+DK,Denmark,Europe,migration,1093
+LY,Libya,Africa,environment,1092
+SO,Somalia,Africa,other,1080
+TZ,Tanzania,Africa,geopolitics,1080
+OM,Oman,Middle East,crime,1075
+LB,Lebanon,Middle East,tech,1075
+MN,Mongolia,East Asia,geopolitics,1070
+HN,Honduras,Latin America and Caribbean,health,1069
+AL,Albania,Europe,terrorism,1068
+DO,Dominican Republic,Latin America and Caribbean,disaster,1064
+PT,Portugal,Europe,cyber,1064
+ET,Ethiopia,Africa,migration,1064
+SD,Sudan,Africa,religion,1061
+CH,Switzerland,Europe,terrorism,1060
+HN,Honduras,Latin America and Caribbean,economy,1060
+TN,Tunisia,Africa,protest,1059
+SD,Sudan,Africa,protest,1058
+FI,Finland,Europe,cyber,1058
+BF,Burkina Faso,Africa,war_conflict,1058
+SN,Senegal,Africa,protest,1056
+UY,Uruguay,Latin America and Caribbean,environment,1056
+RW,Rwanda,Africa,health,1055
+IS,Iceland,Europe,crime,1054
+BB,Barbados,Latin America and Caribbean,other,1053
+SI,Slovenia,Europe,tech,1048
+IS,Iceland,Europe,tech,1045
+SD,Sudan,Africa,terrorism,1043
+EE,Estonia,Europe,protest,1040
+BZ,Belize,Latin America and Caribbean,crime,1035
+FJ,Fiji,Oceania,economy,1030
+TT,Trinidad & Tobago,Latin America and Caribbean,crime,1021
+BJ,Benin,Africa,other,1021
+GN,Guinea,Africa,war_conflict,1017
+KH,Cambodia,Southeast Asia,environment,1016
+HN,Honduras,Latin America and Caribbean,war_conflict,1015
+PS,Palestine,Middle East,protest,1012
+ZW,Zimbabwe,Africa,war_conflict,1011
+MR,Mauritania,Africa,geopolitics,1010
+CY,Cyprus,Middle East,religion,1009
+SN,Senegal,Africa,religion,1006
+LK,Sri Lanka,South Asia,terrorism,1005
+BO,Bolivia,Latin America and Caribbean,protest,1004
+RE,Réunion,Africa,war_conflict,1000
+FJ,Fiji,Oceania,war_conflict,998
+TH,Thailand,Southeast Asia,local_politics,998
+AQ,Antarctica,Other,other,997
+NI,Nicaragua,Latin America and Caribbean,crime,997
+SS,South Sudan,Africa,crime,996
+CM,Cameroon,Africa,war_conflict,996
+DZ,Algeria,Africa,environment,995
+BS,Bahamas,Latin America and Caribbean,crime,994
+MN,Mongolia,East Asia,health,989
+CR,Costa Rica,Latin America and Caribbean,war_conflict,987
+GH,Ghana,Africa,elections,982
+GL,Greenland,North America,tech,980
+UZ,Uzbekistan,Central Asia and Caucasus,health,978
+PT,Portugal,Europe,terrorism,978
+LY,Libya,Africa,protest,976
+JM,Jamaica,Latin America and Caribbean,tech,974
+GM,Gambia,Africa,war_conflict,974
+EG,Egypt,Africa,cyber,971
+MD,Moldova,Europe,religion,968
+DZ,Algeria,Africa,disaster,967
+GM,Gambia,Africa,geopolitics,962
+GM,Gambia,Africa,elections,960
+NZ,New Zealand,Oceania,terrorism,960
+AL,Albania,Europe,local_politics,959
+NP,Nepal,South Asia,protest,959
+AM,Armenia,Central Asia and Caucasus,local_politics,955
+TZ,Tanzania,Africa,environment,955
+UG,Uganda,Africa,environment,954
+SR,Suriname,Latin America and Caribbean,crime,953
+QA,Qatar,Middle East,crime,949
+BG,Bulgaria,Europe,cyber,948
+NZ,New Zealand,Oceania,migration,947
+NA,Namibia,Africa,health,946
+LR,Liberia,Africa,other,946
+NZ,New Zealand,Oceania,religion,944
+MT,Malta,Europe,economy,944
+GY,Guyana,Latin America and Caribbean,crime,943
+VC,St. Vincent & Grenadines,Latin America and Caribbean,other,942
+HK,Hong Kong,East Asia,elections,940
+BH,Bahrain,Middle East,war_conflict,938
+BM,Bermuda,North America,economy,935
+LB,Lebanon,Middle East,environment,935
+EE,Estonia,Europe,environment,932
+AE,United Arab Emirates,Middle East,cyber,932
+JO,Jordan,Middle East,elections,931
+SO,Somalia,Africa,economy,930
+PE,Peru,Latin America and Caribbean,terrorism,930
+MM,Myanmar,Southeast Asia,geopolitics,927
+KE,Kenya,Africa,migration,926
+LR,Liberia,Africa,environment,926
+BM,Bermuda,North America,health,922
+CY,Cyprus,Middle East,protest,922
+NO,Norway,Europe,terrorism,922
+PA,Panama,Latin America and Caribbean,tech,921
+MW,Malawi,Africa,war_conflict,912
+AE,United Arab Emirates,Middle East,religion,910
+SS,South Sudan,Africa,geopolitics,909
+GT,Guatemala,Latin America and Caribbean,tech,906
+PA,Panama,Latin America and Caribbean,religion,906
+ME,Montenegro,Europe,health,903
+BY,Belarus,Europe,tech,903
+BF,Burkina Faso,Africa,health,902
+MW,Malawi,Africa,geopolitics,900
+IS,Iceland,Europe,geopolitics,897
+TG,Togo,Africa,other,897
+QA,Qatar,Middle East,disaster,896
+GM,Gambia,Africa,other,894
+EC,Ecuador,Latin America and Caribbean,protest,894
+JE,Jersey,Europe,crime,893
+MZ,Mozambique,Africa,other,893
+BN,Brunei,Southeast Asia,environment,891
+JE,Jersey,Europe,economy,890
+MR,Mauritania,Africa,health,889
+CZ,Czechia,Europe,migration,887
+GP,Guadeloupe,Latin America and Caribbean,war_conflict,886
+SG,Singapore,Southeast Asia,migration,885
+EE,Estonia,Europe,tech,885
+HN,Honduras,Latin America and Caribbean,geopolitics,884
+CM,Cameroon,Africa,geopolitics,884
+BS,Bahamas,Latin America and Caribbean,health,884
+MZ,Mozambique,Africa,economy,882
+PE,Peru,Latin America and Caribbean,migration,882
+KP,North Korea,East Asia,protest,880
+AD,Andorra,Europe,economy,879
+BO,Bolivia,Latin America and Caribbean,migration,878
+GM,Gambia,Africa,health,875
+GM,Gambia,Africa,economy,874
+BA,Bosnia,Europe,environment,872
+CG,Congo - Brazzaville,Africa,environment,872
+KG,Kyrgyzstan,Central Asia and Caucasus,disaster,871
+NE,Niger,Africa,other,870
+KW,Kuwait,Middle East,tech,870
+MY,Malaysia,Southeast Asia,local_politics,869
+"",Unmapped,Other/Unmapped,local_politics,869
+CD,Congo - Kinshasa,Africa,war_conflict,868
+AE,United Arab Emirates,Middle East,terrorism,867
+MU,Mauritius,Africa,religion,863
+HR,Croatia,Europe,terrorism,860
+LV,Latvia,Europe,protest,856
+NE,Niger,Africa,economy,853
+KH,Cambodia,Southeast Asia,tech,850
+GP,Guadeloupe,Latin America and Caribbean,economy,849
+SN,Senegal,Africa,tech,848
+KH,Cambodia,Southeast Asia,migration,846
+UZ,Uzbekistan,Central Asia and Caucasus,crime,845
+NO,Norway,Europe,cyber,842
+CY,Cyprus,Middle East,local_politics,839
+GE,Georgia,Central Asia and Caucasus,geopolitics,838
+GN,Guinea,Africa,disaster,837
+SK,Slovakia,Europe,tech,833
+BA,Bosnia,Europe,terrorism,828
+HU,Hungary,Europe,migration,827
+HK,Hong Kong,East Asia,migration,825
+BD,Bangladesh,South Asia,cyber,824
+SR,Suriname,Latin America and Caribbean,economy,822
+BS,Bahamas,Latin America and Caribbean,war_conflict,821
+LR,Liberia,Africa,disaster,818
+TT,Trinidad & Tobago,Latin America and Caribbean,economy,816
+BN,Brunei,Southeast Asia,disaster,814
+BS,Bahamas,Latin America and Caribbean,disaster,813
+NI,Nicaragua,Latin America and Caribbean,health,812
+RE,Réunion,Africa,environment,812
+SG,Singapore,Southeast Asia,protest,811
+AE,United Arab Emirates,Middle East,protest,811
+CU,Cuba,Latin America and Caribbean,terrorism,806
+RS,Serbia,Europe,local_politics,804
+CG,Congo - Brazzaville,Africa,protest,798
+ZW,Zimbabwe,Africa,disaster,797
+AM,Armenia,Central Asia and Caucasus,terrorism,795
+LY,Libya,Africa,tech,792
+CL,Chile,Latin America and Caribbean,cyber,789
+MT,Malta,Europe,health,789
+LU,Luxembourg,Europe,environment,784
+ET,Ethiopia,Africa,tech,783
+AO,Angola,Africa,geopolitics,781
+DZ,Algeria,Africa,protest,780
+DZ,Algeria,Africa,tech,778
+EC,Ecuador,Latin America and Caribbean,local_politics,777
+BF,Burkina Faso,Africa,geopolitics,774
+LA,Laos,Southeast Asia,economy,774
+MO,Macao,East Asia,economy,774
+ZM,Zambia,Africa,geopolitics,771
+GH,Ghana,Africa,protest,771
+NP,Nepal,South Asia,cyber,771
+GA,Gabon,Africa,economy,771
+EE,Estonia,Europe,disaster,769
+OM,Oman,Middle East,terrorism,769
+MG,Madagascar,Africa,economy,765
+BI,Burundi,Africa,other,764
+DK,Denmark,Europe,terrorism,764
+MD,Moldova,Europe,protest,763
+ML,Mali,Africa,terrorism,763
+AZ,Azerbaijan,Central Asia and Caucasus,terrorism,761
+MT,Malta,Europe,crime,761
+GH,Ghana,Africa,cyber,759
+BA,Bosnia,Europe,tech,755
+AE,United Arab Emirates,Middle East,local_politics,754
+SD,Sudan,Africa,tech,753
+JO,Jordan,Middle East,migration,751
+ZW,Zimbabwe,Africa,tech,747
+AZ,Azerbaijan,Central Asia and Caucasus,cyber,747
+SV,El Salvador,Latin America and Caribbean,health,742
+DZ,Algeria,Africa,religion,741
+LU,Luxembourg,Europe,war_conflict,740
+BE,Belgium,Europe,terrorism,737
+BW,Botswana,Africa,other,734
+CG,Congo - Brazzaville,Africa,terrorism,734
+NP,Nepal,South Asia,local_politics,733
+TZ,Tanzania,Africa,crime,732
+FJ,Fiji,Oceania,tech,731
+HN,Honduras,Latin America and Caribbean,disaster,730
+KG,Kyrgyzstan,Central Asia and Caucasus,tech,729
+AZ,Azerbaijan,Central Asia and Caucasus,elections,729
+SS,South Sudan,Africa,elections,728
+LR,Liberia,Africa,tech,727
+SV,El Salvador,Latin America and Caribbean,disaster,727
+DJ,Djibouti,Africa,crime,725
+HK,Hong Kong,East Asia,religion,722
+MV,Maldives,South Asia,other,718
+SK,Slovakia,Europe,religion,716
+GE,Georgia,Central Asia and Caucasus,economy,716
+BH,Bahrain,Middle East,health,712
+MY,Malaysia,Southeast Asia,terrorism,711
+MR,Mauritania,Africa,war_conflict,711
+RW,Rwanda,Africa,terrorism,708
+MD,Moldova,Europe,tech,708
+ME,Montenegro,Europe,environment,705
+NI,Nicaragua,Latin America and Caribbean,war_conflict,705
+RE,Réunion,Africa,disaster,704
+IQ,Iraq,Middle East,elections,703
+SK,Slovakia,Europe,protest,703
+MR,Mauritania,Africa,disaster,697
+CI,Côte d’Ivoire,Africa,health,695
+SE,Sweden,Europe,local_politics,695
+MR,Mauritania,Africa,crime,693
+CZ,Czechia,Europe,terrorism,691
+AE,United Arab Emirates,Middle East,migration,691
+CM,Cameroon,Africa,elections,690
+MY,Malaysia,Southeast Asia,cyber,689
+UZ,Uzbekistan,Central Asia and Caucasus,war_conflict,688
+SD,Sudan,Africa,elections,687
+VC,St. Vincent & Grenadines,Latin America and Caribbean,crime,687
+KR,South Korea,East Asia,terrorism,687
+GT,Guatemala,Latin America and Caribbean,elections,687
+BZ,Belize,Latin America and Caribbean,war_conflict,687
+SS,South Sudan,Africa,health,686
+DK,Denmark,Europe,local_politics,685
+MN,Mongolia,East Asia,crime,684
+PY,Paraguay,Latin America and Caribbean,religion,683
+ET,Ethiopia,Africa,religion,682
+RE,Réunion,Africa,tech,682
+MA,Morocco,Africa,cyber,681
+BO,Bolivia,Latin America and Caribbean,local_politics,676
+TT,Trinidad & Tobago,Latin America and Caribbean,health,675
+BJ,Benin,Africa,economy,672
+KE,Kenya,Africa,terrorism,671
+AQ,Antarctica,Other,health,671
+GP,Guadeloupe,Latin America and Caribbean,disaster,670
+KP,North Korea,East Asia,migration,670
+AQ,Antarctica,Other,tech,670
+LB,Lebanon,Middle East,elections,669
+MZ,Mozambique,Africa,war_conflict,666
+BQ,Caribbean Netherlands,Latin America and Caribbean,local_politics,664
+MW,Malawi,Africa,environment,664
+MU,Mauritius,Africa,elections,663
+AD,Andorra,Europe,health,660
+DZ,Algeria,Africa,migration,659
+MU,Mauritius,Africa,protest,659
+QA,Qatar,Middle East,religion,656
+ZM,Zambia,Africa,tech,655
+NO,Norway,Europe,local_politics,653
+SO,Somalia,Africa,migration,653
+BZ,Belize,Latin America and Caribbean,health,652
+TZ,Tanzania,Africa,war_conflict,651
+TD,Chad,Africa,health,650
+KZ,Kazakhstan,Central Asia and Caucasus,protest,648
+ZW,Zimbabwe,Africa,environment,646
+UY,Uruguay,Latin America and Caribbean,tech,645
+SN,Senegal,Africa,local_politics,645
+BZ,Belize,Latin America and Caribbean,economy,642
+ML,Mali,Africa,disaster,640
+PW,Palau,Oceania,other,639
+MU,Mauritius,Africa,tech,637
+MZ,Mozambique,Africa,geopolitics,637
+MW,Malawi,Africa,tech,636
+MN,Mongolia,East Asia,disaster,636
+HT,Haiti,Latin America and Caribbean,protest,635
+PS,Palestine,Middle East,environment,635
+MC,Monaco,Europe,crime,635
+SG,Singapore,Southeast Asia,elections,634
+AG,Antigua & Barbuda,Latin America and Caribbean,other,634
+KY,Cayman Islands,Latin America and Caribbean,economy,634
+MW,Malawi,Africa,elections,630
+LU,Luxembourg,Europe,tech,630
+HT,Haiti,Latin America and Caribbean,religion,627
+JE,Jersey,Europe,disaster,626
+DO,Dominican Republic,Latin America and Caribbean,environment,624
+ML,Mali,Africa,religion,623
+WS,Samoa,Oceania,other,622
+IS,Iceland,Europe,war_conflict,620
+MN,Mongolia,East Asia,war_conflict,620
+LT,Lithuania,Europe,cyber,620
+BW,Botswana,Africa,economy,620
+PG,Papua New Guinea,Oceania,economy,618
+GY,Guyana,Latin America and Caribbean,health,617
+BY,Belarus,Europe,terrorism,616
+BY,Belarus,Europe,elections,615
+GE,Georgia,Central Asia and Caucasus,war_conflict,614
+SN,Senegal,Africa,elections,614
+MW,Malawi,Africa,disaster,611
+MG,Madagascar,Africa,health,611
+PR,Puerto Rico,Latin America and Caribbean,other,610
+SG,Singapore,Southeast Asia,religion,608
+BF,Burkina Faso,Africa,crime,607
+TT,Trinidad & Tobago,Latin America and Caribbean,war_conflict,605
+LV,Latvia,Europe,local_politics,603
+AD,Andorra,Europe,crime,602
+SR,Suriname,Latin America and Caribbean,health,602
+UG,Uganda,Africa,religion,601
+VC,St. Vincent & Grenadines,Latin America and Caribbean,health,600
+MT,Malta,Europe,war_conflict,599
+RW,Rwanda,Africa,environment,598
+MM,Myanmar,Southeast Asia,other,598
+GN,Guinea,Africa,environment,598
+AF,Afghanistan,South Asia,environment,597
+GT,Guatemala,Latin America and Caribbean,migration,597
+GY,Guyana,Latin America and Caribbean,environment,590
+CR,Costa Rica,Latin America and Caribbean,tech,588
+ML,Mali,Africa,environment,586
+CR,Costa Rica,Latin America and Caribbean,environment,585
+LU,Luxembourg,Europe,disaster,584
+DZ,Algeria,Africa,terrorism,584
+MT,Malta,Europe,geopolitics,583
+JM,Jamaica,Latin America and Caribbean,environment,583
+PA,Panama,Latin America and Caribbean,protest,582
+PR,Puerto Rico,Latin America and Caribbean,economy,581
+TZ,Tanzania,Africa,disaster,581
+ER,Eritrea,Africa,geopolitics,581
+CM,Cameroon,Africa,environment,581
+GM,Gambia,Africa,disaster,580
+TJ,Tajikistan,Central Asia and Caucasus,environment,579
+CR,Costa Rica,Latin America and Caribbean,disaster,579
+DZ,Algeria,Africa,elections,576
+TD,Chad,Africa,war_conflict,572
+KW,Kuwait,Middle East,environment,572
+TC,Turks & Caicos Islands,Latin America and Caribbean,crime,572
+GA,Gabon,Africa,health,571
+NA,Namibia,Africa,environment,570
+MC,Monaco,Europe,economy,569
+TZ,Tanzania,Africa,tech,567
+GE,Georgia,Central Asia and Caucasus,health,567
+MZ,Mozambique,Africa,crime,566
+MM,Myanmar,Southeast Asia,terrorism,566
+TG,Togo,Africa,economy,565
+HT,Haiti,Latin America and Caribbean,tech,565
+NE,Niger,Africa,health,564
+BS,Bahamas,Latin America and Caribbean,environment,563
+LY,Libya,Africa,terrorism,558
+CM,Cameroon,Africa,protest,558
+"",Unmapped,Other/Unmapped,cyber,557
+SI,Slovenia,Europe,protest,557
+EC,Ecuador,Latin America and Caribbean,migration,554
+LK,Sri Lanka,South Asia,elections,554
+PS,Palestine,Middle East,migration,550
+CD,Congo - Kinshasa,Africa,crime,550
+GL,Greenland,North America,protest,549
+MM,Myanmar,Southeast Asia,health,549
+HU,Hungary,Europe,terrorism,549
+JO,Jordan,Middle East,cyber,548
+NZ,New Zealand,Oceania,cyber,546
+NA,Namibia,Africa,geopolitics,543
+SO,Somalia,Africa,elections,541
+BB,Barbados,Latin America and Caribbean,crime,541
+TN,Tunisia,Africa,migration,540
+MG,Madagascar,Africa,crime,540
+JE,Jersey,Europe,tech,539
+PG,Papua New Guinea,Oceania,health,537
+BI,Burundi,Africa,war_conflict,535
+NI,Nicaragua,Latin America and Caribbean,economy,533
+LY,Libya,Africa,religion,532
+GH,Ghana,Africa,local_politics,532
+BI,Burundi,Africa,geopolitics,530
+UG,Uganda,Africa,protest,528
+CD,Congo - Kinshasa,Africa,other,528
+NE,Niger,Africa,crime,527
+MC,Monaco,Europe,health,527
+UG,Uganda,Africa,elections,526
+ZM,Zambia,Africa,crime,525
+UZ,Uzbekistan,Central Asia and Caucasus,tech,524
+TN,Tunisia,Africa,religion,523
+RW,Rwanda,Africa,disaster,522
+MR,Mauritania,Africa,migration,521
+BA,Bosnia,Europe,local_politics,521
+DJ,Djibouti,Africa,health,518
+PR,Puerto Rico,Latin America and Caribbean,health,516
+GH,Ghana,Africa,migration,516
+MQ,Martinique,Latin America and Caribbean,other,516
+TJ,Tajikistan,Central Asia and Caucasus,crime,516
+PY,Paraguay,Latin America and Caribbean,migration,514
+JE,Jersey,Europe,war_conflict,514
+SV,El Salvador,Latin America and Caribbean,migration,512
+TM,Turkmenistan,Central Asia and Caucasus,environment,511
+VE,Venezuela,Latin America and Caribbean,cyber,509
+BH,Bahrain,Middle East,crime,509
+KZ,Kazakhstan,Central Asia and Caucasus,religion,508
+PE,Peru,Latin America and Caribbean,cyber,508
+TT,Trinidad & Tobago,Latin America and Caribbean,geopolitics,507
+MM,Myanmar,Southeast Asia,disaster,506
+BO,Bolivia,Latin America and Caribbean,religion,506
+CM,Cameroon,Africa,disaster,503
+BH,Bahrain,Middle East,tech,503
+ME,Montenegro,Europe,disaster,501
+NA,Namibia,Africa,disaster,499
+DO,Dominican Republic,Latin America and Caribbean,tech,496
+GT,Guatemala,Latin America and Caribbean,religion,494
+SS,South Sudan,Africa,economy,494
+UY,Uruguay,Latin America and Caribbean,elections,493
+ET,Ethiopia,Africa,protest,493
+SR,Suriname,Latin America and Caribbean,geopolitics,492
+EE,Estonia,Europe,cyber,492
+BY,Belarus,Europe,religion,492
+GG,Guernsey,Europe,other,492
+LT,Lithuania,Europe,terrorism,492
+KW,Kuwait,Middle East,religion,487
+MO,Macao,East Asia,geopolitics,487
+UG,Uganda,Africa,local_politics,487
+DJ,Djibouti,Africa,other,486
+SO,Somalia,Africa,environment,486
+VU,Vanuatu,Oceania,disaster,484
+GD,Grenada,Latin America and Caribbean,other,484
+AO,Angola,Africa,health,484
+TH,Thailand,Southeast Asia,terrorism,482
+DJ,Djibouti,Africa,migration,482
+GL,Greenland,North America,health,481
+RE,Réunion,Africa,religion,480
+SR,Suriname,Latin America and Caribbean,environment,477
+MN,Mongolia,East Asia,tech,475
+LR,Liberia,Africa,religion,473
+GE,Georgia,Central Asia and Caucasus,protest,472
+SS,South Sudan,Africa,other,471
+TD,Chad,Africa,crime,471
+TD,Chad,Africa,economy,470
+CI,Côte d’Ivoire,Africa,environment,470
+MZ,Mozambique,Africa,health,466
+MG,Madagascar,Africa,environment,466
+AD,Andorra,Europe,geopolitics,466
+BO,Bolivia,Latin America and Caribbean,elections,464
+MO,Macao,East Asia,health,462
+GU,Guam,Oceania,disaster,462
+CL,Chile,Latin America and Caribbean,terrorism,459
+GY,Guyana,Latin America and Caribbean,disaster,458
+CV,Cape Verde,Africa,other,458
+SI,Slovenia,Europe,migration,456
+CG,Congo - Brazzaville,Africa,tech,455
+BZ,Belize,Latin America and Caribbean,geopolitics,455
+NA,Namibia,Africa,crime,454
+DM,Dominica,Latin America and Caribbean,health,454
+LA,Laos,Southeast Asia,health,454
+GN,Guinea,Africa,elections,452
+NC,New Caledonia,Oceania,other,451
+"",Unmapped,Other/Unmapped,terrorism,448
+VC,St. Vincent & Grenadines,Latin America and Caribbean,disaster,447
+KG,Kyrgyzstan,Central Asia and Caucasus,elections,447
+ME,Montenegro,Europe,elections,446
+MW,Malawi,Africa,religion,446
+RE,Réunion,Africa,geopolitics,446
+BH,Bahrain,Middle East,religion,446
+HN,Honduras,Latin America and Caribbean,environment,445
+MM,Myanmar,Southeast Asia,religion,445
+BZ,Belize,Latin America and Caribbean,disaster,443
+NI,Nicaragua,Latin America and Caribbean,disaster,442
+GM,Gambia,Africa,terrorism,440
+BB,Barbados,Latin America and Caribbean,economy,439
+LK,Sri Lanka,South Asia,local_politics,439
+KZ,Kazakhstan,Central Asia and Caucasus,migration,439
+TJ,Tajikistan,Central Asia and Caucasus,war_conflict,439
+CG,Congo - Brazzaville,Africa,religion,439
+UY,Uruguay,Latin America and Caribbean,migration,436
+BG,Bulgaria,Europe,terrorism,436
+BZ,Belize,Latin America and Caribbean,environment,434
+PR,Puerto Rico,Latin America and Caribbean,geopolitics,434
+AG,Antigua & Barbuda,Latin America and Caribbean,disaster,433
+SV,El Salvador,Latin America and Caribbean,environment,432
+ZM,Zambia,Africa,environment,432
+PG,Papua New Guinea,Oceania,geopolitics,431
+MT,Malta,Europe,disaster,430
+CY,Cyprus,Middle East,cyber,429
+GM,Gambia,Africa,migration,428
+SC,Seychelles,Africa,other,428
+KE,Kenya,Africa,cyber,428
+MO,Macao,East Asia,crime,428
+BI,Burundi,Africa,economy,427
+BB,Barbados,Latin America and Caribbean,health,427
+HU,Hungary,Europe,cyber,427
+KZ,Kazakhstan,Central Asia and Caucasus,cyber,426
+YT,Mayotte,Africa,other,425
+QA,Qatar,Middle East,protest,423
+LV,Latvia,Europe,cyber,422
+BA,Bosnia,Europe,protest,422
+PS,Palestine,Middle East,elections,419
+PG,Papua New Guinea,Oceania,war_conflict,417
+KW,Kuwait,Middle East,disaster,416
+AD,Andorra,Europe,environment,413
+LY,Libya,Africa,cyber,413
+BJ,Benin,Africa,health,411
+BM,Bermuda,North America,disaster,409
+SO,Somalia,Africa,protest,409
+KP,North Korea,East Asia,environment,409
+CF,Central African Republic,Africa,geopolitics,406
+MG,Madagascar,Africa,disaster,406
+PR,Puerto Rico,Latin America and Caribbean,disaster,404
+MZ,Mozambique,Africa,disaster,404
+KH,Cambodia,Southeast Asia,protest,404
+TG,Togo,Africa,health,404
+OM,Oman,Middle East,protest,404
+UG,Uganda,Africa,migration,403
+QA,Qatar,Middle East,elections,402
+OM,Oman,Middle East,religion,402
+BJ,Benin,Africa,crime,402
+NI,Nicaragua,Latin America and Caribbean,elections,401
+BM,Bermuda,North America,crime,399
+JM,Jamaica,Latin America and Caribbean,religion,398
+ZW,Zimbabwe,Africa,religion,396
+PG,Papua New Guinea,Oceania,crime,396
+MW,Malawi,Africa,protest,396
+GM,Gambia,Africa,religion,395
+QA,Qatar,Middle East,cyber,392
+MM,Myanmar,Southeast Asia,migration,391
+MK,North Macedonia,Europe,terrorism,390
+LA,Laos,Southeast Asia,geopolitics,389
+CR,Costa Rica,Latin America and Caribbean,migration,387
+JE,Jersey,Europe,environment,387
+BW,Botswana,Africa,geopolitics,386
+BT,Bhutan,South Asia,economy,386
+HN,Honduras,Latin America and Caribbean,migration,384
+SV,El Salvador,Latin America and Caribbean,elections,383
+MA,Morocco,Africa,local_politics,383
+BT,Bhutan,South Asia,environment,383
+CY,Cyprus,Middle East,terrorism,382
+GM,Gambia,Africa,protest,381
+MG,Madagascar,Africa,war_conflict,381
+SR,Suriname,Latin America and Caribbean,war_conflict,380
+ZM,Zambia,Africa,war_conflict,380
+BF,Burkina Faso,Africa,environment,380
+TT,Trinidad & Tobago,Latin America and Caribbean,disaster,379
+LV,Latvia,Europe,religion,379
+MR,Mauritania,Africa,environment,379
+KY,Cayman Islands,Latin America and Caribbean,other,378
+CD,Congo - Kinshasa,Africa,economy,378
+AO,Angola,Africa,war_conflict,378
+PR,Puerto Rico,Latin America and Caribbean,crime,377
+TD,Chad,Africa,geopolitics,375
+CI,Côte d’Ivoire,Africa,geopolitics,375
+TJ,Tajikistan,Central Asia and Caucasus,health,373
+LK,Sri Lanka,South Asia,migration,372
+CI,Côte d’Ivoire,Africa,war_conflict,372
+TM,Turkmenistan,Central Asia and Caucasus,health,372
+BS,Bahamas,Latin America and Caribbean,tech,372
+ML,Mali,Africa,tech,372
+SV,El Salvador,Latin America and Caribbean,protest,371
+BY,Belarus,Europe,cyber,371
+UZ,Uzbekistan,Central Asia and Caucasus,disaster,371
+CM,Cameroon,Africa,religion,369
+GN,Guinea,Africa,protest,369
+VA,Vatican City,Europe,geopolitics,369
+MW,Malawi,Africa,local_politics,369
+SB,Solomon Islands,Oceania,geopolitics,368
+LR,Liberia,Africa,local_politics,367
+SY,Syria,Middle East,local_politics,367
+GT,Guatemala,Latin America and Caribbean,protest,367
+PA,Panama,Latin America and Caribbean,elections,367
+MR,Mauritania,Africa,religion,365
+YE,Yemen,Middle East,local_politics,365
+BB,Barbados,Latin America and Caribbean,geopolitics,364
+CI,Côte d’Ivoire,Africa,crime,363
+PG,Papua New Guinea,Oceania,disaster,363
+CF,Central African Republic,Africa,crime,363
+HT,Haiti,Latin America and Caribbean,terrorism,362
+NA,Namibia,Africa,war_conflict,360
+VC,St. Vincent & Grenadines,Latin America and Caribbean,geopolitics,360
+MG,Madagascar,Africa,geopolitics,359
+BI,Burundi,Africa,health,358
+LU,Luxembourg,Europe,migration,358
+BN,Brunei,Southeast Asia,economy,358
+UZ,Uzbekistan,Central Asia and Caucasus,religion,357
+CH,Switzerland,Europe,local_politics,357
+MZ,Mozambique,Africa,environment,357
+KY,Cayman Islands,Latin America and Caribbean,health,355
+QA,Qatar,Middle East,terrorism,352
+JE,Jersey,Europe,geopolitics,352
+SY,Syria,Middle East,elections,351
+SS,South Sudan,Africa,local_politics,350
+EE,Estonia,Europe,elections,349
+KZ,Kazakhstan,Central Asia and Caucasus,elections,349
+PY,Paraguay,Latin America and Caribbean,local_politics,349
+BH,Bahrain,Middle East,disaster,348
+BM,Bermuda,North America,geopolitics,348
+VC,St. Vincent & Grenadines,Latin America and Caribbean,war_conflict,347
+DM,Dominica,Latin America and Caribbean,crime,345
+SS,South Sudan,Africa,disaster,345
+AG,Antigua & Barbuda,Latin America and Caribbean,economy,342
+EE,Estonia,Europe,religion,342
+PS,Palestine,Middle East,tech,341
+LK,Sri Lanka,South Asia,cyber,341
+LS,Lesotho,Africa,economy,340
+KZ,Kazakhstan,Central Asia and Caucasus,local_politics,340
+BF,Burkina Faso,Africa,tech,339
+BI,Burundi,Africa,crime,337
+TC,Turks & Caicos Islands,Latin America and Caribbean,health,337
+GE,Georgia,Central Asia and Caucasus,elections,335
+AD,Andorra,Europe,disaster,335
+GL,Greenland,North America,crime,335
+ML,Mali,Africa,migration,333
+UY,Uruguay,Latin America and Caribbean,protest,333
+GU,Guam,Oceania,health,333
+TT,Trinidad & Tobago,Latin America and Caribbean,tech,331
+CF,Central African Republic,Africa,war_conflict,331
+MM,Myanmar,Southeast Asia,economy,331
+ML,Mali,Africa,protest,330
+IS,Iceland,Europe,protest,330
+ER,Eritrea,Africa,war_conflict,330
+SV,El Salvador,Latin America and Caribbean,tech,330
+SO,Somalia,Africa,tech,329
+NA,Namibia,Africa,tech,328
+SO,Somalia,Africa,religion,328
+ZW,Zimbabwe,Africa,protest,327
+MC,Monaco,Europe,geopolitics,326
+ER,Eritrea,Africa,crime,326
+GA,Gabon,Africa,geopolitics,324
+AO,Angola,Africa,environment,324
+ZM,Zambia,Africa,disaster,324
+EC,Ecuador,Latin America and Caribbean,terrorism,323
+CM,Cameroon,Africa,tech,322
+AO,Angola,Africa,crime,321
+SC,Seychelles,Africa,environment,321
+GG,Guernsey,Europe,economy,320
+GN,Guinea,Africa,tech,320
+HT,Haiti,Latin America and Caribbean,environment,319
+TG,Togo,Africa,crime,318
+RE,Réunion,Africa,protest,318
+BT,Bhutan,South Asia,other,317
+FJ,Fiji,Oceania,protest,317
+RW,Rwanda,Africa,tech,315
+BB,Barbados,Latin America and Caribbean,war_conflict,315
+GY,Guyana,Latin America and Caribbean,protest,314
+PG,Papua New Guinea,Oceania,environment,314
+SC,Seychelles,Africa,economy,314
+CG,Congo - Brazzaville,Africa,elections,313
+BA,Bosnia,Europe,migration,312
+DO,Dominican Republic,Latin America and Caribbean,migration,312
+LR,Liberia,Africa,elections,312
+LS,Lesotho,Africa,geopolitics,310
+LR,Liberia,Africa,migration,310
+YT,Mayotte,Africa,health,307
+KP,North Korea,East Asia,elections,307
+UG,Uganda,Africa,terrorism,307
+BM,Bermuda,North America,war_conflict,307
+BS,Bahamas,Latin America and Caribbean,protest,306
+ET,Ethiopia,Africa,elections,306
+CM,Cameroon,Africa,local_politics,305
+BZ,Belize,Latin America and Caribbean,tech,304
+HR,Croatia,Europe,cyber,303
+CR,Costa Rica,Latin America and Caribbean,elections,301
+CD,Congo - Kinshasa,Africa,local_politics,301
+KY,Cayman Islands,Latin America and Caribbean,crime,300
+GE,Georgia,Central Asia and Caucasus,disaster,300
+MV,Maldives,South Asia,economy,298
+PW,Palau,Oceania,geopolitics,297
+LU,Luxembourg,Europe,elections,297
+ZW,Zimbabwe,Africa,local_politics,296
+MR,Mauritania,Africa,protest,296
+BJ,Benin,Africa,geopolitics,295
+NE,Niger,Africa,terrorism,293
+SI,Slovenia,Europe,cyber,293
+MT,Malta,Europe,environment,292
+SR,Suriname,Latin America and Caribbean,disaster,292
+FJ,Fiji,Oceania,elections,292
+PA,Panama,Latin America and Caribbean,migration,292
+GA,Gabon,Africa,crime,291
+BW,Botswana,Africa,health,291
+WS,Samoa,Oceania,health,291
+GP,Guadeloupe,Latin America and Caribbean,religion,290
+BN,Brunei,Southeast Asia,health,289
+MO,Macao,East Asia,tech,289
+MV,Maldives,South Asia,disaster,288
+VU,Vanuatu,Oceania,geopolitics,287
+TC,Turks & Caicos Islands,Latin America and Caribbean,other,286
+RW,Rwanda,Africa,protest,286
+TZ,Tanzania,Africa,protest,286
+ER,Eritrea,Africa,migration,286
+BJ,Benin,Africa,war_conflict,285
+KZ,Kazakhstan,Central Asia and Caucasus,terrorism,285
+SK,Slovakia,Europe,cyber,284
+GN,Guinea,Africa,local_politics,283
+ME,Montenegro,Europe,protest,282
+WS,Samoa,Oceania,geopolitics,281
+BH,Bahrain,Middle East,environment,281
+BM,Bermuda,North America,tech,281
+DM,Dominica,Latin America and Caribbean,war_conflict,281
+TV,Tuvalu,Oceania,environment,280
+GU,Guam,Oceania,economy,280
+GI,Gibraltar,Europe,other,279
+TD,Chad,Africa,disaster,279
+TZ,Tanzania,Africa,elections,279
+DO,Dominican Republic,Latin America and Caribbean,religion,277
+KY,Cayman Islands,Latin America and Caribbean,tech,277
+ER,Eritrea,Africa,other,277
+CR,Costa Rica,Latin America and Caribbean,protest,276
+MM,Myanmar,Southeast Asia,tech,275
+SY,Syria,Middle East,cyber,275
+DJ,Djibouti,Africa,protest,275
+DM,Dominica,Latin America and Caribbean,economy,275
+BW,Botswana,Africa,environment,275
+CG,Congo - Brazzaville,Africa,migration,275
+LI,Liechtenstein,Europe,other,275
+KW,Kuwait,Middle East,protest,275
+LC,St. Lucia,Latin America and Caribbean,other,274
+JM,Jamaica,Latin America and Caribbean,terrorism,274
+GU,Guam,Oceania,other,273
+IS,Iceland,Europe,elections,273
+SM,San Marino,Europe,other,273
+LU,Luxembourg,Europe,cyber,273
+MR,Mauritania,Africa,tech,272
+JM,Jamaica,Latin America and Caribbean,protest,272
+TT,Trinidad & Tobago,Latin America and Caribbean,environment,271
+BO,Bolivia,Latin America and Caribbean,terrorism,270
+DM,Dominica,Latin America and Caribbean,geopolitics,270
+GA,Gabon,Africa,war_conflict,269
+GP,Guadeloupe,Latin America and Caribbean,protest,269
+LS,Lesotho,Africa,health,269
+LR,Liberia,Africa,protest,269
+LA,Laos,Southeast Asia,environment,268
+BF,Burkina Faso,Africa,religion,267
+MT,Malta,Europe,religion,266
+BT,Bhutan,South Asia,geopolitics,266
+CD,Congo - Kinshasa,Africa,protest,265
+VC,St. Vincent & Grenadines,Latin America and Caribbean,economy,265
+MC,Monaco,Europe,war_conflict,265
+GE,Georgia,Central Asia and Caucasus,tech,264
+CV,Cape Verde,Africa,elections,263
+SL,Sierra Leone,Africa,economy,262
+BH,Bahrain,Middle East,protest,261
+MK,North Macedonia,Europe,cyber,261
+TG,Togo,Africa,geopolitics,261
+DM,Dominica,Latin America and Caribbean,elections,261
+FI,Finland,Europe,terrorism,260
+KG,Kyrgyzstan,Central Asia and Caucasus,protest,260
+AG,Antigua & Barbuda,Latin America and Caribbean,protest,260
+CI,Côte d’Ivoire,Africa,tech,259
+DO,Dominican Republic,Latin America and Caribbean,local_politics,259
+GN,Guinea,Africa,religion,259
+MR,Mauritania,Africa,local_politics,257
+IQ,Iraq,Middle East,cyber,256
+WS,Samoa,Oceania,crime,256
+MM,Myanmar,Southeast Asia,environment,255
+SS,South Sudan,Africa,migration,255
+AG,Antigua & Barbuda,Latin America and Caribbean,crime,254
+LS,Lesotho,Africa,war_conflict,254
+BI,Burundi,Africa,migration,254
+CU,Cuba,Latin America and Caribbean,cyber,253
+TJ,Tajikistan,Central Asia and Caucasus,tech,253
+KY,Cayman Islands,Latin America and Caribbean,environment,252
+SN,Senegal,Africa,cyber,251
+GA,Gabon,Africa,environment,251
+MT,Malta,Europe,tech,251
+KG,Kyrgyzstan,Central Asia and Caucasus,religion,250
+VU,Vanuatu,Oceania,environment,250
+IQ,Iraq,Middle East,local_politics,249
+MC,Monaco,Europe,environment,248
+GT,Guatemala,Latin America and Caribbean,terrorism,248
+LU,Luxembourg,Europe,protest,248
+RE,Réunion,Africa,elections,248
+GU,Guam,Oceania,war_conflict,246
+GD,Grenada,Latin America and Caribbean,economy,246
+PR,Puerto Rico,Latin America and Caribbean,environment,246
+TZ,Tanzania,Africa,religion,245
+KH,Cambodia,Southeast Asia,religion,244
+CF,Central African Republic,Africa,disaster,244
+TM,Turkmenistan,Central Asia and Caucasus,war_conflict,243
+RW,Rwanda,Africa,elections,243
+BI,Burundi,Africa,elections,243
+AL,Albania,Europe,cyber,243
+GN,Guinea,Africa,migration,242
+ME,Montenegro,Europe,tech,242
+VG,British Virgin Islands,Latin America and Caribbean,economy,241
+MZ,Mozambique,Africa,terrorism,241
+HN,Honduras,Latin America and Caribbean,tech,241
+TO,Tonga,Oceania,other,241
+BN,Brunei,Southeast Asia,geopolitics,240
+SB,Solomon Islands,Oceania,economy,239
+TN,Tunisia,Africa,elections,239
+BF,Burkina Faso,Africa,terrorism,239
+ME,Montenegro,Europe,religion,239
+SL,Sierra Leone,Africa,geopolitics,238
+NI,Nicaragua,Latin America and Caribbean,migration,238
+SC,Seychelles,Africa,health,238
+GP,Guadeloupe,Latin America and Caribbean,environment,237
+QA,Qatar,Middle East,migration,236
+NE,Niger,Africa,environment,236
+DJ,Djibouti,Africa,terrorism,236
+TN,Tunisia,Africa,terrorism,236
+LU,Luxembourg,Europe,religion,235
+TJ,Tajikistan,Central Asia and Caucasus,disaster,235
+LA,Laos,Southeast Asia,war_conflict,234
+GY,Guyana,Latin America and Caribbean,tech,234
+NI,Nicaragua,Latin America and Caribbean,religion,234
+ZM,Zambia,Africa,protest,232
+LA,Laos,Southeast Asia,disaster,232
+MN,Mongolia,East Asia,migration,231
+TT,Trinidad & Tobago,Latin America and Caribbean,protest,231
+BT,Bhutan,South Asia,religion,230
+NC,New Caledonia,Oceania,economy,228
+BM,Bermuda,North America,environment,228
+NP,Nepal,South Asia,terrorism,228
+AD,Andorra,Europe,war_conflict,227
+MM,Myanmar,Southeast Asia,protest,227
+MC,Monaco,Europe,religion,225
+YT,Mayotte,Africa,economy,224
+BI,Burundi,Africa,disaster,223
+"",Unmapped,Other/Unmapped,migration,223
+AG,Antigua & Barbuda,Latin America and Caribbean,war_conflict,223
+MH,Marshall Islands,Oceania,other,223
+TL,Timor-Leste,Southeast Asia,geopolitics,223
+YT,Mayotte,Africa,crime,222
+MV,Maldives,South Asia,health,222
+BB,Barbados,Latin America and Caribbean,disaster,221
+GH,Ghana,Africa,terrorism,220
+AO,Angola,Africa,disaster,220
+SB,Solomon Islands,Oceania,environment,220
+LS,Lesotho,Africa,environment,218
+CF,Central African Republic,Africa,health,218
+SK,Slovakia,Europe,terrorism,218
+FJ,Fiji,Oceania,religion,217
+UZ,Uzbekistan,Central Asia and Caucasus,migration,217
+DM,Dominica,Latin America and Caribbean,disaster,215
+NI,Nicaragua,Latin America and Caribbean,protest,214
+BN,Brunei,Southeast Asia,tech,214
+CM,Cameroon,Africa,migration,214
+PW,Palau,Oceania,environment,213
+YT,Mayotte,Africa,disaster,213
+AM,Armenia,Central Asia and Caucasus,cyber,213
+IS,Iceland,Europe,religion,212
+GU,Guam,Oceania,geopolitics,211
+JM,Jamaica,Latin America and Caribbean,local_politics,211
+MC,Monaco,Europe,disaster,211
+TM,Turkmenistan,Central Asia and Caucasus,crime,211
+LA,Laos,Southeast Asia,tech,211
+MO,Macao,East Asia,environment,210
+KI,Kiribati,Oceania,disaster,210
+CI,Côte d’Ivoire,Africa,disaster,210
+JE,Jersey,Europe,elections,210
+KG,Kyrgyzstan,Central Asia and Caucasus,migration,210
+BZ,Belize,Latin America and Caribbean,protest,210
+AQ,Antarctica,Other,economy,209
+CR,Costa Rica,Latin America and Caribbean,terrorism,208
+AD,Andorra,Europe,migration,208
+OM,Oman,Middle East,elections,208
+NE,Niger,Africa,disaster,206
+TN,Tunisia,Africa,cyber,205
+BI,Burundi,Africa,protest,205
+TM,Turkmenistan,Central Asia and Caucasus,tech,205
+ZW,Zimbabwe,Africa,elections,205
+VA,Vatican City,Europe,disaster,204
+GG,Guernsey,Europe,health,204
+TG,Togo,Africa,environment,204
+MV,Maldives,South Asia,environment,203
+BS,Bahamas,Latin America and Caribbean,elections,203
+CV,Cape Verde,Africa,geopolitics,203
+YE,Yemen,Middle East,cyber,203
+MU,Mauritius,Africa,cyber,203
+PR,Puerto Rico,Latin America and Caribbean,war_conflict,203
+LA,Laos,Southeast Asia,crime,203
+VU,Vanuatu,Oceania,economy,202
+TZ,Tanzania,Africa,local_politics,201
+TL,Timor-Leste,Southeast Asia,economy,201
+MH,Marshall Islands,Oceania,economy,201
+BT,Bhutan,South Asia,disaster,200
+MQ,Martinique,Latin America and Caribbean,health,200
+TJ,Tajikistan,Central Asia and Caucasus,terrorism,200
+KW,Kuwait,Middle East,cyber,200
+AW,Aruba,Latin America and Caribbean,other,200
+BF,Burkina Faso,Africa,disaster,198
+NC,New Caledonia,Oceania,health,198
+TT,Trinidad & Tobago,Latin America and Caribbean,religion,197
+BF,Burkina Faso,Africa,migration,197
+HN,Honduras,Latin America and Caribbean,protest,196
+MQ,Martinique,Latin America and Caribbean,economy,196
+SI,Slovenia,Europe,terrorism,196
+SC,Seychelles,Africa,geopolitics,195
+GD,Grenada,Latin America and Caribbean,health,195
+MR,Mauritania,Africa,terrorism,195
+SB,Solomon Islands,Oceania,disaster,194
+SR,Suriname,Latin America and Caribbean,protest,194
+BN,Brunei,Southeast Asia,war_conflict,193
+GM,Gambia,Africa,environment,193
+GE,Georgia,Central Asia and Caucasus,environment,193
+SS,South Sudan,Africa,protest,193
+GU,Guam,Oceania,crime,192
+CF,Central African Republic,Africa,economy,192
+MZ,Mozambique,Africa,religion,191
+SL,Sierra Leone,Africa,health,191
+VA,Vatican City,Europe,economy,190
+LS,Lesotho,Africa,disaster,190
+TD,Chad,Africa,environment,189
+NI,Nicaragua,Latin America and Caribbean,tech,188
+VI,U.S. Virgin Islands,Latin America and Caribbean,other,188
+SV,El Salvador,Latin America and Caribbean,terrorism,187
+TV,Tuvalu,Oceania,geopolitics,187
+AQ,Antarctica,Other,war_conflict,186
+GM,Gambia,Africa,tech,186
+HN,Honduras,Latin America and Caribbean,elections,185
+RW,Rwanda,Africa,religion,185
+MQ,Martinique,Latin America and Caribbean,crime,184
+MO,Macao,East Asia,disaster,182
+NE,Niger,Africa,religion,182
+AG,Antigua & Barbuda,Latin America and Caribbean,environment,182
+MD,Moldova,Europe,terrorism,181
+TG,Togo,Africa,war_conflict,181
+IR,Iran,Middle East,local_politics,180
+PA,Panama,Latin America and Caribbean,local_politics,180
+GY,Guyana,Latin America and Caribbean,elections,180
+GA,Gabon,Africa,disaster,180
+VC,St. Vincent & Grenadines,Latin America and Caribbean,environment,179
+YT,Mayotte,Africa,war_conflict,179
+PY,Paraguay,Latin America and Caribbean,cyber,178
+VI,U.S. Virgin Islands,Latin America and Caribbean,health,178
+NI,Nicaragua,Latin America and Caribbean,environment,177
+GE,Georgia,Central Asia and Caucasus,religion,177
+MU,Mauritius,Africa,migration,177
+BS,Bahamas,Latin America and Caribbean,religion,177
+PY,Paraguay,Latin America and Caribbean,terrorism,176
+LI,Liechtenstein,Europe,economy,176
+VI,U.S. Virgin Islands,Latin America and Caribbean,economy,176
+CV,Cape Verde,Africa,economy,176
+SV,El Salvador,Latin America and Caribbean,religion,176
+UZ,Uzbekistan,Central Asia and Caucasus,protest,176
+VA,Vatican City,Europe,war_conflict,176
+ZM,Zambia,Africa,elections,175
+SL,Sierra Leone,Africa,other,175
+UG,Uganda,Africa,cyber,175
+NE,Niger,Africa,tech,175
+BI,Burundi,Africa,terrorism,174
+AE,United Arab Emirates,Middle East,elections,174
+SS,South Sudan,Africa,religion,173
+PS,Palestine,Middle East,local_politics,173
+EE,Estonia,Europe,local_politics,173
+BS,Bahamas,Latin America and Caribbean,migration,172
+TC,Turks & Caicos Islands,Latin America and Caribbean,geopolitics,172
+DO,Dominican Republic,Latin America and Caribbean,elections,172
+AQ,Antarctica,Other,crime,171
+SL,Sierra Leone,Africa,crime,171
+VU,Vanuatu,Oceania,crime,170
+GP,Guadeloupe,Latin America and Caribbean,tech,170
+TG,Togo,Africa,disaster,170
+SS,South Sudan,Africa,terrorism,170
+SK,Slovakia,Europe,migration,169
+VG,British Virgin Islands,Latin America and Caribbean,environment,169
+AO,Angola,Africa,tech,168
+AG,Antigua & Barbuda,Latin America and Caribbean,health,168
+GY,Guyana,Latin America and Caribbean,migration,168
+JM,Jamaica,Latin America and Caribbean,migration,168
+SS,South Sudan,Africa,environment,168
+PR,Puerto Rico,Latin America and Caribbean,tech,167
+SD,Sudan,Africa,local_politics,167
+LB,Lebanon,Middle East,cyber,166
+PG,Papua New Guinea,Oceania,local_politics,166
+BB,Barbados,Latin America and Caribbean,environment,166
+VA,Vatican City,Europe,other,166
+ML,Mali,Africa,cyber,164
+GA,Gabon,Africa,protest,164
+MF,St. Martin,Latin America and Caribbean,other,164
+SS,South Sudan,Africa,tech,163
+WS,Samoa,Oceania,war_conflict,163
+CD,Congo - Kinshasa,Africa,terrorism,163
+ZW,Zimbabwe,Africa,migration,163
+AG,Antigua & Barbuda,Latin America and Caribbean,tech,162
+KW,Kuwait,Middle East,terrorism,162
+UY,Uruguay,Latin America and Caribbean,terrorism,162
+CD,Congo - Kinshasa,Africa,environment,161
+MT,Malta,Europe,protest,161
+BW,Botswana,Africa,war_conflict,160
+KG,Kyrgyzstan,Central Asia and Caucasus,local_politics,160
+BI,Burundi,Africa,religion,160
+BW,Botswana,Africa,disaster,160
+GW,Guinea-Bissau,Africa,geopolitics,160
+TD,Chad,Africa,tech,160
+JE,Jersey,Europe,religion,159
+HN,Honduras,Latin America and Caribbean,terrorism,158
+HN,Honduras,Latin America and Caribbean,religion,158
+KW,Kuwait,Middle East,migration,158
+MV,Maldives,South Asia,geopolitics,157
+UY,Uruguay,Latin America and Caribbean,local_politics,156
+ME,Montenegro,Europe,migration,156
+BJ,Benin,Africa,environment,156
+SN,Senegal,Africa,terrorism,155
+SC,Seychelles,Africa,disaster,155
+NA,Namibia,Africa,protest,155
+YE,Yemen,Middle East,elections,155
+KH,Cambodia,Southeast Asia,cyber,154
+MC,Monaco,Europe,protest,154
+GD,Grenada,Latin America and Caribbean,geopolitics,154
+PG,Papua New Guinea,Oceania,tech,154
+GQ,Equatorial Guinea,Africa,geopolitics,154
+PR,Puerto Rico,Latin America and Caribbean,protest,154
+CD,Congo - Kinshasa,Africa,tech,154
+ML,Mali,Africa,elections,153
+NE,Niger,Africa,migration,153
+MG,Madagascar,Africa,elections,153
+OM,Oman,Middle East,migration,153
+CK,Cook Islands,Oceania,other,153
+GI,Gibraltar,Europe,economy,153
+BT,Bhutan,South Asia,health,152
+KY,Cayman Islands,Latin America and Caribbean,geopolitics,152
+NA,Namibia,Africa,local_politics,152
+NE,Niger,Africa,protest,152
+AQ,Antarctica,Other,protest,152
+BW,Botswana,Africa,crime,152
+MN,Mongolia,East Asia,religion,152
+MO,Macao,East Asia,war_conflict,151
+PW,Palau,Oceania,economy,151
+TO,Tonga,Oceania,environment,151
+SD,Sudan,Africa,cyber,150
+LR,Liberia,Africa,cyber,150
+GW,Guinea-Bissau,Africa,other,150
+MG,Madagascar,Africa,protest,149
+MQ,Martinique,Latin America and Caribbean,war_conflict,149
+ML,Mali,Africa,local_politics,149
+KI,Kiribati,Oceania,other,149
+NE,Niger,Africa,local_politics,149
+TL,Timor-Leste,Southeast Asia,health,148
+DO,Dominican Republic,Latin America and Caribbean,protest,148
+PA,Panama,Latin America and Caribbean,cyber,148
+AQ,Antarctica,Other,geopolitics,147
+DJ,Djibouti,Africa,elections,147
+BJ,Benin,Africa,disaster,147
+IS,Iceland,Europe,local_politics,147
+MC,Monaco,Europe,tech,147
+MO,Macao,East Asia,protest,146
+MG,Madagascar,Africa,tech,146
+TL,Timor-Leste,Southeast Asia,other,146
+BN,Brunei,Southeast Asia,crime,146
+ER,Eritrea,Africa,health,145
+CR,Costa Rica,Latin America and Caribbean,religion,145
+PG,Papua New Guinea,Oceania,elections,145
+LS,Lesotho,Africa,other,144
+SA,Saudi Arabia,Middle East,local_politics,144
+KI,Kiribati,Oceania,environment,143
+GE,Georgia,Central Asia and Caucasus,local_politics,143
+TJ,Tajikistan,Central Asia and Caucasus,religion,143
+MH,Marshall Islands,Oceania,environment,143
+TD,Chad,Africa,migration,142
+BT,Bhutan,South Asia,tech,142
+BH,Bahrain,Middle East,migration,141
+KI,Kiribati,Oceania,health,141
+GU,Guam,Oceania,environment,141
+LS,Lesotho,Africa,crime,141
+LY,Libya,Africa,local_politics,140
+VA,Vatican City,Europe,tech,140
+IS,Iceland,Europe,migration,140
+AD,Andorra,Europe,elections,139
+KM,Comoros,Africa,other,139
+CI,Côte d’Ivoire,Africa,protest,139
+LV,Latvia,Europe,terrorism,138
+MZ,Mozambique,Africa,tech,138
+JE,Jersey,Europe,protest,138
+PW,Palau,Oceania,disaster,138
+MQ,Martinique,Latin America and Caribbean,disaster,137
+MW,Malawi,Africa,cyber,136
+MG,Madagascar,Africa,religion,136
+GT,Guatemala,Latin America and Caribbean,cyber,136
+AO,Angola,Africa,elections,136
+MZ,Mozambique,Africa,protest,136
+BF,Burkina Faso,Africa,protest,136
+TG,Togo,Africa,religion,135
+CF,Central African Republic,Africa,migration,135
+SL,Sierra Leone,Africa,war_conflict,135
+TM,Turkmenistan,Central Asia and Caucasus,disaster,135
+DJ,Djibouti,Africa,religion,135
+UZ,Uzbekistan,Central Asia and Caucasus,elections,134
+EC,Ecuador,Latin America and Caribbean,cyber,133
+PG,Papua New Guinea,Oceania,religion,133
+WS,Samoa,Oceania,disaster,133
+GE,Georgia,Central Asia and Caucasus,migration,132
+BI,Burundi,Africa,environment,132
+NC,New Caledonia,Oceania,disaster,132
+NC,New Caledonia,Oceania,crime,132
+ET,Ethiopia,Africa,cyber,131
+MV,Maldives,South Asia,crime,131
+MZ,Mozambique,Africa,migration,131
+TO,Tonga,Oceania,disaster,129
+KH,Cambodia,Southeast Asia,elections,129
+TZ,Tanzania,Africa,migration,129
+KG,Kyrgyzstan,Central Asia and Caucasus,terrorism,129
+SB,Solomon Islands,Oceania,health,128
+GL,Greenland,North America,elections,128
+EH,Western Sahara,Africa,war_conflict,128
+NR,Nauru,Oceania,other,128
+ZM,Zambia,Africa,religion,128
+UZ,Uzbekistan,Central Asia and Caucasus,cyber,128
+KY,Cayman Islands,Latin America and Caribbean,cyber,127
+GQ,Equatorial Guinea,Africa,crime,127
+BM,Bermuda,North America,religion,127
+LI,Liechtenstein,Europe,health,127
+BB,Barbados,Latin America and Caribbean,tech,126
+VU,Vanuatu,Oceania,other,126
+KY,Cayman Islands,Latin America and Caribbean,war_conflict,125
+PW,Palau,Oceania,health,125
+AD,Andorra,Europe,tech,125
+MR,Mauritania,Africa,elections,125
+MZ,Mozambique,Africa,elections,125
+GG,Guernsey,Europe,crime,124
+MN,Mongolia,East Asia,elections,124
+CF,Central African Republic,Africa,terrorism,124
+TD,Chad,Africa,protest,124
+CF,Central African Republic,Africa,protest,124
+EH,Western Sahara,Africa,geopolitics,124
+GU,Guam,Oceania,elections,124
+GA,Gabon,Africa,tech,124
+KG,Kyrgyzstan,Central Asia and Caucasus,cyber,124
+PW,Palau,Oceania,crime,124
+LB,Lebanon,Middle East,local_politics,124
+AD,Andorra,Europe,protest,123
+TV,Tuvalu,Oceania,disaster,123
+MW,Malawi,Africa,migration,122
+VU,Vanuatu,Oceania,health,121
+ER,Eritrea,Africa,economy,121
+DZ,Algeria,Africa,cyber,121
+GD,Grenada,Latin America and Caribbean,elections,120
+SM,San Marino,Europe,economy,120
+VC,St. Vincent & Grenadines,Latin America and Caribbean,religion,120
+VA,Vatican City,Europe,crime,120
+AF,Afghanistan,South Asia,elections,120
+BW,Botswana,Africa,tech,120
+KI,Kiribati,Oceania,geopolitics,120
+MM,Myanmar,Southeast Asia,elections,120
+GT,Guatemala,Latin America and Caribbean,local_politics,119
+WS,Samoa,Oceania,environment,119
+DM,Dominica,Latin America and Caribbean,environment,119
+TO,Tonga,Oceania,health,118
+TO,Tonga,Oceania,economy,118
+GD,Grenada,Latin America and Caribbean,environment,118
+LC,St. Lucia,Latin America and Caribbean,economy,118
+SC,Seychelles,Africa,tech,118
+OM,Oman,Middle East,cyber,118
+AD,Andorra,Europe,religion,118
+KP,North Korea,East Asia,terrorism,117
+PW,Palau,Oceania,war_conflict,117
+WS,Samoa,Oceania,economy,117
+GD,Grenada,Latin America and Caribbean,religion,117
+TL,Timor-Leste,Southeast Asia,environment,117
+SC,Seychelles,Africa,war_conflict,116
+PM,St. Pierre & Miquelon,North America,geopolitics,116
+CD,Congo - Kinshasa,Africa,religion,116
+CK,Cook Islands,Oceania,disaster,115
+TN,Tunisia,Africa,local_politics,115
+TD,Chad,Africa,religion,115
+RE,Réunion,Africa,migration,115
+TJ,Tajikistan,Central Asia and Caucasus,migration,114
+ST,São Tomé & Príncipe,Africa,economy,114
+KI,Kiribati,Oceania,tech,113
+KM,Comoros,Africa,economy,113
+GQ,Equatorial Guinea,Africa,migration,113
+PF,French Polynesia,Oceania,other,113
+BO,Bolivia,Latin America and Caribbean,cyber,112
+CM,Cameroon,Africa,cyber,112
+BJ,Benin,Africa,religion,111
+MV,Maldives,South Asia,war_conflict,110
+GQ,Equatorial Guinea,Africa,war_conflict,110
+GD,Grenada,Latin America and Caribbean,crime,110
+LI,Liechtenstein,Europe,crime,109
+MN,Mongolia,East Asia,protest,109
+CU,Cuba,Latin America and Caribbean,local_politics,109
+TO,Tonga,Oceania,war_conflict,109
+JE,Jersey,Europe,cyber,109
+GA,Gabon,Africa,local_politics,109
+LA,Laos,Southeast Asia,migration,108
+TC,Turks & Caicos Islands,Latin America and Caribbean,war_conflict,108
+GY,Guyana,Latin America and Caribbean,religion,108
+KY,Cayman Islands,Latin America and Caribbean,religion,108
+GY,Guyana,Latin America and Caribbean,cyber,108
+CF,Central African Republic,Africa,other,107
+HK,Hong Kong,East Asia,terrorism,107
+GM,Gambia,Africa,local_politics,107
+GD,Grenada,Latin America and Caribbean,disaster,107
+KY,Cayman Islands,Latin America and Caribbean,disaster,107
+TG,Togo,Africa,elections,107
+DZ,Algeria,Africa,local_politics,107
+DJ,Djibouti,Africa,tech,107
+CI,Côte d’Ivoire,Africa,religion,106
+KP,North Korea,East Asia,religion,106
+GA,Gabon,Africa,religion,106
+MU,Mauritius,Africa,terrorism,106
+MH,Marshall Islands,Oceania,health,105
+BS,Bahamas,Latin America and Caribbean,local_politics,105
+CV,Cape Verde,Africa,health,105
+BJ,Benin,Africa,tech,105
+AO,Angola,Africa,protest,105
+SB,Solomon Islands,Oceania,other,105
+AF,Afghanistan,South Asia,cyber,104
+FJ,Fiji,Oceania,cyber,103
+SJ,Svalbard & Jan Mayen,Europe,other,103
+UY,Uruguay,Latin America and Caribbean,cyber,103
+ST,São Tomé & Príncipe,Africa,other,102
+MT,Malta,Europe,migration,102
+CM,Cameroon,Africa,terrorism,102
+GW,Guinea-Bissau,Africa,elections,101
+CI,Côte d’Ivoire,Africa,elections,101
+BS,Bahamas,Latin America and Caribbean,cyber,100
+UZ,Uzbekistan,Central Asia and Caucasus,terrorism,100
+TG,Togo,Africa,protest,100
+VI,U.S. Virgin Islands,Latin America and Caribbean,crime,100
+BA,Bosnia,Europe,cyber,99
+ST,São Tomé & Príncipe,Africa,environment,99
+GW,Guinea-Bissau,Africa,health,98
+ME,Montenegro,Europe,terrorism,98
+FJ,Fiji,Oceania,local_politics,98
+TJ,Tajikistan,Central Asia and Caucasus,protest,97
+FO,Faroe Islands,Europe,other,97
+NE,Niger,Africa,cyber,97
+AW,Aruba,Latin America and Caribbean,economy,97
+VI,U.S. Virgin Islands,Latin America and Caribbean,disaster,97
+GU,Guam,Oceania,tech,97
+GI,Gibraltar,Europe,crime,97
+CD,Congo - Kinshasa,Africa,elections,96
+TC,Turks & Caicos Islands,Latin America and Caribbean,disaster,96
+MV,Maldives,South Asia,tech,96
+AO,Angola,Africa,migration,96
+CK,Cook Islands,Oceania,environment,96
+ER,Eritrea,Africa,environment,95
+PG,Papua New Guinea,Oceania,protest,95
+LU,Luxembourg,Europe,terrorism,95
+DM,Dominica,Latin America and Caribbean,religion,94
+MO,Macao,East Asia,migration,94
+NC,New Caledonia,Oceania,geopolitics,94
+JM,Jamaica,Latin America and Caribbean,elections,94
+FJ,Fiji,Oceania,migration,94
+DM,Dominica,Latin America and Caribbean,protest,94
+GF,French Guiana,Latin America and Caribbean,tech,93
+LI,Liechtenstein,Europe,geopolitics,93
+SJ,Svalbard & Jan Mayen,Europe,environment,93
+NC,New Caledonia,Oceania,war_conflict,92
+AD,Andorra,Europe,local_politics,92
+CR,Costa Rica,Latin America and Caribbean,cyber,91
+TM,Turkmenistan,Central Asia and Caucasus,migration,91
+VI,U.S. Virgin Islands,Latin America and Caribbean,geopolitics,91
+CV,Cape Verde,Africa,disaster,91
+BN,Brunei,Southeast Asia,religion,91
+VA,Vatican City,Europe,elections,91
+NA,Namibia,Africa,migration,91
+GQ,Equatorial Guinea,Africa,other,90
+CF,Central African Republic,Africa,religion,90
+GF,French Guiana,Latin America and Caribbean,environment,90
+KI,Kiribati,Oceania,protest,90
+GY,Guyana,Latin America and Caribbean,local_politics,89
+NC,New Caledonia,Oceania,environment,89
+OM,Oman,Middle East,local_politics,89
+AO,Angola,Africa,religion,89
+MS,Montserrat,Latin America and Caribbean,other,89
+GI,Gibraltar,Europe,geopolitics,89
+BH,Bahrain,Middle East,cyber,89
+KN,St. Kitts & Nevis,Latin America and Caribbean,economy,89
+GG,Guernsey,Europe,war_conflict,89
+MT,Malta,Europe,elections,88
+SO,Somalia,Africa,cyber,88
+GI,Gibraltar,Europe,health,88
+YT,Mayotte,Africa,environment,88
+GL,Greenland,North America,religion,88
+PS,Palestine,Middle East,cyber,88
+BF,Burkina Faso,Africa,local_politics,87
+CK,Cook Islands,Oceania,geopolitics,87
+TO,Tonga,Oceania,geopolitics,87
+AF,Afghanistan,South Asia,local_politics,86
+DM,Dominica,Latin America and Caribbean,tech,86
+CK,Cook Islands,Oceania,health,86
+CI,Côte d’Ivoire,Africa,local_politics,86
+WS,Samoa,Oceania,protest,86
+CV,Cape Verde,Africa,crime,86
+IS,Iceland,Europe,cyber,85
+CD,Congo - Kinshasa,Africa,migration,85
+KH,Cambodia,Southeast Asia,terrorism,85
+ZM,Zambia,Africa,migration,85
+TJ,Tajikistan,Central Asia and Caucasus,cyber,85
+LC,St. Lucia,Latin America and Caribbean,health,85
+MH,Marshall Islands,Oceania,disaster,84
+BJ,Benin,Africa,protest,84
+TO,Tonga,Oceania,crime,84
+ER,Eritrea,Africa,protest,84
+JO,Jordan,Middle East,local_politics,84
+GD,Grenada,Latin America and Caribbean,war_conflict,83
+GG,Guernsey,Europe,geopolitics,83
+BZ,Belize,Latin America and Caribbean,migration,83
+BT,Bhutan,South Asia,war_conflict,83
+SM,San Marino,Europe,health,82
+RE,Réunion,Africa,terrorism,82
+YT,Mayotte,Africa,geopolitics,82
+SC,Seychelles,Africa,crime,82
+PW,Palau,Oceania,migration,81
+GG,Guernsey,Europe,tech,81
+BH,Bahrain,Middle East,terrorism,81
+BM,Bermuda,North America,protest,81
+SB,Solomon Islands,Oceania,war_conflict,81
+PW,Palau,Oceania,protest,80
+PM,St. Pierre & Miquelon,North America,economy,80
+MQ,Martinique,Latin America and Caribbean,environment,80
+VI,U.S. Virgin Islands,Latin America and Caribbean,environment,79
+CK,Cook Islands,Oceania,crime,79
+VI,U.S. Virgin Islands,Latin America and Caribbean,war_conflict,79
+LR,Liberia,Africa,terrorism,79
+BY,Belarus,Europe,local_politics,79
+ZM,Zambia,Africa,cyber,78
+BZ,Belize,Latin America and Caribbean,religion,78
+AD,Andorra,Europe,cyber,78
+AW,Aruba,Latin America and Caribbean,crime,78
+SB,Solomon Islands,Oceania,migration,78
+TT,Trinidad & Tobago,Latin America and Caribbean,migration,78
+LA,Laos,Southeast Asia,religion,78
+ER,Eritrea,Africa,disaster,77
+GI,Gibraltar,Europe,environment,77
+GQ,Equatorial Guinea,Africa,disaster,77
+CK,Cook Islands,Oceania,economy,77
+ST,São Tomé & Príncipe,Africa,elections,77
+AS,American Samoa,Oceania,health,77
+KW,Kuwait,Middle East,elections,77
+SL,Sierra Leone,Africa,migration,76
+BJ,Benin,Africa,elections,76
+SH,St. Helena,Africa,health,76
+MN,Mongolia,East Asia,cyber,76
+TG,Togo,Africa,migration,76
+MQ,Martinique,Latin America and Caribbean,protest,76
+CV,Cape Verde,Africa,environment,75
+BZ,Belize,Latin America and Caribbean,local_politics,75
+SR,Suriname,Latin America and Caribbean,elections,75
+AS,American Samoa,Oceania,environment,75
+MQ,Martinique,Latin America and Caribbean,geopolitics,75
+WS,Samoa,Oceania,tech,75
+NA,Namibia,Africa,religion,74
+MH,Marshall Islands,Oceania,tech,74
+BB,Barbados,Latin America and Caribbean,religion,74
+SR,Suriname,Latin America and Caribbean,tech,74
+TV,Tuvalu,Oceania,economy,74
+YT,Mayotte,Africa,migration,74
+GQ,Equatorial Guinea,Africa,protest,74
+LC,St. Lucia,Latin America and Caribbean,crime,74
+BF,Burkina Faso,Africa,cyber,73
+BT,Bhutan,South Asia,migration,73
+LI,Liechtenstein,Europe,environment,73
+AS,American Samoa,Oceania,economy,73
+ER,Eritrea,Africa,terrorism,73
+CG,Congo - Brazzaville,Africa,cyber,73
+VU,Vanuatu,Oceania,war_conflict,73
+GD,Grenada,Latin America and Caribbean,tech,73
+GW,Guinea-Bissau,Africa,economy,72
+TT,Trinidad & Tobago,Latin America and Caribbean,local_politics,72
+GE,Georgia,Central Asia and Caucasus,terrorism,71
+MH,Marshall Islands,Oceania,geopolitics,71
+KN,St. Kitts & Nevis,Latin America and Caribbean,geopolitics,71
+CI,Côte d’Ivoire,Africa,migration,71
+ST,São Tomé & Príncipe,Africa,geopolitics,70
+TG,Togo,Africa,tech,70
+HT,Haiti,Latin America and Caribbean,cyber,70
+GI,Gibraltar,Europe,war_conflict,70
+PA,Panama,Latin America and Caribbean,terrorism,70
+CI,Côte d’Ivoire,Africa,cyber,70
+TC,Turks & Caicos Islands,Latin America and Caribbean,religion,70
+ST,São Tomé & Príncipe,Africa,health,70
+GA,Gabon,Africa,elections,69
+GI,Gibraltar,Europe,disaster,69
+IM,Isle of Man,Europe,crime,68
+AS,American Samoa,Oceania,other,68
+BW,Botswana,Africa,protest,68
+JE,Jersey,Europe,migration,68
+HN,Honduras,Latin America and Caribbean,local_politics,68
+BM,Bermuda,North America,migration,68
+NA,Namibia,Africa,cyber,68
+IM,Isle of Man,Europe,environment,68
+SL,Sierra Leone,Africa,tech,68
+MC,Monaco,Europe,elections,67
+VC,St. Vincent & Grenadines,Latin America and Caribbean,tech,67
+EH,Western Sahara,Africa,terrorism,67
+SJ,Svalbard & Jan Mayen,Europe,disaster,67
+BM,Bermuda,North America,cyber,67
+VI,U.S. Virgin Islands,Latin America and Caribbean,elections,66
+VU,Vanuatu,Oceania,tech,66
+JM,Jamaica,Latin America and Caribbean,cyber,66
+SR,Suriname,Latin America and Caribbean,religion,66
+FM,Micronesia,Oceania,disaster,65
+KN,St. Kitts & Nevis,Latin America and Caribbean,health,65
+ZW,Zimbabwe,Africa,cyber,65
+GW,Guinea-Bissau,Africa,war_conflict,65
+TZ,Tanzania,Africa,terrorism,65
+AO,Angola,Africa,local_politics,64
+BT,Bhutan,South Asia,crime,64
+DO,Dominican Republic,Latin America and Caribbean,cyber,64
+PF,French Polynesia,Oceania,health,63
+TO,Tonga,Oceania,tech,63
+TV,Tuvalu,Oceania,other,63
+SM,San Marino,Europe,crime,63
+MW,Malawi,Africa,terrorism,62
+LC,St. Lucia,Latin America and Caribbean,geopolitics,62
+TM,Turkmenistan,Central Asia and Caucasus,religion,62
+SL,Sierra Leone,Africa,disaster,62
+TT,Trinidad & Tobago,Latin America and Caribbean,elections,62
+AW,Aruba,Latin America and Caribbean,health,61
+SR,Suriname,Latin America and Caribbean,cyber,61
+SB,Solomon Islands,Oceania,crime,61
+MH,Marshall Islands,Oceania,war_conflict,61
+TL,Timor-Leste,Southeast Asia,crime,60
+PM,St. Pierre & Miquelon,North America,health,60
+PM,St. Pierre & Miquelon,North America,other,60
+NR,Nauru,Oceania,geopolitics,60
+YT,Mayotte,Africa,protest,60
+SL,Sierra Leone,Africa,environment,59
+ER,Eritrea,Africa,religion,59
+SV,El Salvador,Latin America and Caribbean,cyber,59
+GG,Guernsey,Europe,disaster,59
+GA,Gabon,Africa,migration,59
+CK,Cook Islands,Oceania,war_conflict,59
+GP,Guadeloupe,Latin America and Caribbean,migration,59
+SM,San Marino,Europe,geopolitics,59
+GQ,Equatorial Guinea,Africa,economy,58
+BJ,Benin,Africa,migration,58
+GN,Guinea,Africa,cyber,58
+LS,Lesotho,Africa,tech,58
+NI,Nicaragua,Latin America and Caribbean,terrorism,58
+MV,Maldives,South Asia,protest,57
+TD,Chad,Africa,elections,57
+SG,Singapore,Southeast Asia,terrorism,57
+ME,Montenegro,Europe,cyber,57
+PM,St. Pierre & Miquelon,North America,war_conflict,57
+AW,Aruba,Latin America and Caribbean,geopolitics,57
+SO,Somalia,Africa,local_politics,57
+LA,Laos,Southeast Asia,terrorism,56
+BI,Burundi,Africa,tech,56
+NE,Niger,Africa,elections,56
+GN,Guinea,Africa,terrorism,56
+TZ,Tanzania,Africa,cyber,56
+SR,Suriname,Latin America and Caribbean,migration,55
+EH,Western Sahara,Africa,other,55
+HT,Haiti,Latin America and Caribbean,local_politics,55
+TC,Turks & Caicos Islands,Latin America and Caribbean,protest,54
+LI,Liechtenstein,Europe,religion,54
+EE,Estonia,Europe,terrorism,54
+TL,Timor-Leste,Southeast Asia,war_conflict,54
+BM,Bermuda,North America,elections,54
+MO,Macao,East Asia,religion,54
+BB,Barbados,Latin America and Caribbean,migration,53
+TC,Turks & Caicos Islands,Latin America and Caribbean,economy,53
+BB,Barbados,Latin America and Caribbean,protest,53
+VG,British Virgin Islands,Latin America and Caribbean,other,53
+KN,St. Kitts & Nevis,Latin America and Caribbean,migration,53
+BZ,Belize,Latin America and Caribbean,elections,52
+GF,French Guiana,Latin America and Caribbean,other,52
+TV,Tuvalu,Oceania,war_conflict,51
+KI,Kiribati,Oceania,terrorism,51
+AZ,Azerbaijan,Central Asia and Caucasus,local_politics,50
+BH,Bahrain,Middle East,elections,50
+PF,French Polynesia,Oceania,crime,50
+GW,Guinea-Bissau,Africa,crime,50
+AO,Angola,Africa,terrorism,50
+GG,Guernsey,Europe,elections,50
+KH,Cambodia,Southeast Asia,local_politics,50
+AW,Aruba,Latin America and Caribbean,tech,49
+CI,Côte d’Ivoire,Africa,terrorism,49
+ME,Montenegro,Europe,local_politics,49
+GG,Guernsey,Europe,environment,49
+VI,U.S. Virgin Islands,Latin America and Caribbean,tech,49
+RW,Rwanda,Africa,local_politics,49
+GI,Gibraltar,Europe,tech,49
+MS,Montserrat,Latin America and Caribbean,health,49
+AG,Antigua & Barbuda,Latin America and Caribbean,migration,49
+KM,Comoros,Africa,health,48
+TD,Chad,Africa,terrorism,48
+AS,American Samoa,Oceania,crime,48
+GD,Grenada,Latin America and Caribbean,local_politics,48
+AS,American Samoa,Oceania,geopolitics,47
+KM,Comoros,Africa,crime,47
+AI,Anguilla,Latin America and Caribbean,other,47
+WS,Samoa,Oceania,elections,47
+MO,Macao,East Asia,cyber,47
+TM,Turkmenistan,Central Asia and Caucasus,protest,47
+AO,Angola,Africa,cyber,47
+AS,American Samoa,Oceania,disaster,47
+PM,St. Pierre & Miquelon,North America,tech,46
+SB,Solomon Islands,Oceania,tech,46
+KM,Comoros,Africa,geopolitics,46
+IM,Isle of Man,Europe,other,46
+MV,Maldives,South Asia,religion,46
+CG,Congo - Brazzaville,Africa,local_politics,45
+CV,Cape Verde,Africa,war_conflict,45
+MT,Malta,Europe,cyber,45
+KY,Cayman Islands,Latin America and Caribbean,migration,45
+FM,Micronesia,Oceania,other,45
+PR,Puerto Rico,Latin America and Caribbean,elections,45
+MR,Mauritania,Africa,cyber,45
+TC,Turks & Caicos Islands,Latin America and Caribbean,tech,45
+MG,Madagascar,Africa,cyber,44
+GQ,Equatorial Guinea,Africa,health,44
+CF,Central African Republic,Africa,tech,44
+DM,Dominica,Latin America and Caribbean,terrorism,44
+GY,Guyana,Latin America and Caribbean,terrorism,44
+GP,Guadeloupe,Latin America and Caribbean,cyber,44
+BJ,Benin,Africa,cyber,43
+RW,Rwanda,Africa,cyber,43
+LC,St. Lucia,Latin America and Caribbean,war_conflict,43
+YT,Mayotte,Africa,religion,43
+TL,Timor-Leste,Southeast Asia,disaster,43
+ZW,Zimbabwe,Africa,terrorism,43
+LI,Liechtenstein,Europe,protest,43
+TM,Turkmenistan,Central Asia and Caucasus,cyber,42
+VA,Vatican City,Europe,protest,42
+ST,São Tomé & Príncipe,Africa,crime,42
+ST,São Tomé & Príncipe,Africa,disaster,42
+SR,Suriname,Latin America and Caribbean,local_politics,42
+AW,Aruba,Latin America and Caribbean,war_conflict,42
+KM,Comoros,Africa,environment,42
+LI,Liechtenstein,Europe,tech,41
+NC,New Caledonia,Oceania,protest,41
+BW,Botswana,Africa,migration,41
+KN,St. Kitts & Nevis,Latin America and Caribbean,other,41
+YT,Mayotte,Africa,elections,41
+CF,Central African Republic,Africa,local_politics,41
+PM,St. Pierre & Miquelon,North America,protest,41
+SJ,Svalbard & Jan Mayen,Europe,tech,40
+CF,Central African Republic,Africa,elections,40
+CF,Central African Republic,Africa,environment,40
+BW,Botswana,Africa,elections,40
+GW,Guinea-Bissau,Africa,tech,40
+KM,Comoros,Africa,war_conflict,40
+LC,St. Lucia,Latin America and Caribbean,tech,40
+GP,Guadeloupe,Latin America and Caribbean,terrorism,40
+ST,São Tomé & Príncipe,Africa,war_conflict,39
+PM,St. Pierre & Miquelon,North America,crime,39
+AS,American Samoa,Oceania,war_conflict,39
+WS,Samoa,Oceania,terrorism,39
+GU,Guam,Oceania,protest,39
+BN,Brunei,Southeast Asia,protest,39
+VC,St. Vincent & Grenadines,Latin America and Caribbean,protest,39
+PR,Puerto Rico,Latin America and Caribbean,migration,39
+ZM,Zambia,Africa,local_politics,39
+NA,Namibia,Africa,elections,39
+VI,U.S. Virgin Islands,Latin America and Caribbean,protest,38
+MQ,Martinique,Latin America and Caribbean,tech,38
+LC,St. Lucia,Latin America and Caribbean,environment,38
+TC,Turks & Caicos Islands,Latin America and Caribbean,environment,38
+SC,Seychelles,Africa,protest,38
+LC,St. Lucia,Latin America and Caribbean,disaster,38
+PW,Palau,Oceania,religion,38
+BI,Burundi,Africa,local_politics,37
+BJ,Benin,Africa,terrorism,37
+GL,Greenland,North America,migration,37
+LS,Lesotho,Africa,protest,37
+LS,Lesotho,Africa,elections,37
+SJ,Svalbard & Jan Mayen,Europe,health,37
+MN,Mongolia,East Asia,local_politics,37
+VA,Vatican City,Europe,environment,37
+SH,St. Helena,Africa,other,37
+TV,Tuvalu,Oceania,health,37
+MS,Montserrat,Latin America and Caribbean,economy,37
+MQ,Martinique,Latin America and Caribbean,elections,37
+PM,St. Pierre & Miquelon,North America,environment,37
+MZ,Mozambique,Africa,cyber,36
+MF,St. Martin,Latin America and Caribbean,crime,36
+GF,French Guiana,Latin America and Caribbean,health,35
+CK,Cook Islands,Oceania,tech,35
+CV,Cape Verde,Africa,protest,35
+KM,Comoros,Africa,disaster,35
+BN,Brunei,Southeast Asia,migration,35
+DJ,Djibouti,Africa,local_politics,35
+VC,St. Vincent & Grenadines,Latin America and Caribbean,elections,35
+PW,Palau,Oceania,tech,35
+BF,Burkina Faso,Africa,elections,35
+MF,St. Martin,Latin America and Caribbean,religion,35
+SH,St. Helena,Africa,crime,34
+MG,Madagascar,Africa,terrorism,34
+GL,Greenland,North America,cyber,34
+FM,Micronesia,Oceania,health,34
+GU,Guam,Oceania,religion,34
+KI,Kiribati,Oceania,war_conflict,34
+TO,Tonga,Oceania,elections,34
+LI,Liechtenstein,Europe,cyber,34
+BB,Barbados,Latin America and Caribbean,cyber,34
+GF,French Guiana,Latin America and Caribbean,disaster,33
+PW,Palau,Oceania,elections,33
+EH,Western Sahara,Africa,migration,33
+NI,Nicaragua,Latin America and Caribbean,local_politics,33
+TM,Turkmenistan,Central Asia and Caucasus,elections,33
+FM,Micronesia,Oceania,geopolitics,33
+WS,Samoa,Oceania,religion,33
+KY,Cayman Islands,Latin America and Caribbean,local_politics,33
+DM,Dominica,Latin America and Caribbean,migration,33
+DO,Dominican Republic,Latin America and Caribbean,terrorism,33
+GA,Gabon,Africa,cyber,32
+GW,Guinea-Bissau,Africa,disaster,32
+NC,New Caledonia,Oceania,local_politics,32
+MF,St. Martin,Latin America and Caribbean,health,32
+SM,San Marino,Europe,war_conflict,32
+NI,Nicaragua,Latin America and Caribbean,cyber,32
+FM,Micronesia,Oceania,environment,32
+LA,Laos,Southeast Asia,protest,31
+MS,Montserrat,Latin America and Caribbean,environment,31
+MS,Montserrat,Latin America and Caribbean,crime,31
+NA,Namibia,Africa,terrorism,31
+PF,French Polynesia,Oceania,environment,31
+VI,U.S. Virgin Islands,Latin America and Caribbean,religion,31
+CK,Cook Islands,Oceania,migration,31
+TV,Tuvalu,Oceania,protest,30
+SH,St. Helena,Africa,tech,30
+IS,Iceland,Europe,terrorism,30
+MH,Marshall Islands,Oceania,crime,30
+MC,Monaco,Europe,cyber,30
+LA,Laos,Southeast Asia,cyber,30
+GI,Gibraltar,Europe,cyber,30
+MZ,Mozambique,Africa,local_politics,30
+LI,Liechtenstein,Europe,disaster,30
+ER,Eritrea,Africa,tech,30
+MF,St. Martin,Latin America and Caribbean,economy,30
+RE,Réunion,Africa,cyber,30
+EH,Western Sahara,Africa,crime,30
+SL,Sierra Leone,Africa,religion,30
+AW,Aruba,Latin America and Caribbean,disaster,29
+VC,St. Vincent & Grenadines,Latin America and Caribbean,local_politics,29
+GI,Gibraltar,Europe,protest,29
+PR,Puerto Rico,Latin America and Caribbean,religion,29
+SJ,Svalbard & Jan Mayen,Europe,economy,29
+ET,Ethiopia,Africa,local_politics,29
+HN,Honduras,Latin America and Caribbean,cyber,29
+QA,Qatar,Middle East,local_politics,29
+GW,Guinea-Bissau,Africa,environment,29
+GL,Greenland,North America,local_politics,29
+LI,Liechtenstein,Europe,war_conflict,29
+PN,Pitcairn,Oceania,other,29
+GQ,Equatorial Guinea,Africa,environment,29
+TL,Timor-Leste,Southeast Asia,tech,28
+TM,Turkmenistan,Central Asia and Caucasus,terrorism,28
+PF,French Polynesia,Oceania,disaster,28
+MT,Malta,Europe,terrorism,28
+TD,Chad,Africa,cyber,28
+AQ,Antarctica,Other,elections,28
+MN,Mongolia,East Asia,terrorism,28
+PG,Papua New Guinea,Oceania,migration,28
+MF,St. Martin,Latin America and Caribbean,disaster,28
+PF,French Polynesia,Oceania,war_conflict,28
+JE,Jersey,Europe,terrorism,28
+GU,Guam,Oceania,cyber,27
+MV,Maldives,South Asia,elections,27
+TJ,Tajikistan,Central Asia and Caucasus,elections,27
+MQ,Martinique,Latin America and Caribbean,religion,27
+MV,Maldives,South Asia,migration,27
+SL,Sierra Leone,Africa,elections,27
+MG,Madagascar,Africa,migration,27
+MT,Malta,Europe,local_politics,27
+MS,Montserrat,Latin America and Caribbean,religion,27
+SH,St. Helena,Africa,war_conflict,27
+AI,Anguilla,Latin America and Caribbean,economy,27
+NC,New Caledonia,Oceania,religion,27
+CR,Costa Rica,Latin America and Caribbean,local_politics,27
+NC,New Caledonia,Oceania,elections,26
+SM,San Marino,Europe,disaster,26
+KN,St. Kitts & Nevis,Latin America and Caribbean,crime,26
+LU,Luxembourg,Europe,local_politics,26
+GI,Gibraltar,Europe,migration,26
+MF,St. Martin,Latin America and Caribbean,war_conflict,26
+SZ,Eswatini,Africa,other,26
+VU,Vanuatu,Oceania,protest,26
+IO,British Indian Ocean Territory,Africa,environment,26
+TT,Trinidad & Tobago,Latin America and Caribbean,cyber,26
+AW,Aruba,Latin America and Caribbean,environment,26
+IO,British Indian Ocean Territory,Africa,geopolitics,26
+VG,British Virgin Islands,Latin America and Caribbean,health,25
+AG,Antigua & Barbuda,Latin America and Caribbean,religion,25
+GG,Guernsey,Europe,religion,25
+KI,Kiribati,Oceania,religion,25
+KI,Kiribati,Oceania,economy,25
+MC,Monaco,Europe,terrorism,25
+BT,Bhutan,South Asia,protest,25
+BZ,Belize,Latin America and Caribbean,cyber,25
+NR,Nauru,Oceania,crime,24
+SZ,Eswatini,Africa,crime,24
+YT,Mayotte,Africa,tech,24
+BS,Bahamas,Latin America and Caribbean,terrorism,24
+BW,Botswana,Africa,religion,24
+MM,Myanmar,Southeast Asia,cyber,24
+VC,St. Vincent & Grenadines,Latin America and Caribbean,migration,24
+TD,Chad,Africa,local_politics,24
+TT,Trinidad & Tobago,Latin America and Caribbean,terrorism,24
+CK,Cook Islands,Oceania,elections,24
+LA,Laos,Southeast Asia,elections,23
+MO,Macao,East Asia,elections,23
+GL,Greenland,North America,terrorism,23
+AD,Andorra,Europe,terrorism,23
+NF,Norfolk Island,Oceania,other,23
+TO,Tonga,Oceania,protest,23
+SS,South Sudan,Africa,cyber,23
+BT,Bhutan,South Asia,elections,23
+SC,Seychelles,Africa,religion,23
+PG,Papua New Guinea,Oceania,terrorism,23
+KM,Comoros,Africa,religion,22
+AQ,Antarctica,Other,cyber,22
+KI,Kiribati,Oceania,crime,22
+NR,Nauru,Oceania,economy,22
+MP,Northern Mariana Islands,Oceania,disaster,22
+AI,Anguilla,Latin America and Caribbean,geopolitics,22
+MV,Maldives,South Asia,cyber,22
+SM,San Marino,Europe,tech,22
+NC,New Caledonia,Oceania,tech,22
+MG,Madagascar,Africa,local_politics,22
+HK,Hong Kong,East Asia,local_politics,22
+PG,Papua New Guinea,Oceania,cyber,22
+BZ,Belize,Latin America and Caribbean,terrorism,22
+LI,Liechtenstein,Europe,elections,22
+MF,St. Martin,Latin America and Caribbean,environment,21
+EH,Western Sahara,Africa,protest,21
+PF,French Polynesia,Oceania,economy,21
+GI,Gibraltar,Europe,elections,21
+MQ,Martinique,Latin America and Caribbean,terrorism,21
+AQ,Antarctica,Other,religion,21
+MS,Montserrat,Latin America and Caribbean,tech,21
+TC,Turks & Caicos Islands,Latin America and Caribbean,local_politics,21
+LC,St. Lucia,Latin America and Caribbean,religion,21
+GI,Gibraltar,Europe,religion,21
+CV,Cape Verde,Africa,tech,21
+BW,Botswana,Africa,cyber,20
+AQ,Antarctica,Other,migration,20
+KY,Cayman Islands,Latin America and Caribbean,protest,20
+FM,Micronesia,Oceania,economy,20
+DM,Dominica,Latin America and Caribbean,cyber,20
+SZ,Eswatini,Africa,geopolitics,20
+GW,Guinea-Bissau,Africa,protest,20
+AW,Aruba,Latin America and Caribbean,protest,20
+SM,San Marino,Europe,elections,20
+TG,Togo,Africa,terrorism,20
+MS,Montserrat,Latin America and Caribbean,disaster,20
+MP,Northern Mariana Islands,Oceania,tech,19
+PM,St. Pierre & Miquelon,North America,disaster,19
+GU,Guam,Oceania,migration,19
+BH,Bahrain,Middle East,local_politics,19
+TG,Togo,Africa,cyber,19
+SM,San Marino,Europe,migration,19
+KN,St. Kitts & Nevis,Latin America and Caribbean,environment,19
+MF,St. Martin,Latin America and Caribbean,elections,18
+LC,St. Lucia,Latin America and Caribbean,migration,18
+GD,Grenada,Latin America and Caribbean,protest,18
+ST,São Tomé & Príncipe,Africa,protest,18
+MV,Maldives,South Asia,terrorism,18
+KY,Cayman Islands,Latin America and Caribbean,elections,18
+SL,Sierra Leone,Africa,terrorism,18
+GG,Guernsey,Europe,protest,18
+PR,Puerto Rico,Latin America and Caribbean,cyber,18
+VG,British Virgin Islands,Latin America and Caribbean,cyber,18
+MH,Marshall Islands,Oceania,protest,18
+FM,Micronesia,Oceania,religion,17
+SL,Sierra Leone,Africa,protest,17
+SR,Suriname,Latin America and Caribbean,terrorism,17
+BM,Bermuda,North America,local_politics,17
+GD,Grenada,Latin America and Caribbean,migration,17
+TK,Tokelau,Oceania,war_conflict,17
+KW,Kuwait,Middle East,local_politics,17
+FO,Faroe Islands,Europe,environment,17
+GM,Gambia,Africa,cyber,17
+VU,Vanuatu,Oceania,migration,17
+MP,Northern Mariana Islands,Oceania,war_conflict,17
+SJ,Svalbard & Jan Mayen,Europe,geopolitics,17
+AW,Aruba,Latin America and Caribbean,cyber,17
+SH,St. Helena,Africa,environment,17
+BW,Botswana,Africa,local_politics,17
+KP,North Korea,East Asia,local_politics,17
+SM,San Marino,Europe,religion,16
+TG,Togo,Africa,local_politics,16
+BN,Brunei,Southeast Asia,elections,16
+CD,Congo - Kinshasa,Africa,cyber,16
+NR,Nauru,Oceania,health,16
+CV,Cape Verde,Africa,local_politics,16
+BB,Barbados,Latin America and Caribbean,elections,16
+SM,San Marino,Europe,environment,16
+ER,Eritrea,Africa,elections,16
+VC,St. Vincent & Grenadines,Latin America and Caribbean,terrorism,16
+NR,Nauru,Oceania,tech,15
+GE,Georgia,Central Asia and Caucasus,cyber,15
+KN,St. Kitts & Nevis,Latin America and Caribbean,tech,15
+SC,Seychelles,Africa,cyber,15
+UZ,Uzbekistan,Central Asia and Caucasus,local_politics,15
+SZ,Eswatini,Africa,health,15
+SH,St. Helena,Africa,economy,15
+AI,Anguilla,Latin America and Caribbean,war_conflict,15
+LS,Lesotho,Africa,cyber,15
+TO,Tonga,Oceania,religion,15
+PF,French Polynesia,Oceania,religion,15
+AS,American Samoa,Oceania,protest,15
+VU,Vanuatu,Oceania,religion,15
+VU,Vanuatu,Oceania,elections,15
+VA,Vatican City,Europe,migration,15
+AW,Aruba,Latin America and Caribbean,migration,15
+GF,French Guiana,Latin America and Caribbean,geopolitics,15
+PF,French Polynesia,Oceania,geopolitics,15
+CV,Cape Verde,Africa,religion,15
+KM,Comoros,Africa,migration,15
+KM,Comoros,Africa,protest,15
+VG,British Virgin Islands,Latin America and Caribbean,disaster,14
+BN,Brunei,Southeast Asia,cyber,14
+CV,Cape Verde,Africa,migration,14
+MC,Monaco,Europe,migration,14
+LS,Lesotho,Africa,migration,14
+SZ,Eswatini,Africa,economy,14
+VG,British Virgin Islands,Latin America and Caribbean,tech,14
+GG,Guernsey,Europe,cyber,14
+SB,Solomon Islands,Oceania,protest,14
+SJ,Svalbard & Jan Mayen,Europe,war_conflict,14
+NU,Niue,Oceania,environment,14
+SG,Singapore,Southeast Asia,local_politics,14
+IO,British Indian Ocean Territory,Africa,war_conflict,14
+BT,Bhutan,South Asia,cyber,14
+FO,Faroe Islands,Europe,economy,14
+BN,Brunei,Southeast Asia,terrorism,13
+CX,Christmas Island,Oceania,migration,13
+EH,Western Sahara,Africa,environment,13
+ZM,Zambia,Africa,terrorism,13
+MS,Montserrat,Latin America and Caribbean,war_conflict,13
+TK,Tokelau,Oceania,other,13
+IO,British Indian Ocean Territory,Africa,tech,13
+TJ,Tajikistan,Central Asia and Caucasus,local_politics,13
+AI,Anguilla,Latin America and Caribbean,health,13
+AI,Anguilla,Latin America and Caribbean,disaster,13
+SV,El Salvador,Latin America and Caribbean,local_politics,13
+GW,Guinea-Bissau,Africa,migration,13
+EH,Western Sahara,Africa,tech,13
+TL,Timor-Leste,Southeast Asia,protest,13
+VA,Vatican City,Europe,terrorism,13
+LS,Lesotho,Africa,religion,13
+SZ,Eswatini,Africa,migration,13
+VU,Vanuatu,Oceania,cyber,13
+BJ,Benin,Africa,local_politics,13
+CX,Christmas Island,Oceania,environment,12
+CK,Cook Islands,Oceania,religion,12
+MS,Montserrat,Latin America and Caribbean,geopolitics,12
+AW,Aruba,Latin America and Caribbean,religion,12
+WS,Samoa,Oceania,migration,12
+EH,Western Sahara,Africa,cyber,12
+SC,Seychelles,Africa,local_politics,12
+TO,Tonga,Oceania,migration,12
+PF,French Polynesia,Oceania,protest,12
+SH,St. Helena,Africa,geopolitics,12
+TO,Tonga,Oceania,cyber,12
+VI,U.S. Virgin Islands,Latin America and Caribbean,migration,11
+SJ,Svalbard & Jan Mayen,Europe,crime,11
+PN,Pitcairn,Oceania,crime,11
+SC,Seychelles,Africa,elections,11
+LC,St. Lucia,Latin America and Caribbean,elections,11
+SC,Seychelles,Africa,migration,11
+MM,Myanmar,Southeast Asia,local_politics,11
+GW,Guinea-Bissau,Africa,religion,11
+MF,St. Martin,Latin America and Caribbean,geopolitics,11
+SL,Sierra Leone,Africa,cyber,11
+CX,Christmas Island,Oceania,other,11
+KN,St. Kitts & Nevis,Latin America and Caribbean,war_conflict,11
+SM,San Marino,Europe,protest,11
+LS,Lesotho,Africa,local_politics,11
+BM,Bermuda,North America,terrorism,11
+FO,Faroe Islands,Europe,disaster,11
+VC,St. Vincent & Grenadines,Latin America and Caribbean,cyber,11
+FO,Faroe Islands,Europe,health,11
+NF,Norfolk Island,Oceania,environment,11
+AG,Antigua & Barbuda,Latin America and Caribbean,elections,11
+GQ,Equatorial Guinea,Africa,tech,10
+AI,Anguilla,Latin America and Caribbean,environment,10
+LC,St. Lucia,Latin America and Caribbean,protest,10
+TL,Timor-Leste,Southeast Asia,religion,10
+DJ,Djibouti,Africa,cyber,10
+MU,Mauritius,Africa,local_politics,10
+NR,Nauru,Oceania,disaster,10
+FK,Falkland Islands,Latin America and Caribbean,geopolitics,10
+AS,American Samoa,Oceania,tech,10
+CK,Cook Islands,Oceania,cyber,10
+AG,Antigua & Barbuda,Latin America and Caribbean,cyber,10
+TL,Timor-Leste,Southeast Asia,terrorism,10
+SH,St. Helena,Africa,elections,10
+LI,Liechtenstein,Europe,migration,10
+NR,Nauru,Oceania,environment,10
+BB,Barbados,Latin America and Caribbean,terrorism,10
+MQ,Martinique,Latin America and Caribbean,migration,10
+CK,Cook Islands,Oceania,protest,10
+TV,Tuvalu,Oceania,migration,9
+GA,Gabon,Africa,terrorism,9
+KM,Comoros,Africa,tech,9
+GG,Guernsey,Europe,local_politics,9
+MP,Northern Mariana Islands,Oceania,health,9
+PN,Pitcairn,Oceania,economy,9
+GD,Grenada,Latin America and Caribbean,cyber,9
+GD,Grenada,Latin America and Caribbean,terrorism,9
+GI,Gibraltar,Europe,terrorism,9
+SB,Solomon Islands,Oceania,religion,9
+PF,French Polynesia,Oceania,tech,9
+PN,Pitcairn,Oceania,health,9
+FM,Micronesia,Oceania,war_conflict,9
+PN,Pitcairn,Oceania,war_conflict,9
+EH,Western Sahara,Africa,disaster,9
+YT,Mayotte,Africa,terrorism,9
+TL,Timor-Leste,Southeast Asia,elections,9
+TV,Tuvalu,Oceania,tech,9
+TM,Turkmenistan,Central Asia and Caucasus,local_politics,9
+BI,Burundi,Africa,cyber,9
+VU,Vanuatu,Oceania,local_politics,8
+SH,St. Helena,Africa,religion,8
+WS,Samoa,Oceania,cyber,8
+ER,Eritrea,Africa,local_politics,8
+TC,Turks & Caicos Islands,Latin America and Caribbean,elections,8
+TC,Turks & Caicos Islands,Latin America and Caribbean,terrorism,8
+KN,St. Kitts & Nevis,Latin America and Caribbean,disaster,8
+NF,Norfolk Island,Oceania,disaster,8
+FK,Falkland Islands,Latin America and Caribbean,other,8
+SH,St. Helena,Africa,disaster,8
+VG,British Virgin Islands,Latin America and Caribbean,crime,8
+FJ,Fiji,Oceania,terrorism,8
+SZ,Eswatini,Africa,war_conflict,8
+MH,Marshall Islands,Oceania,cyber,8
+NU,Niue,Oceania,war_conflict,8
+TL,Timor-Leste,Southeast Asia,migration,8
+NU,Niue,Oceania,other,8
+KM,Comoros,Africa,elections,8
+BN,Brunei,Southeast Asia,local_politics,8
+MP,Northern Mariana Islands,Oceania,elections,8
+ST,São Tomé & Príncipe,Africa,terrorism,7
+NU,Niue,Oceania,disaster,7
+PM,St. Pierre & Miquelon,North America,religion,7
+AQ,Antarctica,Other,terrorism,7
+FO,Faroe Islands,Europe,geopolitics,7
+GF,French Guiana,Latin America and Caribbean,economy,7
+CF,Central African Republic,Africa,cyber,7
+SB,Solomon Islands,Oceania,local_politics,7
+AS,American Samoa,Oceania,elections,7
+NF,Norfolk Island,Oceania,health,7
+MO,Macao,East Asia,terrorism,7
+CK,Cook Islands,Oceania,local_politics,7
+MP,Northern Mariana Islands,Oceania,economy,7
+FK,Falkland Islands,Latin America and Caribbean,war_conflict,7
+EH,Western Sahara,Africa,economy,7
+MP,Northern Mariana Islands,Oceania,other,7
+FO,Faroe Islands,Europe,religion,7
+LA,Laos,Southeast Asia,local_politics,7
+FO,Faroe Islands,Europe,tech,7
+GG,Guernsey,Europe,migration,7
+VG,British Virgin Islands,Latin America and Caribbean,geopolitics,7
+GW,Guinea-Bissau,Africa,cyber,7
+GF,French Guiana,Latin America and Caribbean,war_conflict,7
+MH,Marshall Islands,Oceania,elections,7
+SZ,Eswatini,Africa,protest,7
+ST,São Tomé & Príncipe,Africa,local_politics,7
+GP,Guadeloupe,Latin America and Caribbean,local_politics,6
+NC,New Caledonia,Oceania,migration,6
+NU,Niue,Oceania,health,6
+TK,Tokelau,Oceania,environment,6
+TC,Turks & Caicos Islands,Latin America and Caribbean,migration,6
+MP,Northern Mariana Islands,Oceania,crime,6
+RE,Réunion,Africa,local_politics,6
+FO,Faroe Islands,Europe,protest,6
+KN,St. Kitts & Nevis,Latin America and Caribbean,cyber,6
+ST,São Tomé & Príncipe,Africa,religion,6
+SL,Sierra Leone,Africa,local_politics,6
+MP,Northern Mariana Islands,Oceania,geopolitics,6
+ST,São Tomé & Príncipe,Africa,tech,6
+TL,Timor-Leste,Southeast Asia,cyber,6
+EH,Western Sahara,Africa,health,6
+NR,Nauru,Oceania,war_conflict,6
+MO,Macao,East Asia,local_politics,6
+MF,St. Martin,Latin America and Caribbean,tech,6
+NR,Nauru,Oceania,protest,6
+BT,Bhutan,South Asia,terrorism,6
+SJ,Svalbard & Jan Mayen,Europe,protest,6
+PN,Pitcairn,Oceania,elections,6
+NU,Niue,Oceania,geopolitics,6
+PR,Puerto Rico,Latin America and Caribbean,terrorism,6
+AI,Anguilla,Latin America and Caribbean,crime,6
+MH,Marshall Islands,Oceania,migration,6
+AI,Anguilla,Latin America and Caribbean,tech,6
+MH,Marshall Islands,Oceania,religion,5
+PN,Pitcairn,Oceania,tech,5
+FO,Faroe Islands,Europe,war_conflict,5
+AI,Anguilla,Latin America and Caribbean,migration,5
+AI,Anguilla,Latin America and Caribbean,elections,5
+SJ,Svalbard & Jan Mayen,Europe,religion,5
+PN,Pitcairn,Oceania,religion,5
+LC,St. Lucia,Latin America and Caribbean,cyber,5
+LC,St. Lucia,Latin America and Caribbean,terrorism,5
+MS,Montserrat,Latin America and Caribbean,elections,5
+VI,U.S. Virgin Islands,Latin America and Caribbean,cyber,5
+AG,Antigua & Barbuda,Latin America and Caribbean,terrorism,5
+AS,American Samoa,Oceania,religion,5
+PF,French Polynesia,Oceania,elections,5
+LC,St. Lucia,Latin America and Caribbean,local_politics,5
+GG,Guernsey,Europe,terrorism,5
+SH,St. Helena,Africa,protest,5
+TV,Tuvalu,Oceania,crime,5
+VU,Vanuatu,Oceania,terrorism,5
+KN,St. Kitts & Nevis,Latin America and Caribbean,religion,4
+FM,Micronesia,Oceania,tech,4
+YT,Mayotte,Africa,local_politics,4
+BT,Bhutan,South Asia,local_politics,4
+FM,Micronesia,Oceania,crime,4
+LS,Lesotho,Africa,terrorism,4
+TK,Tokelau,Oceania,geopolitics,4
+AS,American Samoa,Oceania,migration,4
+AI,Anguilla,Latin America and Caribbean,cyber,4
+CV,Cape Verde,Africa,terrorism,4
+NC,New Caledonia,Oceania,cyber,4
+IM,Isle of Man,Europe,disaster,4
+PW,Palau,Oceania,terrorism,4
+GF,French Guiana,Latin America and Caribbean,crime,4
+KM,Comoros,Africa,cyber,4
+MQ,Martinique,Latin America and Caribbean,cyber,4
+NU,Niue,Oceania,protest,4
+FO,Faroe Islands,Europe,crime,4
+CX,Christmas Island,Oceania,disaster,4
+SB,Solomon Islands,Oceania,elections,4
+KI,Kiribati,Oceania,migration,4
+SB,Solomon Islands,Oceania,cyber,4
+YT,Mayotte,Africa,cyber,4
+KN,St. Kitts & Nevis,Latin America and Caribbean,elections,4
+SZ,Eswatini,Africa,environment,4
+KN,St. Kitts & Nevis,Latin America and Caribbean,protest,4
+EH,Western Sahara,Africa,religion,4
+FK,Falkland Islands,Latin America and Caribbean,elections,3
+MP,Northern Mariana Islands,Oceania,religion,3
+BW,Botswana,Africa,terrorism,3
+MF,St. Martin,Latin America and Caribbean,protest,3
+GU,Guam,Oceania,terrorism,3
+SZ,Eswatini,Africa,religion,3
+TO,Tonga,Oceania,local_politics,3
+AI,Anguilla,Latin America and Caribbean,protest,3
+AS,American Samoa,Oceania,cyber,3
+NF,Norfolk Island,Oceania,tech,3
+NU,Niue,Oceania,economy,3
+SH,St. Helena,Africa,local_politics,3
+SZ,Eswatini,Africa,disaster,3
+SC,Seychelles,Africa,terrorism,3
+MS,Montserrat,Latin America and Caribbean,protest,3
+IM,Isle of Man,Europe,health,3
+ST,São Tomé & Príncipe,Africa,migration,3
+MQ,Martinique,Latin America and Caribbean,local_politics,3
+CX,Christmas Island,Oceania,geopolitics,3
+PW,Palau,Oceania,cyber,3
+"",Unmapped,Unmapped,geopolitics,3
+TK,Tokelau,Oceania,disaster,3
+AW,Aruba,Latin America and Caribbean,elections,3
+MC,Monaco,Europe,local_politics,3
+GF,French Guiana,Latin America and Caribbean,elections,3
+PF,French Polynesia,Oceania,migration,3
+TK,Tokelau,Oceania,economy,3
+FK,Falkland Islands,Latin America and Caribbean,health,3
+GQ,Equatorial Guinea,Africa,cyber,3
+NR,Nauru,Oceania,migration,3
+TO,Tonga,Oceania,terrorism,3
+PN,Pitcairn,Oceania,protest,3
+SB,Solomon Islands,Oceania,terrorism,3
+SM,San Marino,Europe,terrorism,3
+NR,Nauru,Oceania,elections,3
+VA,Vatican City,Europe,cyber,3
+GW,Guinea-Bissau,Africa,terrorism,3
+AI,Anguilla,Latin America and Caribbean,religion,3
+IM,Isle of Man,Europe,elections,3
+VG,British Virgin Islands,Latin America and Caribbean,war_conflict,3
+WS,Samoa,Oceania,local_politics,3
+FM,Micronesia,Oceania,migration,3
+TV,Tuvalu,Oceania,religion,3
+NF,Norfolk Island,Oceania,protest,3
+MP,Northern Mariana Islands,Oceania,environment,3
+EH,Western Sahara,Africa,elections,2
+TV,Tuvalu,Oceania,elections,2
+IM,Isle of Man,Europe,tech,2
+NR,Nauru,Oceania,religion,2
+MS,Montserrat,Latin America and Caribbean,cyber,2
+TK,Tokelau,Oceania,protest,2
+GW,Guinea-Bissau,Africa,local_politics,2
+GQ,Equatorial Guinea,Africa,religion,2
+BB,Barbados,Latin America and Caribbean,local_politics,2
+MS,Montserrat,Latin America and Caribbean,terrorism,2
+MS,Montserrat,Latin America and Caribbean,migration,2
+TL,Timor-Leste,Southeast Asia,local_politics,2
+IM,Isle of Man,Europe,economy,2
+PN,Pitcairn,Oceania,local_politics,2
+KN,St. Kitts & Nevis,Latin America and Caribbean,local_politics,2
+AG,Antigua & Barbuda,Latin America and Caribbean,local_politics,2
+PM,St. Pierre & Miquelon,North America,local_politics,2
+NC,New Caledonia,Oceania,terrorism,2
+MF,St. Martin,Latin America and Caribbean,terrorism,2
+SZ,Eswatini,Africa,terrorism,2
+TK,Tokelau,Oceania,health,2
+CK,Cook Islands,Oceania,terrorism,2
+PW,Palau,Oceania,local_politics,2
+CX,Christmas Island,Oceania,economy,2
+PM,St. Pierre & Miquelon,North America,cyber,2
+FM,Micronesia,Oceania,cyber,2
+MP,Northern Mariana Islands,Oceania,cyber,2
+KI,Kiribati,Oceania,cyber,2
+VG,British Virgin Islands,Latin America and Caribbean,migration,2
+GQ,Equatorial Guinea,Africa,terrorism,2
+GF,French Guiana,Latin America and Caribbean,protest,2
+KI,Kiribati,Oceania,elections,2
+SM,San Marino,Europe,cyber,2
+PN,Pitcairn,Oceania,environment,2
+TK,Tokelau,Oceania,tech,2
+MF,St. Martin,Latin America and Caribbean,migration,1
+FO,Faroe Islands,Europe,cyber,1
+"",Unmapped,Unmapped,protest,1
+IO,British Indian Ocean Territory,Africa,disaster,1
+AW,Aruba,Latin America and Caribbean,local_politics,1
+TK,Tokelau,Oceania,elections,1
+BV,Bouvet Island,Latin America and Caribbean,crime,1
+BV,Bouvet Island,Latin America and Caribbean,tech,1
+PF,French Polynesia,Oceania,local_politics,1
+SZ,Eswatini,Africa,tech,1
+GQ,Equatorial Guinea,Africa,local_politics,1
+GF,French Guiana,Latin America and Caribbean,religion,1
+BV,Bouvet Island,Latin America and Caribbean,disaster,1
+CX,Christmas Island,Oceania,cyber,1
+KM,Comoros,Africa,local_politics,1
+SZ,Eswatini,Africa,local_politics,1
+NF,Norfolk Island,Oceania,economy,1
+BV,Bouvet Island,Latin America and Caribbean,economy,1
+CX,Christmas Island,Oceania,war_conflict,1
+"",Unmapped,Unmapped,war_conflict,1
+NU,Niue,Oceania,tech,1
+TV,Tuvalu,Oceania,cyber,1
+MV,Maldives,South Asia,local_politics,1
+NF,Norfolk Island,Oceania,geopolitics,1
+KM,Comoros,Africa,terrorism,1
+FK,Falkland Islands,Latin America and Caribbean,economy,1
+BV,Bouvet Island,Latin America and Caribbean,other,1
+PM,St. Pierre & Miquelon,North America,terrorism,1
+PN,Pitcairn,Oceania,geopolitics,1
+CX,Christmas Island,Oceania,health,1
+LI,Liechtenstein,Europe,terrorism,1
+NR,Nauru,Oceania,cyber,1
+GI,Gibraltar,Europe,local_politics,1
+IO,British Indian Ocean Territory,Africa,protest,1
+VG,British Virgin Islands,Latin America and Caribbean,elections,1
+"",Unmapped,Unmapped,disaster,1
+VG,British Virgin Islands,Latin America and Caribbean,protest,1
+GF,French Guiana,Latin America and Caribbean,migration,1
+IO,British Indian Ocean Territory,Africa,elections,1
+CX,Christmas Island,Oceania,crime,1
+IO,British Indian Ocean Territory,Africa,other,1
+TK,Tokelau,Oceania,religion,1
+FK,Falkland Islands,Latin America and Caribbean,tech,1
+SJ,Svalbard & Jan Mayen,Europe,migration,1
+CX,Christmas Island,Oceania,tech,1
+GQ,Equatorial Guinea,Africa,elections,1
+GF,French Guiana,Latin America and Caribbean,cyber,1
+SJ,Svalbard & Jan Mayen,Europe,elections,1
+AW,Aruba,Latin America and Caribbean,terrorism,1
+TK,Tokelau,Oceania,crime,1
+NF,Norfolk Island,Oceania,elections,1
+NF,Norfolk Island,Oceania,migration,1
+CX,Christmas Island,Oceania,religion,1
+PM,St. Pierre & Miquelon,North America,elections,1
+SZ,Eswatini,Africa,elections,1
+FM,Micronesia,Oceania,elections,1
+MP,Northern Mariana Islands,Oceania,migration,1
