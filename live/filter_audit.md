@@ -1,85 +1,85 @@
 # Sports, fashion and entertainment filter audit
 
-Generated 2026-12-14 17:52 ET over 8 batches (401,131 built rows; 18,184 dropped by this filter; 362,453 kept and labelled).
+Generated 2026-12-14 18:28 ET over 11 batches (522,638 built rows; 24,437 dropped by this filter; 473,073 kept and labelled).
 
 Rules are checked in this order and the first match is recorded. A matched row is still KEPT when its headline has threat words (attack, killed, arrest, fraud, police, riot, war, sanction, hack, flood, outbreak and similar, in several languages), its GDELT categories include terrorism, war_conflict, protest, cyber, disaster, crime or migration, or its URL has threat words.
 
 | rule | dropped |
 |---|---:|
-| url_path | 10,116 |
-| domain | 3,014 |
-| themes | 2,394 |
-| headline | 1,494 |
-| themes+headline | 673 |
-| subdomain | 493 |
+| url_path | 13,325 |
+| domain | 4,033 |
+| themes | 3,265 |
+| headline | 2,233 |
+| themes+headline | 905 |
+| subdomain | 676 |
 
 | rule matched but kept (reason) | rows |
 |---|---:|
-| url_path (kept: threat_category) | 1,600 |
-| domain (kept: threat_category) | 394 |
-| url_path (kept: threat_headline) | 386 |
-| themes+headline (kept: threat_category) | 283 |
-| domain (kept: threat_headline) | 198 |
-| headline (kept: threat_headline) | 143 |
-| themes+headline (kept: threat_headline) | 83 |
-| subdomain (kept: threat_category) | 74 |
-| themes (kept: threat_headline) | 40 |
-| url_path (kept: threat_url) | 32 |
-| subdomain (kept: threat_headline) | 15 |
-| domain (kept: threat_url) | 13 |
-| themes (kept: threat_url) | 4 |
-| headline (kept: threat_url) | 2 |
-| themes+headline (kept: threat_url) | 1 |
+| url_path (kept: threat_category) | 2,102 |
+| url_path (kept: threat_headline) | 529 |
+| domain (kept: threat_category) | 516 |
+| themes+headline (kept: threat_category) | 348 |
+| domain (kept: threat_headline) | 260 |
+| headline (kept: threat_headline) | 159 |
+| themes+headline (kept: threat_headline) | 115 |
+| subdomain (kept: threat_category) | 88 |
+| themes (kept: threat_headline) | 69 |
+| url_path (kept: threat_url) | 41 |
+| domain (kept: threat_url) | 19 |
+| subdomain (kept: threat_headline) | 16 |
+| themes (kept: threat_url) | 10 |
+| headline (kept: threat_url) | 3 |
+| themes+headline (kept: threat_url) | 2 |
 
 ## 20 random dropped rows
 
 | rule | url | title |
 |---|---|---|
-| domain | https://www.ole.com.ar/instituto/diegoflores-instituto-marcelobielsa-altacordoba-copasudamericana-torneoclausura-diegososa-leonelmosevich-jonathangalvan-gustavuabregu-francomoyano-jonasacevedo-matiastissera-hernandelafuente_0_AuD9BoZoe7.html | Diego Flores sigue en Instituto: el DT que hizo historia extendió su contrato para el gran sueño internacional |
-| domain | https://pt.ign.com/the-witcher-4-1/165405/he-witcher-4-cd-projekt-red-detalha-papel-de-ciri-geralt-e-lady-gaga | The Witcher 4: CD Projekt Red detalha papel de Ciri, Geralt e Lady Gaga |
-| headline | https://www.notiziegeopolitiche.net/bruxelles-litalia-e-visegrad-fanno-saltare-la-riforma-del-mercato-delle-emissioni-ue-tutto-rinviato-al-2027/ | Bruxelles, l'Italia e Visegrád fanno saltare la riforma del mercato delle emissioni Ue: tutto rinviato al 2027 – Notizie Geopolitiche |
-| themes | https://www.heute.at/s/helene-fischer-liess-schladming-beben-die-besten-bilder-120295814 | Atemlos im Schnee – Helene Fischer ließ Schladming beben! Die besten Bilder |
-| url_path | https://www.espressonews.gr/showbiz/537002/neos-erotas-stin-elliniki-sooympiz-to-fili-gnoston-ithopoion/ | Νέος έρωτας στην ελληνική σόουμπιζ; Το φιλί γνωστών ηθοποιών |
-| themes | https://www.hessenschau.de/kultur/tokio-hotel-ikkimel-und-take-that-das-sind-unsere-konzert-tipps-2027-v1,konzerte-2027-hessen-ikkimel-bis-take-that-100.html | Tokio Hotel, Ikkimel und Take That: Das sind unsere Konzert-Tipps 2027 |
-| url_path | https://www.elpais.com.uy/ovacion/futbol/asi-fue-el-voto-ignacio-ruglio-en-las-elecciones-de-penarol-junto-a-su-familia-y-al-grito-de-dale-campeon | Así fue el voto de Ignacio Ruglio en las elecciones de Peñarol: junto a su familia y al grito de "dale campeón" |
-| subdomain | https://ent.ltn.com.tw/news/breakingnews/5670013 | 產後半年甩肉20kg！張齡予接主持「消風一圈」曝瘦身秘訣 |
-| domain | https://www.tuttomercatoweb.com/i-fatti-del-giorno/urna-rio-de-janeiro-sorride-italia-svelate-avversarie-cammino-mondiale-2302883 | L'urna di Rio de Janeiro sorride all'Italia: svelate le avversarie e il cammino Mondiale |
-| domain | http://www.gazzetta.it/Formula-1/12-12-2026/emerson-fittipaldi-80-anni-a-tutta-velocita-rallentare-si-fermarsi-mai.shtml | Emerson Fittipaldi, 80 anni a tutta velocità: "Rallentare sì, fermarsi mai" |
-| url_path | https://zena.blic.rs/moda/nina-senicar-u-svilenom-odelu-zasenila-sve-na-gala-veceri-u-la-u-izgleda-bogovski/l9lb46x | Nina Seničar u svilenom odelu zasenila sve na gala večeri u LA-u: Izgleda bogovski |
-| url_path | https://www.liputan6.com/bola/read/8352945/persija-vs-bali-united-sudah-mulai-dapatkan-link-live-streaming-bri-super-league | Persija vs Bali United Sudah Mulai, Dapatkan Link Live Streaming BRI Super League |
-| headline | https://www.cbsnews.com/news/josh-allen-ending-buffalo-bills-super-bowl-drought/ | Josh Allen says he has "vivid dreams" of ending the Buffalo Bills' Super Bowl drought |
-| url_path | https://www.thestar.com.my/lifestyle/culture/2026/12/11/british-multimedia-artist-simeon-barclay-wins-prestigious-turner-prize | British multimedia artist Simeon Barclay wins prestigious Turner Prize |
-| themes | https://www.camer.be/presse/media/cameroun-alain-foka-la-crtv-et-les-40-de-louest-qui-dit-vrai | Cameroun - Alain Foka, la CRTV et les 40 % de l'Ouest : qui dit vrai ? |
-| url_path | https://weaintgotnohistory.sbnation.com/premier-league/174744/chelsea-fans-preferred-lineup-against-manchester-city-the-next-strongest-xi | Chelsea fans' preferred lineup against Manchester City: The Next Strongest XI |
-| headline | https://www.hoytamaulipas.net/notas/635858/Conquista-australiana-Hana-Bath-oro-en-Grand-Prix-de-Patinaje-Artistico.html | Conquista australiana Hana Bath oro en Grand Prix de Patinaje Artístico |
-| url_path | https://www.sponichi.co.jp/entertainment/news/2026/12/11/kiji/20261211s00041000268000c.html | 3児の母・矢沢心「ボディメイクを始めて4年」全身ショット披露　半年前公表した体重と「ほぼ変わらず」 - スポニチ Sponichi Annex 芸能 |
-| url_path | https://www.pastemagazine.com/music/eternal-poptimist/its-the-decade-of-the-deluxe-album | It's the decade of the deluxe album |
-| url_path | https://www.moneycontrol.com/entertainment/ramayana-box-office-collection-day-36-ranbir-kapoor-s-film-adds-rs-1-95-crore-worldwide-collection-nears-rs-1-927-crore-article-14101473.html | Ramayana Box Office collection Day 36: Ranbir Kapoor's film adds Rs 1.95 crore, worldwide collection nears Rs 1,927 crore |
+| url_path | https://www.speedweek.com/a/motogp/100-km-dei-campioni-marini-pole-rossi-platz-7 | 100 km dei Campioni: Marini auf Pole, Gastgeber Rossi startet von Platz 7 - MotoGP |
+| url_path | https://comicbook.com/gaming/news/playstation-ps-plus-free-game-new-december-2026/ | PlayStation Plus 4th Free Game of December 2026 Now Available |
+| themes | https://www.zazoom.it/2026-12-13/centomilacarie-tra-i-protagonisti-del-77-festival-di-sanremo-con-felici-con-poco/20050546/ | Centomilacarie tra i protagonisti del 77° Festival di Sanremo con Felici con poco |
+| themes | https://www.heraldo.es/noticias/ocio-y-cultura/2026/12/11/muere-don-mclean-american-pie-81-anos-paro-cardiaco-2076252.html | Muere Don McLean, autor de 'American Pie' |
+| url_path | https://www.trtspor.com.tr:443/haber/futbol/reisin-fenerbahce-maci-11inde-kimler-olacak-34478368 | Reis'in Fenerbahçe maçı 11'inde kimler olacak? |
+| url_path | https://www.storm.mg/lifestyle/11190041 | 吳慷仁余文樂都輸了！2026陸劇「最帥反派男角色」TOP10冠軍是他：陰鬱破碎感太犯規，讓人三觀跟著五官走 / 魏甫丞 / 風生活 |
+| domain | https://deadline.com/2026/12/bbc-studios-audio-hires-1237248086/ | Ex-Spotify & Sony Exec Among Trio Of BBC Studios Audio Hires |
+| url_path | https://www.tiemposur.com.ar/deporte/la-copa-ciudad-reunio-a-mas-de-600-corredores-en-las-calles-de-rio-gallegos | La Copa Ciudad reunió a más de 600 corredores en las calles de Río Gallegos |
+| url_path | https://www.tgrthaber.com/magazin/muhtesem-yuzyilin-yildizlari-yillar-sonra-bulustu-nur-fettahoglunun-nebahat-cehre-i-3376570 | Muhteşem Yüzyıl'ın yıldızları yıllar sonra buluştu! Nur Fettahoğlu'nun Nebahat Çehre itirafı şoke etti |
+| themes | https://www.lalsace.fr/societe/2026/12/13/la-fille-du-chanteur-americain-don-mclean-pourrait-ne-rien-toucher-de-son-heritage | États-Unis. La fille du chanteur américain Don McLean pourrait ne rien toucher de son héritage |
+| url_path | https://www.haberankara.com/spor/ankara-takimlarinin-futboldaki-mac-programi-325664 | Ankara takımlarının futboldaki maç programı |
+| subdomain | https://ge.globo.com/futebol/futebol-internacional/noticia/2026/12/11/sorteio-da-copa-do-mundo-feminina-2027-horario-e-onde-assistir-ao-vivo.ghtml | Sorteio da Copa do Mundo Feminina 2027: Onde assistir e potes |
+| domain | https://www.sporx.com/www.sporx.com/basketbol-liglerinde-hafta-sonu-heyecani-iste-mac-programi-SXHBQ1186166SXQ | Basketbol liglerinde hafta sonu heyecaný! Ýþte maç programý |
+| url_path | https://www.wlz-online.de/magazin/einfach-tasty/knuspriger-entenbraten-mit-kruste-rezept-fuer-besonderes-festessen-zr-94634457.html | Knuspriger Entenbraten mit Kruste: Rezept für besonderes Festessen |
+| url_path | https://www.khaskhabar.com/entertainment/bollywood/bollywood-news-mahhi-vij-puts-an-end-to-reconciliation-rumors-with-jay-says-we-are-just-good-friends-news-hindi-1-867567-KKN.html | Mahhi Vij puts an end to reconciliation rumors with Jay; says, We are just good friends. |
+| url_path | https://www.otempo.com.br/entretenimento/2026/12/11/leo-foguete-comenta-polemica-sobre-vitoria-de-simone-mendes | Léo Foguete comenta polêmica sobre vitória de Simone Mendes |
+| headline | https://naslovi.net/2026-12-12/rts/vembanjama-i-sparsi-opet-ostali-bez-trofeja-boston-osvojio-nba-kup/42729050 | Vembanjama i Sparsi opet ostali bez trofeja – Boston osvojio NBA kup |
+| url_path | https://www.rtl.de/unterhaltung/stars/heated-rivalry-weihnachtsfilm-ueber-kip-und-scott-kommt-2027-id31636376.html | "Heated Rivalry": Weihnachtsfilm über Kip und Scott kommt 2027 |
+| themes | https://www.wikitree.co.kr/articles/1182866 | '혹하는 로맨스' 정경호·전여빈 곁에 최우진·조민국까지…ENA 라인업 윤곽 잡혔다 |
+| url_path | https://republika.mk/scena/film/makedonski-film-na-golemo-platno-besplatna-proekczija-na-balkanot-ne-e-mrtov-na-aleksandar-popovski-na-14-dekemvri-vo-sinepleks/ | „Македонски филм. На големо платно": Бесплатна проекција на „Балканот не е мртов" на Александар Поповски на 14 декември во Синеплекс |
 
 ## 20 random kept rows labelled "other"
 
 | url | title |
 |---|---|
-| https://www.foot-national.com/actus/national-1-retrait-de-cinq-points-confirmes-pour-lyon-la-duchere-le-club-refuse-de-savouer-vaincu-968781 | National 1 : retrait de cinq points confirmé pour Lyon-La Duchère, qui va saisir le CNOSF |
-| https://www.sopitas.com/mientras-tanto/descubren-camara-funeraria-rey-sahure-piramide-egipto/ | ¡Órale! Descubren cámara funeraria del rey Sahure en su pirámide en Egipto |
-| https://www.viveresanbenedetto.it/altrigiornali/14/229388-2026 | Georgina Rodriguez può guidare, la moglie di Cristiano Ronaldo ha preso la patente • Vivere San Benedetto |
-| https://economictimes.indiatimes.com/news/defence/india-malaysia-hold-11th-army-to-army-staff-talks-to-deepen-defence-cooperation/articleshow/136651576.cms |  |
-| https://www.ukiahdailyjournal.com/2026/12/10/curry-flurry-punctuates-warriors-victory-over-nuggets/ | Warriors-Nuggets: Steph Curry has big game against Jokic |
-| https://net.hr/danas/vijesti/popis-ljekarni-koje-rade-u-nedjelju-13-12-2026-333c47a7-f535-11f1-96ed-9600040c8f8e | Popis ljekarni koje rade u nedjelju 13.12.2026. |
-| https://www.timeslive.co.za/news/south-africa/2026-12-11-makeup-helped-me-break-my-silence-gbv-survivor-turns-pain-into-art/ | 'Makeup helped me break my silence': GBV survivor turns pain into art |
-| https://www.antaranews.com/berita/5914951/the-rain-rilis-lagu-baru-berjudul-sampai-bertemu-lagi | The Rain rilis lagu baru berjudul "Sampai Bertemu Lagi" |
-| https://portal-kultura.ru/articles/theater/380154-mariya-vardenga-teatr-rossiyskoy-armii-nashi-geroi-stali-dostatochno-silnymi-chtoby-pokazat-svoyu-uya/ | Мария Варденга, Театр Российской армии: «Наши герои стали достаточно сильными, чтобы показать свою уязвимость» |
-| https://glaszapadnesrbije.rs/47b36387-f39c-4bf9-bdcc-5d25d262e6e4/PRIJEPOLJE-I-ZLATAR-NA-JUBILARNOJ-KONFERENCIJI-U-SJENICI-SVETINJE-I-BOGATO-KULTURNO-NASLE%C4%90E-PUT-DO-NOVIH-TURISTA | PRIJEPOLJE I ZLATAR NA JUBILARNOJ KONFERENCIJI U SJENICI: SVETINJE I BOGATO KULTURNO NASLEĐE PUT DO NOVIH TURISTA |
-| http://www.baltimorestar.com/news/279500328/is-your-tree-company-registered-with-the-city-aka-tree-service-explains-atlanta-2026-tree-rules | Is Your Tree Company Registered With the City? AKA Tree Service Explains Atlanta's 2026 Tree Rules |
-| http://blog.udn.com/tbrdkn6327/193260821 | 想在忠泰M打造日式風格的舒適窩，該從哪裡開始？ - 何千鴻 |
-| https://www.zocalo.com.mx/le-gana-el-cansancio-a-repartidor-de-mercado-libre-y-provoca-aparatoso-accidente-en-la-magisterio-seccion-38/ | Le gana el cansancio a repartidor de Mercado Libre y provoca aparatoso accidente en la Magisterio Sección 38 – Periódico Zócalo |
-| https://www.genovatoday.it/eventi/presentazione-libro-beneficio-arti-gentili-accademia-ligustica-album-orazio-di-negro.html | Presentazione del libro "Al beneficio delle arti gentili. L'Accademia ligustica e l'Album di Orazio Di Negro" |
-| https://sonara.net/%D9%81%D8%A7%D9%8A%D8%A7-%D9%8A%D9%88%D9%86%D8%A7%D9%86-%D8%AA%D8%AE%D8%AA%D8%AA%D9%85-2026-%D8%A8%D8%A3%D8%BA%D9%86%D9%8A%D8%A9-%D9%83%D9%84-%D8%B3%D9%86%D8%A9-%D9%88%D8%A7%D9%86%D8%AA-%D8%AD%D8%A7/ | فايا يونان تختتم 2026 بأغنية كل سنة وانت حالم من ألبومها فصول |
-| https://www.1039wvbo.com/2026/12/10/two-rivers-wwii-veteran-returns-from-pearl-harbor-remembrance-trip/ | Two Rivers WWII veteran returns from Pearl Harbor remembrance trip |
-| https://www.novoeste.com/noticias/85620/brasil-conhece-rivais-da-1-fase-da-copa-do-mundo-feminina-de-2027 | Brasil conhece rivais da 1ª fase da Copa do Mundo Feminina de 2027 |
-| https://www.iwate-np.co.jp/article/oricon/2499256 | 岩手日報ONLINE |
-| https://444.hu/2026/12/11/lanczi-tamas-az-ah-jelenteserol-sajtpapir-teny-egy-sincs-benne-legalabbis-en-nem-olvastam | Lánczi Tamás az AH jelentéséről: Sajtpapír, tény egy sincs benne, legalábbis én nem olvastam |
-| https://www.express.co.uk/news/royal/2273573/harry-vs-william-fury-vs-joshua-knockout | Harry vs William just turned into Fury vs Joshua - I know who will win / Royal / News |
+| https://radioamanecer.com.ar/192083-2/ | Estos son los ternados para los San Jerónimo del Deporte |
+| https://attackofthefanboy.com/news/mamdani-mixed-up-the-nights-of-hanukkah-at-his-gracie-mansion-party-then-pointed-at-his-speechwriter-and-joked-you-know-where-to-look/ | Mamdani Hanukkah night mix-up at Gracie Mansion explained |
+| https://news.southcn.com/node_e7b246dd91/a039e392aa.shtml | 博士、海归、留学生齐聚招聘会，他们这样选择 |
+| https://www.portalr3.com.br/2026/12/11/resultado-timemania-2479 | Resultado da Timemania 2479: dezenas e Time do Coração |
+| https://www.gmx.ch/magazine/ratgeber/essen-trinken/rosinen-muffins-puderzucker-43043828 | Rosinen-Muffins mit Puderzucker |
+| https://www.hindustantimes.com/world-news/us-news/justin-sackett-mountaineering-guide-who-inspired-thousands-dies-in-tragic-enchantments-climbing-accident-101796977463040.html | Mountaineering guide, Justin Sackett, who inspired thousands, dies in tragic climbing accident in Washington |
+| https://www.glasistre.hr/istra/2026/12/11/foto-cak-180-izvodaca-na-pozornici-umjetnicka-skola-u-labinu-proslavila-38-rodendan-1092899 | FOTO / Čak 180 izvođača na pozornici: Umjetnička škola u Labinu proslavila 38. rođendan |
+| https://www.1tv.ru/news/2026-12-11/561339 | 95 человек стали лауреатами премии губернатора Московской области. Новости. Первый канал |
+| https://news.jinghua.cn/20250501/f53960.shtml | 落云山小院游戏下载-落云山小院正版下载安装-京华手游资讯网 |
+| https://kp.md/raznoe/mojka-samoobsluzhivaniya-v-kishinyove-zimoj-skolko-stoit-pomyt-mashinu-i-gde-rabotayut-avtomojki-24-7/ | Какие мойки самообслуживания в Кишинёве круглосуточные |
+| https://avaz.ba/vijesti/globus/1095071/selam-gospodine-gradonacelnice-pogledajte-kako-su-se-pozdravili-gradonacelnici-londona-i-njujorka | "Selam, gospodine gradonačelniče": Pogledajte kako su se pozdravili gradonačelnici Londona i Njujorka |
+| https://www.timeslive.co.za/opinion/2026-12-12-makhudu-sefara-all-cried-out-over-the-inevitable-demise-of-the-star/ | MAKHUDU SEFARA / All cried out over the inevitable demise of 'The Star' |
+| https://www.surreycomet.co.uk/news/26808908.brits-rewrite-rules-fitness-flexible-personalised-workouts/ | Brits rewrite the rules of fitness for flexible, personalised workouts |
+| https://www.vol.at/ex-profil-chef-im-unruhestand-christian-rainer-ist/11664182 | Christian Rainer wird 65: Kein Ruhestand in Sicht |
+| https://www.diariodesevilla.es/toros/necesario-relevo_0_2008728355.html | Del muy necesario relevo |
+| https://www.ara.cat/llengua/hi-milers-nens-no-tenen-l-oportunitat-amics-catala_1_5941442.html | "Hi ha milers de nens que no tenen l'oportunitat de fer amics en català" |
+| https://www.foxla.com/news/florida-high-school-student-sells-ad-space-bedroom-walls-pay-college | Florida high school student sells ad space on bedroom walls to pay for college |
+| http://www.atlantaleader.com/news/279501099/down-the-stretch-they-come | Down the stretch they come |
+| https://thepeoplesperson.com/2026/12/11/fabrizio-romano-man-united-cool-on-rayan-ait-nouri-324823/ | Fabrizio Romano: Man United cool on Rayan Aït-Nouri |
+| https://oreporter.com/noticias/felipe-fraga-tricampeao-stock-car-2026 | Felipe Fraga conquista tricampeonato da Stock Car em Interlagos |
 
 ## Other clearly non-threat content still in the data (candidates only, NOT filtered)
 
@@ -87,9 +87,9 @@ Counted by URL section or headline pattern among kept rows; overlaps possible.
 
 | candidate | rows |
 |---|---:|
-| autos_reviews | 517 |
-| travel_deals | 401 |
-| horoscopes | 309 |
-| recipes | 234 |
-| shopping_deals | 189 |
-| lottery_puzzles | 150 |
+| autos_reviews | 678 |
+| travel_deals | 520 |
+| horoscopes | 391 |
+| recipes | 308 |
+| shopping_deals | 245 |
+| lottery_puzzles | 194 |
