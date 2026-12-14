@@ -100,3 +100,15 @@ python3 scripts/write_summary.py
 ```
 
 The scripts use fixed paths under `/workspace/news_geo_90d`. `scripts/rss_feeds.txt` lists the RSS feeds.
+
+## Live folder (hourly updates after the 90-day window)
+
+The live/ folder extends the dataset forward in time from Dec 10, 2026 7:00 PM ET (GDELT slot 2026-12-11 00:00 UTC), right after the last file in the 90-day pull.
+
+- Backfill: live/<start>_to_<end>ET_backfill_partNN.csv.gz covers Dec 10, 2026 7:00 PM ET up to the time in the file name.
+- Hourly: live/<YYYY-MM-DD>_<HHMM>ET_partNN.csv.gz holds the new rows from each hourly run (time = end of the GDELT window covered, ET). Each run also writes live/STATUS_<YYYY-MM-DD>_<HHMM>ET.md with row counts and the window.
+- Rows are built exactly like the 90-day set (GDELT 2.0 GKG and Events export files, English and Translingual streams, same geotagging, category rules, URL normalisation, same-publisher same-title dedupe and junk page filter) and are deduped by normalised URL against the 90-day set and every earlier live file, so no article repeats. The one-off RSS supplement is not repeated.
+- Sports, fashion and entertainment news (celebrity, movies, TV, music, games and esports, lifestyle) is removed before labelling, using URL sections, known sports and entertainment sites, GDELT entertainment and sports role themes and headline keywords. Anything with threat or security relevance (violence, crime, terrorism, cyber, conflict, unrest, disasters, health threats, sanctions, geopolitics) is kept even when it sits in a sports or entertainment section. See live/filter_audit.md for counts per rule and samples.
+- Every row is labelled with the same ens3 teacher and the same confidence thresholds as the 90-day labels (conf high at topic_prob >= 0.70, medium >= 0.50, else low).
+- Columns: url, title (the headline, used as the short description; blank only when GDELT has no title for an Events-only URL), published_utc, source_domain, country_code, country_name, region, adm1, primary_place, lat, lon, all_locations, categories (GDELT rule categories), themes, gdelt_tone (GDELT average tone), geotag_method, source_dataset, language, id (first 16 hex of md5(url)), topic, subtype, alt, actor_country, target_country, relation, tone (label tone, -5 to 5), entities, conf, topic_prob.
+- Every file is under 50 MB.
