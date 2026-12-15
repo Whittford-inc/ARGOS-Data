@@ -1,35 +1,36 @@
 # Sports, fashion and entertainment filter audit
 
-Generated 2026-12-14 20:20 ET over 12 batches (559,310 built rows; 25,967 dropped by this filter; 505,750 kept and labelled).
+Generated 2026-12-14 20:20 ET over 15 batches (730,393 built rows; 32,674 dropped by this filter; 662,630 kept and labelled).
 
 Rules are checked in this order and the first match is recorded. A matched row is still KEPT when its headline has threat words (attack, killed, arrest, fraud, police, riot, war, sanction, hack, flood, outbreak and similar, in several languages), its GDELT categories include terrorism, war_conflict, protest, cyber, disaster, crime or migration, or its URL has threat words.
 
 | rule | dropped |
 |---|---:|
-| url_path | 14,151 |
-| domain | 4,323 |
-| themes | 3,408 |
-| headline | 2,352 |
-| themes+headline | 967 |
-| subdomain | 766 |
+| url_path | 17,741 |
+| domain | 5,327 |
+| themes | 4,331 |
+| headline | 3,062 |
+| themes+headline | 1,164 |
+| subdomain | 1,049 |
 
 | rule matched but kept (reason) | rows |
 |---|---:|
-| url_path (kept: threat_category) | 2,315 |
-| url_path (kept: threat_headline) | 624 |
-| domain (kept: threat_category) | 554 |
-| themes+headline (kept: threat_category) | 501 |
-| domain (kept: threat_headline) | 288 |
-| themes+headline (kept: threat_headline) | 201 |
-| headline (kept: threat_headline) | 180 |
-| subdomain (kept: threat_category) | 92 |
-| themes (kept: threat_headline) | 75 |
-| url_path (kept: threat_url) | 45 |
-| domain (kept: threat_url) | 22 |
-| subdomain (kept: threat_headline) | 17 |
-| themes (kept: threat_url) | 11 |
-| headline (kept: threat_url) | 3 |
+| url_path (kept: threat_category) | 2,904 |
+| url_path (kept: threat_headline) | 820 |
+| domain (kept: threat_category) | 668 |
+| themes+headline (kept: threat_category) | 553 |
+| domain (kept: threat_headline) | 330 |
+| themes+headline (kept: threat_headline) | 244 |
+| headline (kept: threat_headline) | 213 |
+| subdomain (kept: threat_category) | 137 |
+| themes (kept: threat_headline) | 87 |
+| url_path (kept: threat_url) | 57 |
+| domain (kept: threat_url) | 26 |
+| subdomain (kept: threat_headline) | 24 |
+| themes (kept: threat_url) | 19 |
+| headline (kept: threat_url) | 7 |
 | themes+headline (kept: threat_url) | 2 |
+| url_path (kept: geopolitics_url) | 2 |
 
 ## 20 random dropped rows
 
@@ -38,6 +39,7 @@ Rules are checked in this order and the first match is recorded. A matched row i
 | url_path | https://www.orientaldaily.com.my/news/entertainment/2026/12/12/870031 | 刘以豪、渡边直美组"最不可能CP"！　《怎么可能我家的祖先是你家的鬼》明年1月7日全马上映 / 娱乐 |
 | domain | https://www.estadiodeportivo.com/futbol/primera-division/horario-canal-y-donde-ver-en-tv-y-online-el-elche-sevilla-de-laliga-20261211-552193.html | Horario, canal y dónde ver en TV y online el Elche - Sevilla de LaLiga |
 | domain | https://deadline.com/print-article/1237248992/ | Deadline |
+| url_path | https://mansethaber.com/magazin/is-insani-abdullah-kigili-hayatini-kaybetti | İş insanı Abdullah Kiğılı hayatını kaybetti |
 | themes | https://www.jaenoticia.com.br/noticias/2026/12/10/154298-cantor-arapiraquense-everly-pires-grava-audiovisual-em-goiania-com-participacoes-especiais | Cantor arapiraquense Everly Pires grava audiovisual em Goiânia com participações especiais |
 | themes+headline | https://www.wirralglobe.co.uk/news/national/uk-today/26808847.musical-genius-american-pie-singer-don-mclean-dies-aged-81/ | Musical genius American Pie singer Don McLean dies aged 81 |
 | url_path | https://www.perthnow.com.au/lifestyle/travel/aussie-returns-home-after-12-years-traversing-the-globe-c-23291045 | Aussie returns home after 12 years traversing the globe |
@@ -54,7 +56,6 @@ Rules are checked in this order and the first match is recorded. A matched row i
 | domain | https://www.billboard.com/music/chart-beat/don-mclean-chart-hits-billboard-american-pie-1236402531/ | Don McLean Billboard Chart History: 'American Pie' & More |
 | url_path | https://lasillarota.com/deportes/2026/12/11/pumas-vs-america-femenil-horario-y-donde-ver-la-semifinal-de-ida-541427.html | Pumas vs. América Femenil: horario y dónde ver la semifinal de ida |
 | url_path | https://formula.hu/f1/2026/12/11/mivel-ervelhet-a-mclaren-a-felulvizsgalatnal | Mivel érvelhet a McLaren a felülvizsgálatnál? |
-| url_path | https://www.biobiochile.cl/noticias/deportes/adlp/2026/12/13/se-va-a-enojar-el-hueon-fernando-gonzalez-sapeo-hilarante-anecdota-con-massu-en-roland-garros.shtml | González contò hilarante anécdota con Massú en Roland Garros |
 
 ## 20 random kept rows labelled "other"
 
@@ -65,6 +66,7 @@ Rules are checked in this order and the first match is recorded. A matched row i
 | https://www.diariopopular.com.ar/inauguran-la-nueva-plaza-colegiales-sus-principales-caracteristicas-n933801 | Inauguran la nueva plaza de Colegiales: sus principales características |
 | https://navabharat.com/?p=646169 | भारतीय पुरुष और महिला टीमे एफआईएच यूथ हॉकी 5 एस वर्ल्ड कप के सेमीफाइनल में |
 | https://it.blastingnews.com/cultura-spettacoli/2026/12/a-ravenna-sei-luoghi-darte-ospitano-la-mostra-tra-storia-e-contemporaneita-004218749.html | A Ravenna sei luoghi d'arte ospitano la mostra tra storia e contemporaneità |
+| https://www.haberler.com/haber/ogretmen-ferda-salik-kimdir-bransi-ne-hangi-20524549-haberi/ | Öğretmen Ferda Salık kimdir, branşı ne, hangi okulda görev yapıyor? Ferda Salık kaç yaşında, nereli? |
 | https://www.storm.mg/article/11189962 | 日本雅子皇后生日近照公開，迎接63歲生日，高市早苗入宮祝賀 / 溫芳瑜 / 新聞 |
 | https://news.jinghua.cn/20250501/f54033.shtml | 占山为王游戏下载-占山为王手机版下载-京华手游资讯网 |
 | https://www.milanotoday.it/newsletter/dossier/newsletter-11-dicembre.html |  |
@@ -72,14 +74,13 @@ Rules are checked in this order and the first match is recorded. A matched row i
 | https://www.chibanippo.co.jp/life/oricon/1705885 | 【追悼】「宮川大助・花子」の夫婦愛 宮川花子さんが夫を"大谷翔平"に例えた意味 |
 | https://www.thenewsherald.com/2026/12/11/best-stocking-stuffer-ideas-for-babies/ | Best stocking stuffer ideas for babies |
 | https://news.yam.md/ro/story/97056682 | Regizorul Cristian Mungiu a obținut cetățenia Republicii Moldova. „Bun venit acasă", i-a transmis Maia Sandu |
+| https://baijiahao.baidu.com/s?id=1884521855649378109 | "鲁企扬帆 联通世界"数智赋能鲁企出海活动圆满举行 |
 | https://www.sun-sentinel.com/2026/12/10/heat-thrash-cavs-by-50-as-giannis-returns-still-without-a-losing-streak-since-october/ | Miami Heat too much for Cleveland Cavaliers in blowout |
 | https://www.z99.ky/artist/adela/ | AdELA -  Z99 Grand Cayman |
 | https://n.yam.com/Article/20261213845166 | 南大128週年校慶運動大會登場 百米神龍躍進點燃全場熱情 |
 | https://373news.com/news/national/oricon/detail/2498723/ | RIKACO、毎年手作りしているクリスマスリースの"新作"を披露　60歳を機にフラワーアレンジメントのスクールへ通い「今年はグレードアップ」 / ORICON NEWS / 国内海外のニュース |
 | http://www.haitisun.com/news/279499557/pravasi-rajasthani-divas-2026-celebrates-the-vision-of-viksit-rajasthan-for-viksit-bharat | Pravasi Rajasthani Divas 2026 Celebrates the Vision of Viksit Rajasthan for Viksit Bharat |
 | https://alhourriah.org/article/174319 | الحرية - اكتشاف مقبرة فرعونية عمرها يزيد عن 3500 عام |
-| https://news-umbria.tuttoggi.info/articolo/1966/insulti-e-minacce-al-vescovo-il-vaticanista-capozza-chiede-perdono-ma-ci-ricasca-con-i-social | Insulti e m... / Notizie Umbria: idee, dati, storie |
-| https://www.haberaktuel.com/besiktas-avrupa-liginde-5-sirayi-hedefliyor-3543741 | Beşiktaş, Avrupa Ligi'nde 5. Sırayı Hedefliyor |
 
 ## Other clearly non-threat content still in the data (candidates only, NOT filtered)
 
@@ -87,9 +88,9 @@ Counted by URL section or headline pattern among kept rows; overlaps possible.
 
 | candidate | rows |
 |---|---:|
-| autos_reviews | 693 |
-| travel_deals | 548 |
-| horoscopes | 435 |
-| recipes | 314 |
-| shopping_deals | 246 |
-| lottery_puzzles | 213 |
+| autos_reviews | 962 |
+| travel_deals | 703 |
+| horoscopes | 562 |
+| recipes | 448 |
+| shopping_deals | 338 |
+| lottery_puzzles | 259 |
