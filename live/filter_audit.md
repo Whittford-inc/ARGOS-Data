@@ -1,35 +1,35 @@
 # Sports, fashion and entertainment filter audit
 
-Generated 2026-12-14 20:20 ET over 15 batches (730,393 built rows; 32,674 dropped by this filter; 662,630 kept and labelled).
+Generated 2026-12-14 20:21 ET over 16 batches (773,418 built rows; 34,441 dropped by this filter; 699,225 kept and labelled).
 
 Rules are checked in this order and the first match is recorded. A matched row is still KEPT when its headline has threat words (attack, killed, arrest, fraud, police, riot, war, sanction, hack, flood, outbreak and similar, in several languages), its GDELT categories include terrorism, war_conflict, protest, cyber, disaster, crime or migration, or its URL has threat words.
 
 | rule | dropped |
 |---|---:|
-| url_path | 17,741 |
-| domain | 5,327 |
-| themes | 4,331 |
-| headline | 3,062 |
-| themes+headline | 1,164 |
-| subdomain | 1,049 |
+| url_path | 18,699 |
+| domain | 5,673 |
+| themes | 4,536 |
+| headline | 3,224 |
+| themes+headline | 1,242 |
+| subdomain | 1,067 |
 
 | rule matched but kept (reason) | rows |
 |---|---:|
-| url_path (kept: threat_category) | 2,904 |
-| url_path (kept: threat_headline) | 820 |
-| domain (kept: threat_category) | 668 |
-| themes+headline (kept: threat_category) | 553 |
-| domain (kept: threat_headline) | 330 |
-| themes+headline (kept: threat_headline) | 244 |
-| headline (kept: threat_headline) | 213 |
-| subdomain (kept: threat_category) | 137 |
-| themes (kept: threat_headline) | 87 |
-| url_path (kept: threat_url) | 57 |
-| domain (kept: threat_url) | 26 |
-| subdomain (kept: threat_headline) | 24 |
-| themes (kept: threat_url) | 19 |
+| url_path (kept: threat_category) | 3,021 |
+| url_path (kept: threat_headline) | 924 |
+| domain (kept: threat_category) | 718 |
+| themes+headline (kept: threat_category) | 572 |
+| domain (kept: threat_headline) | 361 |
+| themes+headline (kept: threat_headline) | 252 |
+| headline (kept: threat_headline) | 216 |
+| subdomain (kept: threat_category) | 139 |
+| themes (kept: threat_headline) | 88 |
+| url_path (kept: threat_url) | 60 |
+| subdomain (kept: threat_headline) | 31 |
+| domain (kept: threat_url) | 28 |
+| themes (kept: threat_url) | 21 |
 | headline (kept: threat_url) | 7 |
-| themes+headline (kept: threat_url) | 2 |
+| themes+headline (kept: threat_url) | 3 |
 | url_path (kept: geopolitics_url) | 2 |
 
 ## 20 random dropped rows
@@ -88,9 +88,9 @@ Counted by URL section or headline pattern among kept rows; overlaps possible.
 
 | candidate | rows |
 |---|---:|
-| autos_reviews | 962 |
-| travel_deals | 703 |
-| horoscopes | 562 |
-| recipes | 448 |
-| shopping_deals | 338 |
-| lottery_puzzles | 259 |
+| autos_reviews | 1,012 |
+| travel_deals | 749 |
+| horoscopes | 580 |
+| recipes | 517 |
+| shopping_deals | 364 |
+| lottery_puzzles | 273 |
