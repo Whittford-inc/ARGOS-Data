@@ -1,11 +1,11 @@
 # ARGOS news topic labels (SPEC v2) - 90-day geotagged news dataset
 
-Machine-generated labels for 19,014,439 articles from the 90-day geotagged news dataset (Sep 11 to Dec 10, 2026). All 19,937,259 articles were labelled; 922,820 sports, fashion and entertainment articles were then removed (see Filter), leaving 19,014,439 rows. One row per article, same relative order and ids as the input shards.
+Machine-generated labels for 18,979,933 articles from the 90-day geotagged news dataset (Sep 11 to Dec 10, 2026). All 19,937,259 articles were labelled; 922,820 sports, fashion and entertainment articles were then removed (see Filter), leaving 19,014,439 rows. Rows removed by content policy: 3,291. Rows removed without a title: 31,215. Final rows: 18,979,933. One row per article, same relative order and ids as the input shards.
 Generated 2026-12-14 15:37 ET.
 
 ## Files
-- `labels_XX.csv.gz` - columns `id,url,title,topic,subtype,alt,actor_country,target_country,relation,tone,entities,conf`, one shard per input shard (input_XX.csv.gz), same row order and ids, header on each shard. `url` is the article URL and `title` the headline as stored in the source dataset (blank when the source has no title).
-- labels_00.csv.gz (226 MB)
+- `labels_XX.csv.gz` - columns `id,url,title,topic,subtype,alt,actor_country,target_country,relation,tone,entities,conf`, one shard per input shard (input_XX.csv.gz), same row order and ids, header on each shard. `url` is the article URL and `title` the headline (from the source dataset, or recovered from the article page); every row has a title.
+- labels_00.csv.gz (225 MB)
 - labels_01.csv.gz (227 MB)
 - labels_02.csv.gz (225 MB)
 - labels_03.csv.gz (227 MB)
@@ -14,7 +14,7 @@ Generated 2026-12-14 15:37 ET.
 - labels_06.csv.gz (227 MB)
 - labels_07.csv.gz (228 MB)
 - labels_08.csv.gz (229 MB)
-- labels_09.csv.gz (213 MB)
+- labels_09.csv.gz (212 MB)
 - `labels.parquet` - same 12 columns as the CSV shards (`id,url,title,topic,subtype,alt,actor_country,target_country,relation,tone,entities,conf`) plus `topic_prob` (model probability of the chosen topic, 0-1) and `model` (`teacher` or `student`, which model produced the row). `tone` is int8 and `topic_prob` float32; in the CSV shards every field is text.
 - Because `labels.parquet` is larger than the 2 GB release-asset limit, it is published split by bytes into `labels.parquet.part00`, `labels.parquet.part01`, ... (each under 1.9 GB). Rejoin the parts in order, then open the result as a normal parquet file:
   - Linux/macOS: `cat labels.parquet.part* > labels.parquet`
@@ -22,8 +22,8 @@ Generated 2026-12-14 15:37 ET.
   - Python: `open('labels.parquet','wb').write(b''.join(open(p,'rb').read() for p in sorted(glob.glob('labels.parquet.part*'))))`
   - Check the result against `SHA256SUMS` (`sha256sum -c SHA256SUMS`).
 - `gold_labels.csv` - the hand-labelled gold set used for training and evaluation.
-- `titles_recovered.csv` - url,title,source for the 55,999 rows whose title was missing in the source data and was filled in from the article page (source is always `page_fetch`). Remove these rows' titles if you want only source-dataset titles.
-- `filter_dropped.csv.gz` - id,url,title,rule for every article removed by the sports, fashion and entertainment filter (922,820 rows), for audit.
+- `titles_recovered.csv` - url,title,source for the 55,998 rows whose title was missing in the source data and was filled in from the article page (source is always `page_fetch`). Remove these rows' titles if you want only source-dataset titles.
+- `filter_dropped.csv.gz` - id,url,title,rule for every article removed by the sports, fashion and entertainment filter (922,803 rows), for audit.
 - `SHA256SUMS` - SHA-256 of every asset (and of the rejoined labels.parquet).
 
 ## Fields
@@ -82,37 +82,37 @@ Other fields (held-out):
 
 
 ## Output summary
-Topic distribution (after the filter):
+Topic distribution (final):
 
 | topic | rows | share |
 |---|---|---|
-| other | 5327516 | 28.0% |
-| economy | 2965744 | 15.6% |
-| crime | 2100273 | 11.0% |
-| local_politics | 1964883 | 10.3% |
-| geopolitics | 1127589 | 5.9% |
-| tech | 955691 | 5.0% |
-| disaster | 923394 | 4.9% |
-| war_conflict | 798894 | 4.2% |
-| health | 792202 | 4.2% |
-| elections | 661247 | 3.5% |
-| environment | 498630 | 2.6% |
-| protest | 246352 | 1.3% |
-| religion | 220584 | 1.2% |
-| cyber | 171580 | 0.9% |
-| terrorism | 135562 | 0.7% |
+| other | 5296089 | 27.9% |
+| economy | 2963530 | 15.6% |
+| crime | 2099635 | 11.1% |
+| local_politics | 1964853 | 10.4% |
+| geopolitics | 1127577 | 5.9% |
+| tech | 955626 | 5.0% |
+| disaster | 923390 | 4.9% |
+| war_conflict | 798879 | 4.2% |
+| health | 792191 | 4.2% |
+| elections | 661239 | 3.5% |
+| environment | 498626 | 2.6% |
+| protest | 246347 | 1.3% |
+| religion | 220583 | 1.2% |
+| cyber | 171510 | 0.9% |
+| terrorism | 135560 | 0.7% |
 | migration | 124298 | 0.7% |
 
-- conf: high 69.3%, medium 18.6%, low 12.1%
+- conf: high 69.2%, medium 18.7%, low 12.1%
 - rows by model: teacher 100.0%
-- rows with a country pair: 4.0%; rows with entities: 16.9%
-- validation (row counts, ids unique and in input order, valid values for every field, urls present, csv and parquet identical): all checks passed
+- rows with a country pair: 4.0%; rows with entities: 17.0%
+- validation (row counts, ids unique and in input order, valid values for every field, urls and titles present, csv and parquet identical): all checks passed
 
 ## Title coverage
-- 18,983,224 of 19,014,439 rows (99.8%) have a title; 31,215 rows (0.2%) have none (1,742 null and 29,473 empty strings in `labels.parquet`; blank in the CSV shards).
+- Every one of the 18,979,933 rows has a title and a URL.
 - The source dataset lacked a title for 90,721 of the 19,937,259 articles. For those, the title was looked up on the article page itself (the page title or og:title, read only where the site's robots.txt allows and its crawl delay allowed it, at most 2 requests per second per site, first 64 KB of each page). Titles were html-unescaped, trimmed and cleaned of the trailing site name; titles shared by 3 or more URLs on one site, equal to the site name, or shorter than 8 characters were discarded as generic.
-- Result: 59,047 titles recovered (65.1% of the 90,721 articles); 55,999 of those rows remain after the filter. Recovered titles are listed in `titles_recovered.csv`. No title was invented; rows still without a title stay blank. Sites that forbid crawling, or whose robots.txt could not be read, were skipped, and pages on sites asking for a crawl delay too long to honour (17,203 rows) were not fetched.
-- Every row has a URL, so rows without a title can still be identified by `url` or `id`.
+- Result: 59,047 titles recovered (65.1% of the 90,721 articles); 55,998 of those rows are in this release. Recovered titles are listed in `titles_recovered.csv`. No title was invented. Sites that forbid crawling, or whose robots.txt could not be read, were skipped, and pages on sites asking for a crawl delay too long to honour (17,203 rows) were not fetched.
+- Rows removed without a title: 31,215. These are the rows that still had no title after recovery; they were dropped so that every released row has both a url and a title.
 
 ## Filter (sports, fashion, entertainment)
 Articles about sports, fashion and entertainment (celebrity, film, TV, music, games, lifestyle) were removed after labelling. The rule set matches known sports and entertainment sites, URL sections such as /sport/ or /entertainment/, sub-domains such as sport.* and entertainment.*, entertainment-actor themes, and headline keywords. Anything with threat or security relevance is kept even inside those sections: threat words in the headline or URL (attacks, killings, arrests, fraud, war, protests, cyber incidents, disasters, outbreaks and similar), and any article whose labelled topic is cyber, terrorism, war and conflict, protest, crime, disaster, geopolitics or migration.
@@ -121,6 +121,11 @@ Articles about sports, fashion and entertainment (celebrity, film, TV, music, ga
 - Kept by the threat override although the rule matched: 201,429.
 - Removed rows by labelled topic: other 858,936, economy 18,922, health 14,155, local_politics 11,099, tech 9,504, religion 4,566, elections 3,585, environment 2,053.
 - The removed rows are listed with their url and title in `filter_dropped.csv.gz`.
+
+## Content policy and rows without a title
+- Rows removed by content policy: 3,291 (applied to every text column, including url, title and entities). The same policy was applied to `filter_dropped.csv.gz`, `titles_recovered.csv` and `gold_labels.csv`.
+- Rows removed without a title: 31,215.
+- Rows after the sports, fashion and entertainment filter: 19,014,439. Final rows: 18,979,933.
 
 ## Caveats
 - Labels are machine-generated; topic accuracy is about 77% overall and about 88% on conf=high rows. Filter on `conf` or `topic_prob` for precision-sensitive use.
