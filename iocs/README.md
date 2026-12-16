@@ -1,6 +1,6 @@
 # IOC cache: redistributable public indicators of compromise
 
-Pull date: 2026-12-15 06:23 EST (2026-12-15T11:23:11Z).  Total unique indicators published: **2,153,389** (plus 91 in likely_false_positives/).
+Pull date: 2026-12-16 06:24 EST (2026-12-16T11:24:47Z).  Total unique indicators published: **2,151,269** (plus 95 in likely_false_positives/).
 
 Every row was taken verbatim from a downloaded public source file. Nothing is synthetic, sampled or invented, and documentation or test indicators (example domains, reserved or private IP ranges, EICAR and empty-file hashes) are excluded. See "Provenance check" below.
 
@@ -15,8 +15,8 @@ An indicator is published only if at least one of its sources clearly permits re
 | abusech_feodo | [abuse.ch Feodo Tracker botnet C2 blocklists](https://feodotracker.abuse.ch/) | CC0-1.0 | 7,600 | abuse.ch Terms of Use section 3.4: Feodo Tracker, SSL Blacklist and YARAify are free to use under Creative Commons principles (CC0) for commercial and non-commercial purposes (https://abuse.ch/terms-of-use/) |
 | abusech_sslbl | [abuse.ch SSL Blacklist (certificate SHA1 and JA3 lists)](https://sslbl.abuse.ch/) | CC0-1.0 | 11,510 | abuse.ch Terms of Use section 3.4 (CC0 for SSL Blacklist), https://abuse.ch/terms-of-use/ |
 | phishingdb | [Phishing.Database active domains, links and IPs](https://github.com/Phishing-Database/Phishing.Database) | MIT | 1,174,273 | MIT License, copyright Mitchell Krog, Nissar Chababy and Phishing.Database contributors (LICENSE file in the source repository) |
-| ipsum | [stamparm/ipsum aggregated malicious IP list](https://github.com/stamparm/ipsum) | Unlicense | 152,331 | Public domain dedication (Unlicense text in the LICENSE file of the source repository) |
-| eset | [ESET malware-ioc](https://github.com/eset/malware-ioc) | BSD-2-Clause | 21,078 | BSD 2-clause style licence, copyright ESET spol. s r.o. (LICENSE file in the source repository) |
+| ipsum | [stamparm/ipsum aggregated malicious IP list](https://github.com/stamparm/ipsum) | Unlicense | 150,195 | Public domain dedication (Unlicense text in the LICENSE file of the source repository) |
+| eset | [ESET malware-ioc](https://github.com/eset/malware-ioc) | BSD-2-Clause | 21,092 | BSD 2-clause style licence, copyright ESET spol. s r.o. (LICENSE file in the source repository) |
 | unit42 | [Palo Alto Networks Unit 42 IOCs](https://github.com/pan-unit42/iocs) | MIT | 773,732 | MIT License, copyright Palo Alto Networks (LICENSE file in the source repository) |
 | volexity | [Volexity threat-intel](https://github.com/volexity/threat-intel) | BSD-2-Clause | 1,629 | BSD 2-clause licence, copyright Volexity, Inc. (LICENSE.txt in the source repository) |
 | talos | [Cisco Talos IOCs](https://github.com/Cisco-Talos/IOCs) | CC0-1.0 | 11,406 | CC0 1.0 Universal (LICENSE file in the source repository) |
@@ -29,9 +29,9 @@ Parsed only locally so the number of excluded indicators can be reported. Their 
 
 | source | reason | unique indicators excluded |
 |---|---|---|
-| circl_osint | Excluded: no licence or redistribution statement found on the feed pages (https://www.circl.lu/doc/misp/feed-osint/) | 472,596 |
-| firehol (all lists, per-list below) | Terms of the upstream list maintainers are not stated or not verified (for example Spamhaus DROP, DShield, blocklist.de, Emerging Threats, AbuseIPDB mirror, StopForumSpam). FireHOL itself is GPL v2 but the lists remain the property of their maintainers. | 1,232,373 |
-| tor_exit | Excluded: no licence statement on the list page; also context data rather than malicious indicators | 11 |
+| circl_osint | Excluded: no licence or redistribution statement found on the feed pages (https://www.circl.lu/doc/misp/feed-osint/) | 472,598 |
+| firehol (all lists, per-list below) | Terms of the upstream list maintainers are not stated or not verified (for example Spamhaus DROP, DShield, blocklist.de, Emerging Threats, AbuseIPDB mirror, StopForumSpam). FireHOL itself is GPL v2 but the lists remain the property of their maintainers. | 1,235,992 |
+| tor_exit | Excluded: no licence statement on the list page; also context data rather than malicious indicators | 6 |
 | CIRCL OSINT feed attributes that also appear in an included source | attribution from the excluded source is dropped, the indicator stays | (not counted as excluded) |
 | abuse.ch URLhaus, ThreatFox, MalwareBazaar | Bulk exports now require an Auth-Key (legacy URLs return HTTP 410 since 21 October 2026) and the project wants no keys or accounts | not fetched |
 | OpenPhish community feed | robots.txt disallows the feed URL | not fetched |
@@ -39,47 +39,47 @@ Parsed only locally so the number of excluded indicators can be reported. Their 
 
 Per-list exclusion counts for FireHOL lists (unique indicators that appear in no included source):
 
-- abuseipdb_30d: 90,372
-- blocklist_de: 1,808
-- blocklist_net_ua: 163,309
-- botscout_30d: 2,716
+- abuseipdb_30d: 91,149
+- blocklist_de: 3,494
+- blocklist_net_ua: 162,912
+- botscout_30d: 2,677
 - botvrij_dst: 128
 - c2_tracker: 2,460
-- ciarmy: 1,528
-- cleantalk_30d: 37,376
-- cybercrime: 508
-- cybercure: 79,999
-- dm_tor: 66
-- dshield_30d: 74
-- et_block: 1,638
-- et_compromised: 98
-- et_tor: 306
-- firehol_abusers_30d: 171,201
-- firehol_level1: 4,604
-- firehol_level2: 3,039
-- firehol_level3: 2,261
-- firehol_level4: 146,431
-- firehol_webclient: 507
+- ciarmy: 1,649
+- cleantalk_30d: 37,369
+- cybercrime: 506
+- cybercure: 80,137
+- dm_tor: 126
+- dshield_30d: 72
+- et_block: 1,639
+- et_compromised: 17
+- et_tor: 267
+- firehol_abusers_30d: 171,305
+- firehol_level1: 4,603
+- firehol_level2: 4,605
+- firehol_level3: 2,348
+- firehol_level4: 146,123
+- firehol_webclient: 505
 - firehol_webserver: 138
-- graphiclineweb: 2,567
-- greensnow: 827
+- graphiclineweb: 2,568
+- greensnow: 858
 - iblocklist_abuse_palevo: 12
 - iblocklist_abuse_spyeye: 83
 - iblocklist_abuse_zeus: 177
-- iblocklist_cruzit_web_attacks: 14,003
+- iblocklist_cruzit_web_attacks: 14,004
 - iblocklist_malc0de: 21
-- iblocklist_onion_router: 141
-- maltrail_scanners: 14,471
+- iblocklist_onion_router: 136
+- maltrail_scanners: 14,247
 - myip: 3
-- sblam: 795
-- spamhaus_drop: 1,622
+- sblam: 797
+- spamhaus_drop: 1,621
 - spamhaus_edrop: 336
-- stopforumspam_365d: 486,338
+- stopforumspam_365d: 486,482
 - stopforumspam_toxic: 60
-- tor_exits_30d: 285
+- tor_exits_30d: 293
 - vxvault: 65
 
-Total excluded indicator values by type: domain 321,686, email 555, ip-cidr 19,112, ipv4 916,874, ipv6 269, ja3 1, md5 34,748, sha1 22,528, sha256 26,748, ssl_sha1 32, url 20,735.
+Total excluded indicator values by type: domain 321,686, email 555, ip-cidr 19,203, ipv4 917,239, ipv6 269, ja3 1, md5 34,748, sha1 22,528, sha256 26,748, ssl_sha1 32, url 20,735.
 
 ## Files
 
@@ -90,14 +90,14 @@ One gzip CSV family per indicator type, split into parts of at most about 85 MB 
 | actor_family_news.csv.gz | 256 | 19.0 KB |
 | ioc_domain_part00.csv.gz | 435,208 | 5.4 MB |
 | ioc_email_part00.csv.gz | 3 | 1.1 KB |
-| ioc_ipv4_part00.csv.gz | 171,628 | 2.2 MB |
+| ioc_ipv4_part00.csv.gz | 169,494 | 2.2 MB |
 | ioc_ja3_part00.csv.gz | 97 | 4.9 KB |
-| ioc_md5_part00.csv.gz | 8,346 | 484.0 KB |
-| ioc_sha1_part00.csv.gz | 9,506 | 773.9 KB |
-| ioc_sha256_part00.csv.gz | 726,194 | 38.0 MB |
+| ioc_md5_part00.csv.gz | 8,350 | 484.1 KB |
+| ioc_sha1_part00.csv.gz | 9,510 | 774.1 KB |
+| ioc_sha256_part00.csv.gz | 726,198 | 38.0 MB |
 | ioc_ssl_sha1_part00.csv.gz | 11,413 | 531.0 KB |
-| ioc_url_part00.csv.gz | 790,994 | 20.8 MB |
-| likely_false_positives/ioc_likely_false_positive_part00.csv.gz | 91 | 5.4 KB |
+| ioc_url_part00.csv.gz | 790,996 | 20.8 MB |
+| likely_false_positives/ioc_likely_false_positive_part00.csv.gz | 95 | 5.5 KB |
 | misp/misp_feed_part00.tar.gz |  | 3.3 MB |
 | stix/stix_indicators_part00.json.gz |  | 7.6 MB |
 
@@ -131,12 +131,12 @@ confidence = highest reliability among the included sources (abuse.ch 85 to 90, 
 
 | ioc_type | rows |
 |---|---|
-| ipv4 | 171,628 |
+| ipv4 | 169,494 |
 | domain | 435,208 |
-| url | 790,994 |
-| md5 | 8,346 |
-| sha1 | 9,506 |
-| sha256 | 726,194 |
+| url | 790,996 |
+| md5 | 8,350 |
+| sha1 | 9,510 |
+| sha256 | 726,198 |
 | ssl_sha1 | 11,413 |
 | ja3 | 97 |
 | email | 3 |
@@ -145,17 +145,17 @@ confidence = highest reliability among the included sources (abuse.ch 85 to 90, 
 |---|---|
 | phishingdb | 1,174,273 |
 | unit42 | 773,732 |
-| ipsum | 152,331 |
-| eset | 21,078 |
+| ipsum | 150,195 |
+| eset | 21,092 |
 | abusech_sslbl | 11,510 |
 | talos | 11,406 |
 | abusech_feodo | 7,600 |
 | volexity | 1,629 |
 
-Status: active 1,327,872, unknown 792,561, stale 32,956.
-False-positive flags: none 2,052,509, cloud_cdn 58,188, warninglist 27,667, popular_top1m 9,971, popular_top100k 3,560, popular_top10k 1,199, popular_top1k 295.
+Status: active 1,325,737, unknown 792,574, stale 32,958.
+False-positive flags: none 2,050,743, cloud_cdn 57,054, warninglist 28,445, popular_top1m 9,971, popular_top100k 3,560, popular_top10k 1,201, popular_top1k 295.
 
-Indicators with a named threat actor: **41,587**; threat_actor = unknown: **2,111,802**.
+Indicators with a named threat actor: **41,587**; threat_actor = unknown: **2,109,682**.
 
 ### Top 20 threat actors
 
@@ -248,7 +248,7 @@ Indicators with a named threat actor: **41,587**; threat_actor = unknown: **2,11
 |---|---|---|
 | CVE-2026-142748 | 42 | yes |
 | CVE-2026-145705 | 42 | no |
-| CVE-2024-3400 | 26 | yes |
+| CVE-2024-3400 | 27 | yes |
 | CVE-2017-0199 | 20 | yes |
 | CVE-2021-35394 | 14 | yes |
 | CVE-2021-32305 | 13 | no |
@@ -264,13 +264,13 @@ Indicators with a named threat actor: **41,587**; threat_actor = unknown: **2,11
 
 ## Other exports
 
-- stix/: STIX 2.1 bundles (indicator objects with patterns, plus threat-actor and malware objects and indicates relationships) for indicators that carry an actor, family or CVE. 70,522 indicators.
+- stix/: STIX 2.1 bundles (indicator objects with patterns, plus threat-actor and malware objects and indicates relationships) for indicators that carry an actor, family or CVE. 70,523 indicators.
 - misp/: MISP feed format, tar.gz parts with one event per actor, family or CVE group and a manifest.json per part (497 events).
 - actor_family_news.csv.gz: news articles from the ARGOS labelled news dataset that name each actor or family (columns name, kind, attack_id, news_url, title, date, topic). 256 rows for 34 names. The label files carry no publication date, so date is blank; cyber-topic and high-confidence rows are listed first.
 
 ## Provenance check
 
-Before every publish the build re-reads each raw source file and confirms every recorded source token is present in it, and that every published row maps to a verified token. Result for this build: **PASS**. Tokens checked: 2,247,828, failed: 0. Published rows: 2,153,389, without a raw-file record: 0.
+Before every publish the build re-reads each raw source file and confirms every recorded source token is present in it, and that every published row maps to a verified token. Result for this build: **PASS**. Tokens checked: 2,245,714, failed: 0. Published rows: 2,151,269, without a raw-file record: 0.
 
 Raw downloads are described in SOURCES_MANIFEST.csv (source URL, download time in UTC, size, SHA-256, repository commit).
 
