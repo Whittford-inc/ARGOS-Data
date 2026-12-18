@@ -613,6 +613,131 @@ def to_iso(s):
         return m.group(1) + ('T' + m.group(2) + 'Z' if m.group(2) else '')
     return ''
 
+# ----------------------------------------------------------------------------- threat-actor tagging improvements (2026-12-17)
+# Tier 1 only: the source itself names the actor (folder, README title, row description, README section).
+# No malware-family-to-actor inference.
+ACTOR_REPORT_RULES = {
+    # (source id, report tag) -> actor
+    ('unit42', 'Gamaredon'): 'Gamaredon Group',
+    ('unit42', 'SolarStorm'): 'APT29',          # MITRE alias SolarStorm
+    ('eset', 'gamaredon'): 'Gamaredon Group',
+    ('eset', 'nukesped_lazarus'): 'Lazarus Group',
+    ('eset', 'dukes'): 'APT29',                  # MITRE alias The Dukes
+    ('eset', 'donot'): 'Donot Team',
+    ('eset', 'asylum_ambuscade'): 'Asylum Ambuscade',
+    ('eset', 'aridspy'): 'APT-C-23',             # MITRE alias Arid Viper (ESET README title)
+    ('volexity', '2026-12-10 StormBamboo'): 'StormBamboo',
+    ('volexity', '2024-08-02 StormBamboo'): 'StormBamboo',
+    ('volexity', '2023-09-22 EvilBamboo'): 'EvilBamboo',
+    ('volexity', '2026-06-04 VerdantBamboo'): 'VerdantBamboo',
+    ('volexity', '2021-12-06 - XEGroup'): 'XEGroup',
+    ('volexity', '2022-07-28 SharpTongue SharpTongue Deploys Clever Mail-Stealing Browser Extension SHARPEXT'): 'SharpTongue',
+    ('volexity', '2024-06-13 DISGOMOJI'): 'UTA0137',
+    ('talos', 'uat-12643-suspected-north-korea-aligned-actor-blends-blockchain-resilience-with-targeted-infostealing'): 'UAT-12643',
+}
+# Volexity reports whose rows name different actors in the row description: use the row description only
+ACTOR_NOTE_REPORTS = {('volexity', '2025-02-13 Device Code Phishing'), ('volexity', '2026-09-09 Chrome'), ('volexity', '2026-09-21 Chrome-part-2')}
+QUARTERLY_SECTION_ACTORS = {
+    'Winnti Group': 'Winnti Group', 'Gamaredon': 'Gamaredon Group', 'Gamaredon group': 'Gamaredon Group', 'OilRig': 'OilRig',
+    'The Dukes': 'APT29', 'Lazarus: 2 TOY GUYS campaign': 'Lazarus Group', 'Mustang Panda': 'Mustang Panda', 'Zebrocy (Sednit)': 'APT28',
+}
+NON_ACTOR_LABELS = {'Greatness', 'Dark Utilities', 'paid_memes', 'BazarCall', 'HenBox', 'Malicious NOD Detection',
+                    'Realtek SDK CVE-2021-35394', 'CVE-2023-23397', 'IcedID Malware', 'Qakbot Malware', 'Astaroth Malware'}
+ACTOR_CANON = {'gamaredon': 'Gamaredon Group', 'lazarus': 'Lazarus Group', 'turla group': 'Turla'}
+ACTOR_STATS = collections.Counter()
+_QUARTERLY = None
+
+def quarterly_index():
+    """indicator (lowercase hash, domain or IP) -> set of ESET quarterly_reports section headings"""
+    global _QUARTERLY
+    if _QUARTERLY is not None:
+        return _QUARTERLY
+    idx = collections.defaultdict(set)
+    base = os.path.join(RAW, 'eset_malware-ioc', 'quarterly_reports')
+    if os.path.isdir(base):
+        for qr in sorted(glob.glob(os.path.join(base, '20*'))):
+            rdme = os.path.join(qr, 'README.adoc')
+            if not os.path.exists(rdme): continue
+            sec = None; local = collections.defaultdict(set)
+            for l in open(rdme, encoding='utf8', errors='ignore'):
+                if l.startswith('== '):
+                    sec = l[3:].strip(); continue
+                if not sec: continue
+                for h in re.findall(r'(?i)\b(?:[0-9a-f]{64}|[0-9a-f]{40}|[0-9a-f]{32})\b', l):
+                    local[h.lower()].add(sec)
+                ll = refang(l)
+                for u in re.findall(r'(?i)\b(?:[a-z0-9-]+\.)+[a-z]{2,}\b|\b\d{1,3}(?:\.\d{1,3}){3}\b', ll):
+                    u = u.lower()
+                    if 'welivesecurity' in u or 'eset.' in u: continue
+                    local[u].add(sec)
+            cols = {}
+            for hsh in ('md5', 'sha1', 'sha256'):
+                fp = os.path.join(qr, 'samples.' + hsh)
+                cols[hsh] = [x.strip().lower() for x in open(fp) if x.strip()] if os.path.exists(fp) else []
+            if len(cols['md5']) == len(cols['sha1']) == len(cols['sha256']):
+                for m5, s1, s2 in zip(cols['md5'], cols['sha1'], cols['sha256']):
+                    if s1 in local:
+                        local[m5] |= local[s1]; local[s2] |= local[s1]
+            for kval, secs in local.items():
+                idx[kval] |= secs
+    _QUARTERLY = idx
+    return idx
+
+def actor_key(s):
+    return re.sub(r'\s+', ' ', s.strip().lower())
+
+def is_non_actor(label):
+    if label in NON_ACTOR_LABELS: return True
+    if re.search(r'(?i)\bmalware$', label.strip()): return True
+    if re.search(r'(?i)\bCVE-\d{4}-\d+', label): return True
+    return False
+
+def actor_improvements(t, v, srcs, acts_c, fams_c, related, tag_items, note):
+    reports = set(x[7:] for x in tag_items if x.startswith('report:'))
+    srcset = set(srcs)
+    # cleanup of non-actor labels
+    keep = []
+    for a in acts_c:
+        if is_non_actor(a):
+            ACTOR_STATS['nonactor_label_removed:' + a] += 1
+            if a not in related: related.append(a)
+            base = re.sub(r'(?i)\s+malware$', '', a).strip()
+            if base != a:
+                hit = AL.map.get(alnum_key(base))
+                if hit and hit[0] == 'software' and hit[1] not in fams_c: fams_c.append(hit[1])
+        else:
+            keep.append(a)
+    # canonicalise and dedupe
+    out = []
+    for a in keep:
+        c = ACTOR_CANON.get(actor_key(a), a)
+        if c != a: ACTOR_STATS['alias_canonicalised:' + a] += 1
+        if any(actor_key(c) == actor_key(o) for o in out):
+            ACTOR_STATS['duplicate_actor_merged'] += 1; continue
+        out.append(c)
+    # Tier 1 additions only when no actor is linked yet
+    if not out:
+        found = []
+        for rp in reports:
+            for s in srcset:
+                a = ACTOR_REPORT_RULES.get((s, rp))
+                if a and a not in found: found.append(a)
+        for s, rp in ACTOR_NOTE_REPORTS:
+            if rp in reports and s in srcset:
+                ids = sorted(set(re.findall(r'\bUTA\d{4}\b', note or '')))
+                for a in ids:
+                    if a not in found: found.append(a)
+        if 'quarterly_reports' in reports and 'eset' in srcset:
+            qi = quarterly_index(); key = v.lower(); secs = qi.get(key)
+            if not secs and t == 'url':
+                secs = qi.get(re.sub(r'^[a-z]+://', '', key).split('/')[0].split(':')[0])
+            if secs:
+                qa = sorted(set(QUARTERLY_SECTION_ACTORS[x] for x in secs if x in QUARTERLY_SECTION_ACTORS))
+                if len(qa) == 1 and qa[0] not in found: found.append(qa[0])
+        for a in found:
+            out.append(a); ACTOR_STATS['tier1_added:' + a] += 1
+    return out
+
 # ----------------------------------------------------------------------------- sink (sqlite)
 class Sink:
     def __init__(self):
@@ -895,7 +1020,12 @@ def col_eset(S):
 def col_unit42(S):
     d = os.path.join(RAW, 'pan-unit42_iocs')
     if not os.path.isdir(d): return
-    for p in walk_files(d, ('.txt', '.text', '.csv', '.json', '.ioc', '.tsv')):
+    unit42_paths = list(walk_files(d, ('.txt', '.text', '.csv', '.json', '.ioc', '.tsv')))
+    # extensionless IOC files in Unit 42 SolarStorm/ (SolarWinds compromise, APT29 alias SolarStorm)
+    ss = os.path.join(d, 'SolarStorm')
+    if os.path.isdir(ss):
+        unit42_paths += [os.path.join(ss, f) for f in sorted(os.listdir(ss)) if '.' not in f and os.path.isfile(os.path.join(ss, f))]
+    for p in unit42_paths:
         bn = os.path.basename(p)
         if bn.lower() in ('requirements.txt', 'license', 'readme.txt'): continue
         rp = os.path.relpath(p, d); parts = rp.split(os.sep)
@@ -927,8 +1057,14 @@ def col_volexity(S):
                 for r in rd[1:]:
                     if len(r) <= max(vi, ti): continue
                     et = r[ti].strip().lower(); val = r[vi].strip(); desc = r[di].strip() if di is not None and di < len(r) else ''
-                    t = {'file': None, 'hostname': 'domain', 'domain': 'domain', 'ip': 'auto', 'ipv4': 'ipv4', 'url': 'url', 'email': 'email'}.get(et)
+                    t = {'file': None, 'hostname': 'domain', 'domain': 'domain', 'ip': 'auto', 'ipv4': 'ipv4', 'ipaddress': 'auto', 'url': 'url', 'email': 'email'}.get(et)
                     if et == 'file': t = 'auto'
+                    if t and et == 'file' and ',' in val:
+                        # Volexity lists sha256,sha1,md5 of one sample in a single cell
+                        for part in (x.strip() for x in val.split(',')):
+                            if re.fullmatch(r'(?i)([0-9a-f]{32}|[0-9a-f]{40}|[0-9a-f]{64})', part):
+                                S.add('auto', part, 'volexity', cat='malware_ioc', tags=ctx['tags'] + ';entity:' + et, first=ctx['first'], ref=ctx['ref'], note=desc, pfile=p, rawtok=part)
+                        continue
                     if t:
                         S.add(t, val, 'volexity', cat='malware_ioc', tags=ctx['tags'] + ';entity:' + et, first=ctx['first'], ref=ctx['ref'], note=desc, pfile=p, rawtok=val)
                 continue
@@ -1151,7 +1287,9 @@ def merge_all(prev, stats):
                 if kind == 'actor': adda(canon)
                 else: addf(canon)
                 if mt.lower() != canon.lower(): aliases.append(mt)
-            related = []
+            demoted = []
+            acts_c = actor_improvements(t, v, srcs, acts_c, fams_c, demoted, tag_items, note)
+            related = list(demoted)
             for x in tag_items + aliases:
                 if x and x not in related and x not in fams_c and x not in acts_c: related.append(x)
             related = related[:40]
