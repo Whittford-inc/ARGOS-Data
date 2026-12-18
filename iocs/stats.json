@@ -1,9 +1,9 @@
 {
- "built_utc": "2026-12-18T04:35:09Z",
+ "built_utc": "2026-12-18T11:24:33Z",
  "counts": {
   "ipv4": 172433,
   "fp": 94,
-  "domain": 435334,
+  "domain": 435333,
   "url": 790996,
   "md5": 8441,
   "sha1": 9601,
@@ -16,20 +16,20 @@
   "unit42": 773762,
   "volexity": 2020,
   "ipsum": 153018,
-  "phishingdb": 1174391,
+  "phishingdb": 1174390,
   "abusech_feodo": 7600,
   "eset": 21092,
   "talos": 11406,
   "abusech_sslbl": 11510
  },
  "known_actor": 46242,
- "unknown_actor": 2108367,
+ "unknown_actor": 2108366,
  "excluded_per_source": {
   "circl_osint": 472572,
   "firehol:cybercure": 80100,
   "firehol:stopforumspam_365d": 486170,
-  "firehol:firehol_level4": 145456,
   "firehol:blocklist_net_ua": 162106,
+  "firehol:firehol_level4": 145456,
   "firehol:firehol_abusers_30d": 170538,
   "firehol:abuseipdb_30d": 91945,
   "firehol:cleantalk_30d": 37349,
@@ -43,8 +43,8 @@
   "firehol:graphiclineweb": 2568,
   "firehol:et_tor": 438,
   "firehol:iblocklist_abuse_zeus": 177,
-  "firehol:firehol_level2": 3541,
   "firehol:blocklist_de": 2957,
+  "firehol:firehol_level2": 3541,
   "firehol:sblam": 805,
   "firehol:botvrij_dst": 128,
   "firehol:greensnow": 207,
@@ -56,8 +56,8 @@
   "firehol:et_compromised": 7,
   "firehol:vxvault": 65,
   "firehol:iblocklist_abuse_spyeye": 83,
-  "tor_exit": 2,
   "firehol:iblocklist_onion_router": 145,
+  "tor_exit": 3,
   "firehol:firehol_webserver": 135,
   "firehol:stopforumspam_toxic": 60,
   "firehol:et_block": 1635,
@@ -67,9 +67,9 @@
   "firehol:spamhaus_edrop": 336
  },
  "provenance": {
-  "prov_tokens_checked": 2249111,
+  "prov_tokens_checked": 2249110,
   "prov_tokens_failed": 0,
-  "prov_published_rows": 2154609,
+  "prov_published_rows": 2154608,
   "prov_published_without_raw_record": 0
  }
 }
