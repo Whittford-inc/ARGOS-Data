@@ -297,6 +297,11 @@ agent bot loader dropper backdoor trojan stealer rat miner worm virus tool shell
 helper monitor sample test fake legacy mail net cmd ping reg at sc tasklist netstat route ipconfig powershell python java ruby php perl
 stuxnet2 sandbox rover reaper wizard hunter mirage phoenix titan atlas apollo mercury venus saturn jupiter neptune pluto zeus'''.split())
 STOP_ALIASES -= {alnum_key('zeus')}   # Zeus is a real family name
+# Aliases that are everyday words or file and host names: "PDF page 2" is not Elise, whose aliases include Page.
+STOP_ALIASES |= set('page photo james homeunix winexe'.split())
+# Real names that are also everyday words. In running text they count only when capitalised,
+# so "Break the silence" is not Silence and a .ninja address is not Ninja. Explicit labels still match.
+CASED_ALIASES = set('silence ninja sysupdate mantis maze pony play octopus havoc wiper pinkpanther'.split())
 class Aliases:
     """alias key (alnum, lowercase) -> (kind, canonical). kinds: actor, software"""
     def __init__(self):
@@ -324,6 +329,8 @@ class Aliases:
             for n in range(min(self.maxn, len(toks) - i), 0, -1):
                 k = ''.join(toks[i:i + n]).lower()
                 v = self.map.get(k)
+                if v and k in CASED_ALIASES and ' '.join(toks[i:i + n]).islower():
+                    v = None
                 if v:
                     hit = (v[0], v[1], ' '.join(toks[i:i + n]), n); break
             if hit:
