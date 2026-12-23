@@ -1,4 +1,19 @@
-# 90-day geotagged global news dataset (Sep 11 to Dec 10, 2026)
+# ARGOS-Data
+
+The open dataset behind [Argos Sentinel](https://github.com/Whittford-inc/argos-sentinel): global news tagged by place and topic, and public threat indicators cleared for redistribution.
+
+| Collection | What it holds | Where |
+|---|---|---|
+| **90-day news dataset** | 19.9 million geotagged article records, Sep 11 to Dec 10, 2026 | [Release v2026.12.10](../../releases/tag/v2026.12.10), samples in [`claude_pack/`](claude_pack) |
+| **News labels** | Machine-made topic, actor, target and tone labels for 19.0 million of those articles | [Release v2026.12.10-labels](../../releases/tag/v2026.12.10-labels), [notes](labels/release_v2026.12.10-labels/README.md) |
+| **Live news** | Labeled articles that continue the 90-day set, Dec 10 to Dec 15, 2026 | [`live/`](live) |
+| **Threat indicators** | Public indicators of compromise in CSV, STIX and MISP formats, each traced to its source and license | [`iocs/`](iocs), [licenses](iocs/LICENSES.md) |
+
+News records are metadata only, with no article bodies. Tags and labels are automatic and can be wrong; see [Known caveats](#known-caveats).
+
+---
+
+## The 90-day geotagged news dataset
 
 A dataset of **19,937,259 unique news article URLs**, each tagged with a location (place, country, latitude and longitude) and one or more topic categories. Coverage is global and includes English and about 65 other languages. Only metadata is stored: no article bodies.
 
